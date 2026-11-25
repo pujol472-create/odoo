@@ -27,11 +27,12 @@ export function mockIndexedDBFactory(name, { fn }) {
             dbs = {};
         });
         class MockedIndexedDB {
-            constructor(name, version) {
+            constructor(name, version, { migrations = null } = {}) {
                 if (!dbs[name]) {
                     dbs[name] = {};
                 }
                 this.name = name;
+                this._migrations = migrations;
                 this.mutex = new Mutex();
                 this.mutex.exec(() => this._checkVersion(version));
             }
@@ -47,11 +48,37 @@ export function mockIndexedDBFactory(name, { fn }) {
 
             _checkVersion(version) {
                 const currentVersion = dbs[this.name][VERSION_TABLE]?.[VERSION_KEY];
+                if (this._migrations && currentVersion && currentVersion !== version) {
+                    // same contract as IndexedDB: run steps instead of deleting
+                    return this._migrate(currentVersion, version);
+                }
                 if (!currentVersion) {
                     dbs[this.name][VERSION_TABLE] = { [VERSION_KEY]: version };
                 } else if (currentVersion !== version) {
                     dbs[this.name] = { [VERSION_TABLE]: { [VERSION_KEY]: version } };
                 }
+            }
+
+            async _migrate(currentVersion, version) {
+                if (currentVersion > version) {
+                    return;
+                }
+                const tables = dbs[this.name];
+                const helpers = {
+                    getAllEntries: async (table) =>
+                        Object.entries(tables[table] || {}).map(([key, value]) => ({ key, value })),
+                    write: async (table, items) => {
+                        tables[table] ||= {};
+                        for (const item of items) {
+                            tables[table][item.key] = item.value;
+                        }
+                    },
+                    delete: async (table, key) => delete tables[table]?.[key],
+                };
+                for (let step = currentVersion + 1; step <= version; step++) {
+                    await this._migrations[step]?.(helpers);
+                }
+                tables[VERSION_TABLE][VERSION_KEY] = version;
             }
 
             async getAllEntries(table) {

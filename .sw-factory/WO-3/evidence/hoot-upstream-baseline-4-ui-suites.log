@@ -1,0 +1,229 @@
+2026-11-25 21:26:00,529 51002 INFO ? odoo: Odoo version 20.0
+2026-11-25 21:26:00,529 51002 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-25 21:26:00,529 51002 INFO ? odoo: database: odoo@localhost:5433
+2026-11-25 21:26:00,876 51002 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-25 21:26:00,883 51002 INFO wo3_test odoo.tests.common: Importing test framework
+2026-11-25 21:26:00,892 51002 INFO wo3_test odoo.modules.loading: loading 1 modules...
+2026-11-25 21:26:00,911 51002 INFO wo3_test odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra)
+2026-11-25 21:26:00,921 51002 INFO wo3_test odoo.modules.loading: loading 50 modules...
+2026-11-25 21:26:01,151 51002 INFO wo3_test odoo.modules.loading: 50 modules loaded in 0.23s, 0 queries (+0 extra)
+2026-11-25 21:26:01,181 51002 INFO wo3_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-25 21:26:01,182 51002 INFO wo3_test odoo.modules.loading: Modules loaded.
+2026-11-25 21:26:01,194 51002 INFO wo3_test odoo.registry: Registry loaded in 0.317s
+2026-11-25 21:26:01,194 51002 INFO wo3_test odoo.service.server: Starting post tests
+2026-11-25 21:26:01,202 51002 INFO wo3_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-25 21:26:01,737 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/b34a167/api_doc.assets.min.js (id:107)
+2026-11-25 21:26:01,737 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [100] (matching /web/assets/_______/api_doc.assets.min.js) because it was replaced with /web/assets/b34a167/api_doc.assets.min.js
+2026-11-25 21:26:02,334 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/c39db23/mail.assets_public.min.js (id:108)
+2026-11-25 21:26:02,335 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [101] (matching /web/assets/_______/mail.assets_public.min.js) because it was replaced with /web/assets/c39db23/mail.assets_public.min.js
+2026-11-25 21:26:02,460 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/400f704/web.assets_frontend_lazy.min.js (id:109)
+2026-11-25 21:26:02,461 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [102] (matching /web/assets/_______/web.assets_frontend_lazy.min.js) because it was replaced with /web/assets/400f704/web.assets_frontend_lazy.min.js
+2026-11-25 21:26:04,361 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/63376a9/web.assets_unit_tests.min.js (id:110)
+2026-11-25 21:26:04,361 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [106] (matching /web/assets/_______/web.assets_unit_tests.min.js) because it was replaced with /web/assets/63376a9/web.assets_unit_tests.min.js
+2026-11-25 21:26:05,079 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/640c53f/web.assets_unit_tests_setup.min.js (id:111)
+2026-11-25 21:26:05,080 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [104] (matching /web/assets/_______/web.assets_unit_tests_setup.min.js) because it was replaced with /web/assets/640c53f/web.assets_unit_tests_setup.min.js
+2026-11-25 21:26:05,222 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d8cdd32/web.assets_web.min.js (id:112)
+2026-11-25 21:26:05,222 51002 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [105] (matching /web/assets/_______/web.assets_web.min.js) because it was replaced with /web/assets/d8cdd32/web.assets_web.min.js
+2026-11-25 21:26:05,253 51002 INFO wo3_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 3.7837629318237305 seconds
+2026-11-25 21:26:05,253 51002 INFO wo3_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.00026226043701171875 seconds
+2026-11-25 21:26:05,500 51002 INFO wo3_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.24714303016662598 seconds
+2026-11-25 21:26:05,506 51002 INFO wo3_test odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
+2026-11-25 21:26:05,506 51002 INFO wo3_test odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
+2026-11-25 21:26:05,854 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome pid: 51012
+2026-11-25 21:26:05,855 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmp2xljurwx_chrome_odoo
+2026-11-25 21:26:05,855 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61821/json/version
+2026-11-25 21:26:05,859 51002 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61821', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-25 21:26:05,992 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Browser version: Chrome/156.0.8078.80
+2026-11-25 21:26:05,993 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61821/json
+2026-11-25 21:26:05,994 51002 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61821', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-25 21:26:06,002 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Websocket url found: ws://127.0.0.1:61821/devtools/page/280A9D4D776F48543FEECBDA576DDD72
+2026-11-25 21:26:06,010 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Enable chrome headless console log notification
+2026-11-25 21:26:06,015 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless enable page notifications
+2026-11-25 21:26:06,022 51002 INFO wo3_test odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-11-25 21:26:06,025 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Setting session cookie in browser
+2026-11-25 21:26:06,026 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Open "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=09aedb2a&id=b5cdc08b&id=6a04e190&id=97014785" in browser
+2026-11-25 21:26:06,026 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigating to: "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=09aedb2a&id=b5cdc08b&id=6a04e190&id=97014785"
+2026-11-25 21:26:06,034 51002 INFO wo3_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-25 21:26:06,059 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=09aedb2a&id=b5cdc08b&id=6a04e190&id=97014785 HTTP/1.1" 200 2146 14 0.003 0.029 ro
+2026-11-25 21:26:06,060 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigation result: {'frameId': '280A9D4D776F48543FEECBDA576DDD72', 'loaderId': '92C63029B4E9F0BCDBE510D7ADD3A649', 'isDownload': False}
+2026-11-25 21:26:06,060 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Waiting for frame '280A9D4D776F48543FEECBDA576DDD72' to stop loading
+2026-11-25 21:26:06,072 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/assets/541eae3/web.assets_unit_tests.min.css HTTP/1.1" 200 10032 2 0.0 0.004 ro
+2026-11-25 21:26:06,077 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/assets/c5fcabf/web.assets_unit_tests_setup.min.css HTTP/1.1" 200 1082982 2 0.0 0.048 ro
+2026-11-25 21:26:06,102 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/assets/640c53f/web.assets_unit_tests_setup.min.js HTTP/1.1" 200 7499108 2 0.0 0.034 ro
+2026-11-25 21:26:06,110 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/assets/63376a9/web.assets_unit_tests.min.js HTTP/1.1" 200 11794396 2 0.0 0.03 ro
+2026-11-25 21:26:06,319 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate ready code "document.readyState === 'complete'"
+2026-11-25 21:26:06,351 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Configuration (click to expand)
+2026-11-25 21:26:06,351 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: Object(bail=0, debug='', debugTest=false, events=3, fps=60, fun=false, headless=true, loglevel=2, manual=false, networkDelay='0', notrycatch=false, order='fifo', preset='desktop', random=0, showdetail='first-fail', timeout=15000, filter='', id='[09aedb2a, b5cdc08b, 6a04e190, 980ed055]', tag='[]')
+2026-11-25 21:26:06,355 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: console.groupEnd
+2026-11-25 21:26:06,355 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Starting test suites
+2026-11-25 21:26:06,355 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate test code ""
+2026-11-25 21:26:06,357 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/bundle/web.ace_lib HTTP/1.1" 200 69 0 0 0.001 ro
+2026-11-25 21:26:06,358 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.002 -
+2026-11-25 21:26:06,365 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:06] "GET /web/assets/d281998/web.ace_lib.min.js HTTP/1.1" 200 747966 2 0.0 0.006 ro
+2026-11-25 21:26:06,371 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/Can be rendered"
+2026-11-25 21:26:06,419 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/CodeEditor shouldn't accepts markup values"
+2026-11-25 21:26:06,485 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/onChange props called when code is edited"
+2026-11-25 21:26:06,552 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/onChange props not called when value props is updated"
+2026-11-25 21:26:06,635 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/Default value correctly set and updates"
+2026-11-25 21:26:06,736 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/Mode props update imports the mode"
+2026-11-25 21:26:06,803 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/Theme props updates imports the theme"
+2026-11-25 21:26:06,869 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/initial value cannot be undone"
+2026-11-25 21:26:06,953 51002 ERROR wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test "@web/core/code_editor/initial value cannot be undone" failed:
+
+Failed assertion:
+
+4. [verifySteps] expected the following steps
+> Expected: [
+  "ace undo",
+]
+> Received: []
+2026-11-25 21:26:06,954 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/cursor position stored by sessionId"
+2026-11-25 21:26:07,105 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/qweb mode readonly attributes"
+2026-11-25 21:26:07,188 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/code_editor/get undo/redo state using editorState prop"
+2026-11-25 21:26:07,288 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/code_editor" ended (passed: 10 / failed: 1 / time: 914 ms)
+2026-11-25 21:26:07,301 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/code_editor (after GC) - used: 43735946 - total: 97070326 - limit: 4395630592 - tests: 11
+2026-11-25 21:26:07,308 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Parameters error handling"
+2026-11-25 21:26:07,419 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Simple sorting in single group"
+2026-11-25 21:26:07,520 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Simple sorting in multiple groups"
+2026-11-25 21:26:07,603 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Sorting in groups with distinct per-axis scrolling"
+2026-11-25 21:26:07,920 51002 ERROR wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test "@web/core/utils/sortable/Sorting in groups with distinct per-axis scrolling" failed:
+
+Failed assertions:
+
+11. [toHaveProperty] 1 element matching ".root" does not have the correct property value (Positive horizontal scrolling right - scrollLeft)
+11.1. (<div.root.d-flex.align-items-end>)
+> Expected: 75
+> Received: 60
+
+20. [toHaveProperty] 1 element matching ".scroll_parent_y" does not have the correct property value (Positive vertical scrolling bottom - scrollTop)
+20.1. (<div.scroll_parent_y>)
+> Expected: 215
+> Received: 200
+2026-11-25 21:26:07,921 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/draggable area contains overflowing visible elements"
+2026-11-25 21:26:08,019 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/draggable area contains overflowing visible elements (RTL)"
+2026-11-25 21:26:08,118 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Dynamically disable sortable feature"
+2026-11-25 21:26:08,285 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Drag has a default tolerance of 10 pixels before initiating the dragging"
+2026-11-25 21:26:08,385 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/Ignore specified elements"
+2026-11-25 21:26:08,585 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/the classes parameters (placeholderElement, helpElement)"
+2026-11-25 21:26:08,686 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/applyChangeOnDrop option"
+2026-11-25 21:26:08,786 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/clone option"
+2026-11-25 21:26:08,885 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/sortable/dragged element is removed from the DOM while being dragged"
+2026-11-25 21:26:09,003 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/utils/sortable" ended (passed: 12 / failed: 1 / time: 1691 ms)
+2026-11-25 21:26:09,014 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/utils/sortable (after GC) - used: 44355988 - total: 98381672 - limit: 4395630592 - tests: 13
+2026-11-25 21:26:09,021 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field without daterange widget"
+2026-11-25 21:26:09,050 51002 INFO wo3_test odoo.http.server: 127.0.0.1 S/4nmSiOrP - [25/Nov/2026 21:26:09] "GET /web/assets/876e1be/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38732 2 0.0 0.004 ro
+2026-11-25 21:26:09,074 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field - interaction with the datepicker"
+2026-11-25 21:26:09,286 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field - interaction with the datepicker (same initial dates)"
+2026-11-25 21:26:09,419 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Date field - interaction with the datepicker"
+2026-11-25 21:26:09,669 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Date field - interaction with the datepicker - empty dates"
+2026-11-25 21:26:09,770 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/date picker should still be present when scrolling outside of it"
+2026-11-25 21:26:09,852 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/DateRangeField with label opens datepicker on click"
+2026-11-25 21:26:09,922 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field manually input value should send utc value to server"
+2026-11-25 21:26:10,019 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Daterange field keyup should not erase end date"
+2026-11-25 21:26:10,102 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Render with initial empty value: date field"
+2026-11-25 21:26:10,236 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Render with initial empty value: datetime field"
+2026-11-25 21:26:10,354 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Render with initial empty value and optional start date"
+2026-11-25 21:26:10,454 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/initial empty date with optional start date"
+2026-11-25 21:26:10,537 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/initial empty date with optional end date"
+2026-11-25 21:26:10,620 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field - open datepicker and toggle range with optional end date"
+2026-11-25 21:26:10,752 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field - open datepicker and toggle range with optional start date"
+2026-11-25 21:26:10,887 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/Datetime field - open datepicker and switch page"
+2026-11-25 21:26:11,038 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related end date, both start date and end date empty"
+2026-11-25 21:26:11,152 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/required: related end date not required, both start date and end date empty"
+2026-11-25 21:26:11,285 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/required: related end date required, both start date and end date empty"
+2026-11-25 21:26:11,418 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/required: related end date not required but required in the view"
+2026-11-25 21:26:11,502 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/required: related end date required but not required in the view"
+2026-11-25 21:26:11,585 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related start date, both start date and end date empty"
+2026-11-25 21:26:11,635 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related end date, start date set and end date empty"
+2026-11-25 21:26:11,719 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related start date, start date set and end date empty"
+2026-11-25 21:26:11,802 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related end date, start date empty and end date set"
+2026-11-25 21:26:11,885 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related start date, start date empty and end date set"
+2026-11-25 21:26:11,968 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related end date, both start date and end date set"
+2026-11-25 21:26:12,017 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related start date, both start date and end date set"
+2026-11-25 21:26:12,135 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/related start date, required, both start date and end date set"
+2026-11-25 21:26:12,185 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange with start date and empty end date"
+2026-11-25 21:26:12,235 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange with empty start date and end date"
+2026-11-25 21:26:12,285 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange: column widths"
+2026-11-25 21:26:12,335 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange: column widths (numeric format)"
+2026-11-25 21:26:12,385 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange: column widths (show_time=false)"
+2026-11-25 21:26:12,435 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange: column widths (no record)"
+2026-11-25 21:26:12,486 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange: start date input width matches its span counterpart"
+2026-11-25 21:26:12,586 51002 ERROR wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test "@web/views/fields/daterange_field/list daterange: start date input width matches its span counterpart" failed:
+
+Failed assertion:
+
+2. [toHaveProperty] 1 element matching ".o_field_daterange input" does not have the correct property value
+2.1. (<input.o_input.cursor-pointer.user-select-none>)
+> Expected: 142
+> Received: 136
+2026-11-25 21:26:12,586 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/list daterange in x2many: open/close picker"
+2026-11-25 21:26:12,752 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/always range: related end date, both start date and end date empty"
+2026-11-25 21:26:12,869 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/there is no arrow between the dates with option always_range if nothing is set and it is readonly"
+2026-11-25 21:26:12,951 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/invalid empty date with optional end date"
+2026-11-25 21:26:13,051 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/invalid empty date with optional start date"
+2026-11-25 21:26:13,151 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/date values are selected eagerly and do not flicker"
+2026-11-25 21:26:13,269 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/update the selected input date after removing the existing date"
+2026-11-25 21:26:13,387 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/daterange with inverted start date and end date"
+2026-11-25 21:26:13,456 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/daterange field in kanban with show_time option"
+2026-11-25 21:26:13,502 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/updating time keeps selected dates"
+2026-11-25 21:26:13,687 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/daterange in readonly with same dates but different hours"
+2026-11-25 21:26:13,735 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/daterange in list view with missing first date"
+2026-11-25 21:26:13,786 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/views/fields/daterange_field/DateRangeField contains a calendar icon on touch devices"
+2026-11-25 21:26:13,835 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/views/fields/daterange_field" ended (passed: 49 / failed: 1 / time: 4805 ms)
+2026-11-25 21:26:13,853 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/views/fields/daterange_field (after GC) - used: 50281712 - total: 117169384 - limit: 4395630592 - tests: 50
+2026-11-25 21:26:13,859 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/webclient/barcode/barcode_scanner/Barcode scanner crop overlay"
+2026-11-25 21:26:28,863 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [ERROR] HootError: test "Barcode scanner crop overlay" timed out after 15000 milliseconds
+    at http://127.0.0.1:8069/web/assets/640c53f/web.assets_unit_tests_setup.min.js:1497:76
+	at error (http://127.0.0.1:8069/web/assets/640c53f/web.assets_unit_tests_setup.min.js:1362:25)
+	at _handleError (http://127.0.0.1:8069/web/assets/640c53f/web.assets_unit_tests_setup.min.js:1597:176)
+
+2026-11-25 21:26:28,866 51002 ERROR wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test "@web/webclient/barcode/barcode_scanner/Barcode scanner crop overlay" failed:
+
+Failed assertions:
+
+1. [assertions] expected at least 1 assertion or query event, but none were run
+
+2. [errors] 1 unverified error(s)
+
+Error during test:
+
+test "Barcode scanner crop overlay" timed out after 15000 milliseconds
+2026-11-25 21:26:28,867 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/webclient/barcode/barcode_scanner/BarcodeVideoScanner onReady props"
+2026-11-25 21:26:28,898 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/webclient/barcode/barcode_scanner/Closing barcode scanner before camera loads should not throw an error"
+2026-11-25 21:26:28,968 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/webclient/barcode/barcode_scanner/Closing barcode scanner while video is loading should not cause errors"
+2026-11-25 21:26:29,051 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/webclient/barcode/barcode_scanner" ended (passed: 3 / failed: 1 / time: 15191 ms)
+2026-11-25 21:26:29,064 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/webclient/barcode/barcode_scanner (after GC) - used: 51138822 - total: 56874334 - limit: 4395630592 - tests: 4
+2026-11-25 21:26:29,072 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] tests done (after GC) - used: 50266721 - total: 57134673 - limit: 4395630592
+2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web" ended (passed: 74 / failed: 4 / time: 22601 ms)
+2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Failed 4 tests (74 passed, total time: 00:00:22)
+2026-11-25 21:26:29,073 51002 ERROR wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: Some tests failed: see above for details
+Failed tests link: http://127.0.0.1:8069/web/tests?preset=desktop&id=5cff33eb&id=54ab8b41&id=39f58170&id=394173ac&debugTest=true&debug=assets
+2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Asking for screenshot
+2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 21:26:29,110 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Screenshot in: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/odoo_tests/wo3_test/screenshots/sc_20261125_212629_109642_test_unit_desktop.png
+2026-11-25 21:26:29,177 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing chrome headless with pid 51012
+2026-11-25 21:26:29,177 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing websocket connection
+2026-11-25 21:26:29,178 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Terminating chrome headless with pid 51012
+2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/odoo_tests/wo3_test/chrome_logs/chrome_log_20261125_212629_237368_test_unit_desktop.txt
+2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "/var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmp2xljurwx_chrome_odoo"
+2026-11-25 21:26:29,260 51002 INFO wo3_test odoo.addons.web.tests.test_js: ======================================================================
+2026-11-25 21:26:29,260 51002 ERROR wo3_test odoo.addons.web.tests.test_js: FAIL: WebSuite.test_unit_desktop
+Traceback (most recent call last):
+  File "~/dev/odoo/addons/web/tests/test_js.py", line 201, in test_unit_desktop
+    self.browser_js(f'/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000{filters}', "", "", login='admin', timeout=timeout, success_signal="[HOOT] Test suite succeeded", error_checker=unit_test_error_checker)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/dev/odoo/odoo/tests/common.py", line 2994, in browser_js
+    self.fail(str(error))
+    ~~~~~~~~~^^^^^^^^^^^^
+AssertionError: Some tests failed: see above for details
+Failed tests link: http://127.0.0.1:8069/web/tests?preset=desktop&id=5cff33eb&id=54ab8b41&id=39f58170&id=394173ac&debugTest=true&debug=assets
+
+2026-11-25 21:26:29,265 51002 INFO wo3_test odoo.addons.base.models.ir_attachment: filestore gc 12 checked, 6 removed
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.service.server: 1 post-tests in 28.08s, 357 queries
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.tests.stats: web: 3 tests 23.77s 45 queries
+2026-11-25 21:26:29,279 51002 ERROR wo3_test odoo.tests.result: 1 failed, 0 error(s) of 1 tests when loading database 'wo3_test'
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.service.server.ThreadedServer: Failed: odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop - Some tests failed: see above for details [...]
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-25 21:26:29,279 51002 INFO wo3_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 21:26:29,401 51002 INFO wo3_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 
