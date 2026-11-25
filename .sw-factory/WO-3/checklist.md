@@ -75,5 +75,5 @@
 - [x] Implementation plan was followed (`implementation-plan.md`)
   Evidence: as planned, plus `withExclusiveLock`, added because hoot's lock stub exposed that the code must not rely on the LockManager's return value, and a cross-tab test.
 - [x] All intended files are present in the working tree
-  Evidence: committed locally on wo-3-protected-crm-storage; the push is blocked by the same GitHub credential problem as WO-2.
+  Evidence: branch wo-3-protected-crm-storage pushed to pujol472-create/odoo (2026-11-25).
 - [x] Work order status updated to `in_review`
