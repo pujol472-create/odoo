@@ -1,0 +1,1 @@
+INFO wo2_smoke odoo.tests.result: 0 failed, 0 error(s) of 34 tests when loading database 'wo2_smoke'

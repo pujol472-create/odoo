@@ -1,0 +1,821 @@
+2026-11-25 19:22:06,060 35699 INFO ? odoo: Odoo version 20.0
+2026-11-25 19:22:06,060 35699 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons', '~/dev/odoo/.sw-factory/WO-2/evidence/addons'])
+2026-11-25 19:22:06,060 35699 INFO ? odoo: database: odoo@localhost:5433
+2026-11-25 19:22:06,339 35699 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-25 19:22:06,341 35699 INFO wo2_probe_fresh odoo.tests.common: Importing test framework
+2026-11-25 19:22:06,350 35699 INFO wo2_probe_fresh odoo.modules.loading: Initializing database wo2_probe_fresh
+2026-11-25 19:22:06,599 35699 WARNING wo2_probe_fresh odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:22:06,599 35699 WARNING wo2_probe_fresh odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:22:06,635 35699 INFO wo2_probe_fresh odoo.modules.loading: loading 1 modules...
+2026-11-25 19:22:06,635 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base (1/1)
+2026-11-25 19:22:06,645 35699 INFO wo2_probe_fresh odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-25 19:22:06,645 35699 INFO wo2_probe_fresh odoo.registry: module base: creating or updating database tables
+2026-11-25 19:22:06,726 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.module.module.menus_by_module in 667 records
+2026-11-25 19:22:06,727 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.module.module.reports_by_module in 667 records
+2026-11-25 19:22:06,727 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.module.module.views_by_module in 667 records
+2026-11-25 19:22:06,753 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.user_id in 1 records
+2026-11-25 19:22:06,754 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.commercial_partner_id in 1 records
+2026-11-25 19:22:06,754 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.complete_name in 1 records
+2026-11-25 19:22:06,755 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.lang in 1 records
+2026-11-25 19:22:06,756 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.commercial_company_name in 1 records
+2026-11-25 19:22:06,756 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.properties in 1 records
+2026-11-25 19:22:06,757 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.partner_share in 1 records
+2026-11-25 19:22:06,764 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.currency.decimal_places in 1 records
+2026-11-25 19:22:06,772 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.company.company_details in 1 records
+2026-11-25 19:22:06,772 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.company.uses_default_logo in 1 records
+2026-11-25 19:22:06,773 35699 INFO wo2_probe_fresh odoo.models: Computing parent_path for table res_company...
+2026-11-25 19:22:06,780 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.users.signature in 1 records
+2026-11-25 19:22:06,780 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.users.share in 1 records
+2026-11-25 19:22:07,182 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res.lang.csv
+2026-11-25 19:22:07,195 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_lang_data.xml
+2026-11-25 19:22:07,208 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_partner_data.xml
+2026-11-25 19:22:07,242 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_currency_data.xml
+2026-11-25 19:22:07,366 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_company_data.xml
+2026-11-25 19:22:07,374 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_users_data.xml
+2026-11-25 19:22:07,589 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/report_paperformat_data.xml
+2026-11-25 19:22:07,594 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res_country_data.xml
+2026-11-25 19:22:07,728 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/clearing_label_data.xml
+2026-11-25 19:22:07,733 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_demo_data.xml
+2026-11-25 19:22:07,737 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/security/base_groups.xml
+2026-11-25 19:22:07,802 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 3 who belonged to [] with changes [(<Command.LINK: 4>, 12, 0)]
+2026-11-25 19:22:07,817 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/wizard_ir_model_menu_create_views.xml
+2026-11-25 19:22:07,820 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/decimal_precision_views.xml
+2026-11-25 19:22:07,824 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_config_views.xml
+2026-11-25 19:22:07,826 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/res.country.state.csv
+2026-11-25 19:22:07,945 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_actions_views.xml
+2026-11-25 19:22:07,984 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_asset_views.xml
+2026-11-25 19:22:07,988 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_config_parameter_views.xml
+2026-11-25 19:22:07,992 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_cron_views.xml
+2026-11-25 19:22:07,999 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_cron_trigger_views.xml
+2026-11-25 19:22:08,003 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_filters_views.xml
+2026-11-25 19:22:08,009 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_mail_server_views.xml
+2026-11-25 19:22:08,014 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_model_views.xml
+2026-11-25 19:22:08,039 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_attachment_views.xml
+2026-11-25 19:22:08,043 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_access_views.xml
+2026-11-25 19:22:08,049 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_sequence_views.xml
+2026-11-25 19:22:08,053 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_ui_menu_views.xml
+2026-11-25 19:22:08,057 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_ui_view_views.xml
+2026-11-25 19:22:08,067 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_default_views.xml
+2026-11-25 19:22:08,071 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_config_parameter_data.xml
+2026-11-25 19:22:08,072 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_cron_data.xml
+2026-11-25 19:22:08,076 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/report/ir_model_report.xml
+2026-11-25 19:22:08,078 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/report/ir_model_templates.xml
+2026-11-25 19:22:08,080 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_logging_views.xml
+2026-11-25 19:22:08,084 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_qweb_widget_templates.xml
+2026-11-25 19:22:08,087 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_module_views.xml
+2026-11-25 19:22:08,096 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_module_category_data.xml
+2026-11-25 19:22:08,107 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_module_module.xml
+2026-11-25 19:22:08,124 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/report/ir_module_reports.xml
+2026-11-25 19:22:08,125 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/report/ir_module_report_templates.xml
+2026-11-25 19:22:08,127 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_module_update_views.xml
+2026-11-25 19:22:08,129 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_language_install_views.xml
+2026-11-25 19:22:08,132 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_import_language_views.xml
+2026-11-25 19:22:08,135 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_module_upgrade_views.xml
+2026-11-25 19:22:08,138 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_module_uninstall_views.xml
+2026-11-25 19:22:08,140 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_export_language_views.xml
+2026-11-25 19:22:08,143 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/wizard/base_partner_merge_views.xml
+2026-11-25 19:22:08,147 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_demo_failure_data.xml
+2026-11-25 19:22:08,151 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/ir_profile_views.xml
+2026-11-25 19:22:08,161 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_company_views.xml
+2026-11-25 19:22:08,166 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_lang_views.xml
+2026-11-25 19:22:08,170 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_partner_views.xml
+2026-11-25 19:22:08,193 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/clearing_label_views.xml
+2026-11-25 19:22:08,194 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_partner_bank_views.xml
+2026-11-25 19:22:08,199 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_country_views.xml
+2026-11-25 19:22:08,203 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_country_group_views.xml
+2026-11-25 19:22:08,206 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_country_state_views.xml
+2026-11-25 19:22:08,210 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_currency_views.xml
+2026-11-25 19:22:08,218 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_groups_views.xml
+2026-11-25 19:22:08,229 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_users_views.xml
+2026-11-25 19:22:08,250 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_users_apikeys_views.xml
+2026-11-25 19:22:08,252 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_device_views.xml
+2026-11-25 19:22:08,258 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_users_identitycheck_views.xml
+2026-11-25 19:22:08,260 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/res_config_settings_views.xml
+2026-11-25 19:22:08,262 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/report_paperformat_views.xml
+2026-11-25 19:22:08,265 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/ir_action_data.xml
+2026-11-25 19:22:08,267 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/data/website.xml
+2026-11-25 19:22:08,269 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/views/base_menus.xml
+2026-11-25 19:22:08,314 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base/security/ir.access.csv
+2026-11-25 19:22:08,392 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:08,405 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base loaded in 1.77s, 8651 queries (+8651 other)
+2026-11-25 19:22:08,405 35699 INFO wo2_probe_fresh odoo.modules.loading: 1 modules loaded in 1.77s, 8651 queries (+8651 extra)
+2026-11-25 19:22:08,410 35699 INFO wo2_probe_fresh odoo.modules.loading: updating modules list
+2026-11-25 19:22:08,411 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-11-25 19:22:08,555 35699 WARNING wo2_probe_fresh odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:22:08,568 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['WO-2 CRM offline probe (tests only)'] to user __system__ #1 via n/a
+2026-11-25 19:22:08,596 35699 INFO wo2_probe_fresh odoo.modules.loading: loading 52 modules...
+2026-11-25 19:22:08,596 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_report_wkhtmltox (2/52)
+2026-11-25 19:22:08,599 35699 INFO wo2_probe_fresh odoo.registry: module base_report_wkhtmltox: creating or updating database tables
+2026-11-25 19:22:08,610 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:08,614 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_report_wkhtmltox loaded in 0.02s, 44 queries (+44 other)
+2026-11-25 19:22:08,614 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module rpc (3/52)
+2026-11-25 19:22:08,619 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:22:08,621 35699 INFO wo2_probe_fresh odoo.modules.loading: Module rpc loaded in 0.01s, 12 queries (+12 other)
+2026-11-25 19:22:08,621 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module web (4/52)
+2026-11-25 19:22:08,632 35699 INFO wo2_probe_fresh odoo.registry: module web: creating or updating database tables
+2026-11-25 19:22:08,758 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/webclient_templates.xml
+2026-11-25 19:22:08,774 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/report_templates.xml
+2026-11-25 19:22:08,802 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/base_document_layout_views.xml
+2026-11-25 19:22:08,808 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/partner_view.xml
+2026-11-25 19:22:08,812 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/speedscope_template.xml
+2026-11-25 19:22:08,813 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/memory_template.xml
+2026-11-25 19:22:08,815 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/speedscope_config_wizard.xml
+2026-11-25 19:22:08,818 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/neutralize_views.xml
+2026-11-25 19:22:08,820 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/views/ir_ui_view_views.xml
+2026-11-25 19:22:08,823 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/data/ir_attachment.xml
+2026-11-25 19:22:08,824 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/data/report_layout.xml
+2026-11-25 19:22:08,837 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web/security/ir.access.csv
+2026-11-25 19:22:08,865 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:08,891 35699 INFO wo2_probe_fresh odoo.modules.loading: Module web loaded in 0.27s, 1384 queries (+1384 other)
+2026-11-25 19:22:08,891 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module api_doc (5/52)
+2026-11-25 19:22:08,895 35699 INFO wo2_probe_fresh odoo.registry: module api_doc: creating or updating database tables
+2026-11-25 19:22:08,902 35699 INFO wo2_probe_fresh odoo.modules.loading: loading api_doc/security/res_groups.xml
+2026-11-25 19:22:08,915 35699 INFO wo2_probe_fresh odoo.modules.loading: loading api_doc/views/docclient.xml
+2026-11-25 19:22:08,920 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:08,922 35699 INFO wo2_probe_fresh odoo.modules.loading: Module api_doc loaded in 0.03s, 91 queries (+91 other)
+2026-11-25 19:22:08,922 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_totp (6/52)
+2026-11-25 19:22:08,929 35699 INFO wo2_probe_fresh odoo.registry: module auth_totp: creating or updating database tables
+2026-11-25 19:22:08,953 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp/data/ir_action_data.xml
+2026-11-25 19:22:08,957 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp/views/res_users_views.xml
+2026-11-25 19:22:08,969 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp/views/templates.xml
+2026-11-25 19:22:08,971 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp/wizard/auth_totp_wizard_views.xml
+2026-11-25 19:22:08,973 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp/security/ir.access.csv
+2026-11-25 19:22:08,984 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:08,987 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_totp loaded in 0.07s, 208 queries (+208 other)
+2026-11-25 19:22:08,987 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_address_extended (7/52)
+2026-11-25 19:22:08,991 35699 INFO wo2_probe_fresh odoo.registry: module base_address_extended: creating or updating database tables
+2026-11-25 19:22:08,995 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.street_name in 5 records
+2026-11-25 19:22:08,995 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.street_number in 5 records
+2026-11-25 19:22:08,996 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.street_number2 in 5 records
+2026-11-25 19:22:09,017 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_address_extended/views/res_city_view.xml
+2026-11-25 19:22:09,025 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_address_extended/views/res_country_view.xml
+2026-11-25 19:22:09,029 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_address_extended/views/res_partner_views.xml
+2026-11-25 19:22:09,033 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_address_extended/security/ir.access.csv
+2026-11-25 19:22:09,042 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,044 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_address_extended loaded in 0.06s, 204 queries (+204 other)
+2026-11-25 19:22:09,044 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_import (8/52)
+2026-11-25 19:22:09,055 35699 INFO wo2_probe_fresh odoo.registry: module base_import: creating or updating database tables
+2026-11-25 19:22:09,184 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_import/security/ir.access.csv
+2026-11-25 19:22:09,211 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,212 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_import loaded in 0.17s, 1130 queries (+1130 other)
+2026-11-25 19:22:09,212 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_import_module (9/52)
+2026-11-25 19:22:09,215 35699 INFO wo2_probe_fresh odoo.registry: module base_import_module: creating or updating database tables
+2026-11-25 19:22:09,233 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_import_module/views/base_import_module_view.xml
+2026-11-25 19:22:09,241 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_import_module/views/ir_module_views.xml
+2026-11-25 19:22:09,251 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_import_module/security/ir.access.csv
+2026-11-25 19:22:09,260 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,263 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_import_module loaded in 0.05s, 172 queries (+172 other)
+2026-11-25 19:22:09,263 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_setup (10/52)
+2026-11-25 19:22:09,267 35699 INFO wo2_probe_fresh odoo.registry: module base_setup: creating or updating database tables
+2026-11-25 19:22:09,282 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_setup/data/base_setup_data.xml
+2026-11-25 19:22:09,284 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_setup/views/res_config_settings_views.xml
+2026-11-25 19:22:09,295 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_setup/views/res_partner_views.xml
+2026-11-25 19:22:09,302 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,305 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_setup loaded in 0.04s, 154 queries (+154 other)
+2026-11-25 19:22:09,305 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module bus (11/52)
+2026-11-25 19:22:09,312 35699 INFO wo2_probe_fresh odoo.registry: module bus: creating or updating database tables
+2026-11-25 19:22:09,345 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,347 35699 INFO wo2_probe_fresh odoo.modules.loading: Module bus loaded in 0.04s, 128 queries (+128 other)
+2026-11-25 19:22:09,347 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module http_routing (12/52)
+2026-11-25 19:22:09,349 35699 INFO wo2_probe_fresh odoo.registry: module http_routing: creating or updating database tables
+2026-11-25 19:22:09,356 35699 INFO wo2_probe_fresh odoo.modules.loading: loading http_routing/views/http_routing_template.xml
+2026-11-25 19:22:09,376 35699 INFO wo2_probe_fresh odoo.modules.loading: loading http_routing/views/res_lang_views.xml
+2026-11-25 19:22:09,386 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,387 35699 INFO wo2_probe_fresh odoo.modules.loading: Module http_routing loaded in 0.04s, 141 queries (+141 other)
+2026-11-25 19:22:09,387 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module mysubscription (13/52)
+2026-11-25 19:22:09,388 35699 INFO wo2_probe_fresh odoo.registry: module mysubscription: creating or updating database tables
+2026-11-25 19:22:09,393 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mysubscription/data/ir_config_parameter_data.xml
+2026-11-25 19:22:09,394 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mysubscription/views/menus.xml
+2026-11-25 19:22:09,397 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,398 35699 INFO wo2_probe_fresh odoo.modules.loading: Module mysubscription loaded in 0.01s, 36 queries (+36 other)
+2026-11-25 19:22:09,398 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module resource (14/52)
+2026-11-25 19:22:09,403 35699 INFO wo2_probe_fresh odoo.registry: module resource: creating or updating database tables
+2026-11-25 19:22:09,405 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.company.tz in 1 records
+2026-11-25 19:22:09,452 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/data/resource_data.xml
+2026-11-25 19:22:09,459 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/data/ir_cron.xml
+2026-11-25 19:22:09,464 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/resource_resource_views.xml
+2026-11-25 19:22:09,474 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/res_company_views.xml
+2026-11-25 19:22:09,477 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/resource_calendar_leaves_views.xml
+2026-11-25 19:22:09,486 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/resource_calendar_attendance_views.xml
+2026-11-25 19:22:09,492 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/resource_calendar_views.xml
+2026-11-25 19:22:09,498 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/views/menuitems.xml
+2026-11-25 19:22:09,502 35699 INFO wo2_probe_fresh odoo.modules.loading: loading resource/security/ir.access.csv
+2026-11-25 19:22:09,516 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,525 35699 INFO wo2_probe_fresh odoo.modules.loading: Module resource loaded in 0.13s, 482 queries (+482 other)
+2026-11-25 19:22:09,525 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module utm (15/52)
+2026-11-25 19:22:09,528 35699 INFO wo2_probe_fresh odoo.registry: module utm: creating or updating database tables
+2026-11-25 19:22:09,560 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/data/utm_medium_data.xml
+2026-11-25 19:22:09,565 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/data/utm_source_data.xml
+2026-11-25 19:22:09,573 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/data/utm_stage_data.xml
+2026-11-25 19:22:09,574 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/data/utm_tag_data.xml
+2026-11-25 19:22:09,576 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_campaign_views.xml
+2026-11-25 19:22:09,588 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_medium_views.xml
+2026-11-25 19:22:09,592 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_source_views.xml
+2026-11-25 19:22:09,596 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_stage_views.xml
+2026-11-25 19:22:09,600 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_tag_views.xml
+2026-11-25 19:22:09,603 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/views/utm_menus.xml
+2026-11-25 19:22:09,610 35699 INFO wo2_probe_fresh odoo.modules.loading: loading utm/security/ir.access.csv
+2026-11-25 19:22:09,623 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,627 35699 INFO wo2_probe_fresh odoo.modules.loading: Module utm loaded in 0.10s, 433 queries (+433 other)
+2026-11-25 19:22:09,627 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module web_hierarchy (16/52)
+2026-11-25 19:22:09,641 35699 INFO wo2_probe_fresh odoo.registry: module web_hierarchy: creating or updating database tables
+2026-11-25 19:22:09,782 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,782 35699 INFO wo2_probe_fresh odoo.modules.loading: Module web_hierarchy loaded in 0.16s, 912 queries (+912 other)
+2026-11-25 19:22:09,782 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module web_tour (17/52)
+2026-11-25 19:22:09,786 35699 INFO wo2_probe_fresh odoo.registry: module web_tour: creating or updating database tables
+2026-11-25 19:22:09,787 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.users.tour_enabled in 4 records
+2026-11-25 19:22:09,811 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web_tour/views/tour_views.xml
+2026-11-25 19:22:09,823 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web_tour/security/ir.access.csv
+2026-11-25 19:22:09,834 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,836 35699 INFO wo2_probe_fresh odoo.modules.loading: Module web_tour loaded in 0.05s, 206 queries (+206 other)
+2026-11-25 19:22:09,836 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_passkey (18/52)
+2026-11-25 19:22:09,850 35699 INFO wo2_probe_fresh odoo.registry: module auth_passkey: creating or updating database tables
+2026-11-25 19:22:09,871 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey/views/auth_passkey_key_views.xml
+2026-11-25 19:22:09,879 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey/views/auth_passkey_login_templates.xml
+2026-11-25 19:22:09,883 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey/views/res_users_identitycheck_views.xml
+2026-11-25 19:22:09,887 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey/views/res_users_views.xml
+2026-11-25 19:22:09,893 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey/security/ir.access.csv
+2026-11-25 19:22:09,904 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:09,906 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_passkey loaded in 0.07s, 214 queries (+214 other)
+2026-11-25 19:22:09,906 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module html_editor (19/52)
+2026-11-25 19:22:09,953 35699 INFO wo2_probe_fresh odoo.registry: module html_editor: creating or updating database tables
+2026-11-25 19:22:10,106 35699 INFO wo2_probe_fresh odoo.modules.loading: loading html_editor/security/ir.access.csv
+2026-11-25 19:22:10,138 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:10,145 35699 INFO wo2_probe_fresh odoo.modules.loading: Module html_editor loaded in 0.24s, 1320 queries (+1320 other)
+2026-11-25 19:22:10,145 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module iap (20/52)
+2026-11-25 19:22:10,148 35699 INFO wo2_probe_fresh odoo.registry: module iap: creating or updating database tables
+2026-11-25 19:22:10,175 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap/data/services.xml
+2026-11-25 19:22:10,177 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap/views/iap_views.xml
+2026-11-25 19:22:10,188 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap/views/res_config_settings.xml
+2026-11-25 19:22:10,192 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap/views/res_users_views.xml
+2026-11-25 19:22:10,194 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap/security/ir.access.csv
+2026-11-25 19:22:10,206 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:10,207 35699 INFO wo2_probe_fresh odoo.modules.loading: Module iap loaded in 0.06s, 243 queries (+243 other)
+2026-11-25 19:22:10,207 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module mail (21/52)
+2026-11-25 19:22:10,232 35699 INFO wo2_probe_fresh odoo.registry: module mail: creating or updating database tables
+2026-11-25 19:22:10,302 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.partner_ids
+2026-11-25 19:22:10,303 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_user_id in 10 records
+2026-11-25 19:22:10,303 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_type_id in 10 records
+2026-11-25 19:22:10,303 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.template_id in 10 records
+2026-11-25 19:22:10,304 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_plan_id in 10 records
+2026-11-25 19:22:10,304 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_date_deadline_range in 10 records
+2026-11-25 19:22:10,304 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_role_id in 10 records
+2026-11-25 19:22:10,305 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_summary in 10 records
+2026-11-25 19:22:10,305 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.followers_type in 10 records
+2026-11-25 19:22:10,305 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.followers_partner_field_name in 10 records
+2026-11-25 19:22:10,306 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_date_deadline_range_type in 10 records
+2026-11-25 19:22:10,306 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_user_type in 10 records
+2026-11-25 19:22:10,306 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.activity_user_field_name in 10 records
+2026-11-25 19:22:10,306 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.log_note_note in 10 records
+2026-11-25 19:22:10,307 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.mail_post_autofollow in 10 records
+2026-11-25 19:22:10,359 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.email_normalized in 5 records
+2026-11-25 19:22:10,366 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of mail.compose.message.attachment_ids
+2026-11-25 19:22:10,367 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of mail.compose.message.partner_ids
+2026-11-25 19:22:10,367 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of mail.compose.message.partner_cc_ids
+2026-11-25 19:22:10,370 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of mail.activity.schedule.plan_available_ids
+2026-11-25 19:22:10,828 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_groups.xml
+2026-11-25 19:22:10,862 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_activity_schedule_views.xml
+2026-11-25 19:22:10,868 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_blacklist_remove_views.xml
+2026-11-25 19:22:10,870 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_compose_message_views.xml
+2026-11-25 19:22:10,877 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_template_preview_views.xml
+2026-11-25 19:22:10,880 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_followers_edit_views.xml
+2026-11-25 19:22:10,883 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/wizard/mail_template_reset_views.xml
+2026-11-25 19:22:10,886 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/fetchmail_views.xml
+2026-11-25 19:22:10,891 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_access_views.xml
+2026-11-25 19:22:10,895 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_cron_views.xml
+2026-11-25 19:22:10,898 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_filters_views.xml
+2026-11-25 19:22:10,905 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_mail_server_views.xml
+2026-11-25 19:22:10,907 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_ui_view_views.xml
+2026-11-25 19:22:10,910 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_message_subtype_views.xml
+2026-11-25 19:22:10,914 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_notification_views.xml
+2026-11-25 19:22:10,918 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_message_views.xml
+2026-11-25 19:22:10,929 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_message_schedule_views.xml
+2026-11-25 19:22:10,933 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_mail_views.xml
+2026-11-25 19:22:10,941 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_followers_views.xml
+2026-11-25 19:22:10,944 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_ice_server_views.xml
+2026-11-25 19:22:10,950 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss_category_views.xml
+2026-11-25 19:22:10,955 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss_channel_member_views.xml
+2026-11-25 19:22:10,959 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss_channel_rtc_session_views.xml
+2026-11-25 19:22:10,964 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_link_preview_views.xml
+2026-11-25 19:22:10,968 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss/discuss_gif_favorite_views.xml
+2026-11-25 19:22:10,971 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss_channel_views.xml
+2026-11-25 19:22:10,984 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_canned_response_views.xml
+2026-11-25 19:22:10,991 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_role_views.xml
+2026-11-25 19:22:10,996 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_activity_views.xml
+2026-11-25 19:22:11,040 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_activity_plan_views.xml
+2026-11-25 19:22:11,050 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_activity_plan_template_views.xml
+2026-11-25 19:22:11,054 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_config_settings_views.xml
+2026-11-25 19:22:11,062 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_templates_chatter.xml
+2026-11-25 19:22:11,069 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/ir_config_parameter_data.xml
+2026-11-25 19:22:11,071 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/res_partner_data.xml
+2026-11-25 19:22:11,101 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_message_subtype_data.xml
+2026-11-25 19:22:11,105 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_templates_email_layouts.xml
+2026-11-25 19:22:11,111 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_templates_mailgateway.xml
+2026-11-25 19:22:11,117 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/discuss_channel_data.xml
+2026-11-25 19:22:11,134 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_activity_type_data.xml
+2026-11-25 19:22:11,138 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/security_notifications_templates.xml
+2026-11-25 19:22:11,141 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/ir_cron_data.xml
+2026-11-25 19:22:11,189 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/ir_actions_data.xml
+2026-11-25 19:22:11,192 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss_public_templates.xml
+2026-11-25 19:22:11,194 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_alias_domain_views.xml
+2026-11-25 19:22:11,200 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_alias_views.xml
+2026-11-25 19:22:11,206 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_attachment_views.xml
+2026-11-25 19:22:11,208 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_gateway_allowed_views.xml
+2026-11-25 19:22:11,212 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_guest_views.xml
+2026-11-25 19:22:11,215 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_message_reaction_views.xml
+2026-11-25 19:22:11,219 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_templates_public.xml
+2026-11-25 19:22:11,221 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_users_views.xml
+2026-11-25 19:22:11,230 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_users_settings_views.xml
+2026-11-25 19:22:11,234 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_template_views.xml
+2026-11-25 19:22:11,240 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_actions_server_views.xml
+2026-11-25 19:22:11,245 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/ir_model_views.xml
+2026-11-25 19:22:11,252 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_partner_views.xml
+2026-11-25 19:22:11,267 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_blacklist_views.xml
+2026-11-25 19:22:11,272 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_menus.xml
+2026-11-25 19:22:11,315 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/discuss/discuss_call_history_views.xml
+2026-11-25 19:22:11,320 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/res_company_views.xml
+2026-11-25 19:22:11,322 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/views/mail_scheduled_message_views.xml
+2026-11-25 19:22:11,324 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_canned_response_data.xml
+2026-11-25 19:22:11,327 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/mail_templates_invite.xml
+2026-11-25 19:22:11,330 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/data/web_tour_tour.xml
+2026-11-25 19:22:11,331 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail/security/ir.access.csv
+2026-11-25 19:22:11,419 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:11,432 35699 INFO wo2_probe_fresh odoo.modules.loading: Module mail loaded in 1.23s, 5694 queries (+5695 other)
+2026-11-25 19:22:11,432 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module web_unsplash (22/52)
+2026-11-25 19:22:11,438 35699 INFO wo2_probe_fresh odoo.registry: module web_unsplash: creating or updating database tables
+2026-11-25 19:22:11,456 35699 INFO wo2_probe_fresh odoo.modules.loading: loading web_unsplash/views/res_config_settings_view.xml
+2026-11-25 19:22:11,472 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:11,473 35699 INFO wo2_probe_fresh odoo.modules.loading: Module web_unsplash loaded in 0.04s, 114 queries (+114 other)
+2026-11-25 19:22:11,473 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_signup (23/52)
+2026-11-25 19:22:11,479 35699 INFO wo2_probe_fresh odoo.registry: module auth_signup: creating or updating database tables
+2026-11-25 19:22:11,510 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/data/ir_config_parameter_data.xml
+2026-11-25 19:22:11,512 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/data/ir_cron_data.xml
+2026-11-25 19:22:11,525 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/data/mail_template_data.xml
+2026-11-25 19:22:11,543 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/views/res_config_settings_views.xml
+2026-11-25 19:22:11,551 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/views/res_users_views.xml
+2026-11-25 19:22:11,562 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/views/auth_signup_login_templates.xml
+2026-11-25 19:22:11,569 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/views/auth_signup_templates_email.xml
+2026-11-25 19:22:11,571 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_signup/views/webclient_templates.xml
+2026-11-25 19:22:11,578 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:11,581 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_signup loaded in 0.11s, 268 queries (+268 other)
+2026-11-25 19:22:11,581 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_totp_mail (24/52)
+2026-11-25 19:22:11,586 35699 INFO wo2_probe_fresh odoo.registry: module auth_totp_mail: creating or updating database tables
+2026-11-25 19:22:11,603 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/data/ir_action_data.xml
+2026-11-25 19:22:11,620 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/data/mail_template_data.xml
+2026-11-25 19:22:11,630 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/data/security_notifications_template.xml
+2026-11-25 19:22:11,633 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/views/res_config_settings_views.xml
+2026-11-25 19:22:11,641 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/views/res_users_views.xml
+2026-11-25 19:22:11,649 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_mail/views/templates.xml
+2026-11-25 19:22:11,654 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:11,657 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_totp_mail loaded in 0.08s, 199 queries (+199 other)
+2026-11-25 19:22:11,657 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_install_request (25/52)
+2026-11-25 19:22:11,660 35699 INFO wo2_probe_fresh odoo.registry: module base_install_request: creating or updating database tables
+2026-11-25 19:22:11,682 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_install_request/wizard/base_module_install_request_views.xml
+2026-11-25 19:22:11,692 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_install_request/data/mail_templates.xml
+2026-11-25 19:22:11,694 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_install_request/data/mail_templates_module_install.xml
+2026-11-25 19:22:11,696 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_install_request/views/ir_module_module_views.xml
+2026-11-25 19:22:11,701 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_install_request/security/ir.access.csv
+2026-11-25 19:22:11,719 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:11,719 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_install_request loaded in 0.06s, 187 queries (+187 other)
+2026-11-25 19:22:11,719 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module calendar (26/52)
+2026-11-25 19:22:11,732 35699 INFO wo2_probe_fresh odoo.registry: module calendar: creating or updating database tables
+2026-11-25 19:22:11,745 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of calendar.event.alarm_ids
+2026-11-25 19:22:11,757 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.users.primary_calendar_id in 4 records
+2026-11-25 19:22:11,761 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of calendar.event.archive.or.unlink.wizard.recipient_ids
+2026-11-25 19:22:11,860 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/calendar_cron.xml
+2026-11-25 19:22:11,872 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/mail_templates_chatter.xml
+2026-11-25 19:22:11,875 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/mail_template_data.xml
+2026-11-25 19:22:11,887 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/calendar_data.xml
+2026-11-25 19:22:11,893 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/mail_activity_type_data.xml
+2026-11-25 19:22:11,895 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/data/mail_message_subtype_data.xml
+2026-11-25 19:22:11,897 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/mail_activity_views.xml
+2026-11-25 19:22:11,906 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/calendar_calendar_views.xml
+2026-11-25 19:22:11,910 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/calendar_templates.xml
+2026-11-25 19:22:11,912 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/calendar_user_views.xml
+2026-11-25 19:22:11,914 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/calendar_views.xml
+2026-11-25 19:22:11,957 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/res_config_settings_views.xml
+2026-11-25 19:22:11,962 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/res_partner_views.xml
+2026-11-25 19:22:11,967 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/views/res_users_views.xml
+2026-11-25 19:22:11,974 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/wizard/calendar_event_archive_or_unlink_wizard.xml
+2026-11-25 19:22:11,976 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/wizard/calendar_event_multi_archive_or_unlink_wizard.xml
+2026-11-25 19:22:11,978 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/wizard/mail_activity_schedule_views.xml
+2026-11-25 19:22:11,982 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar/security/ir.access.csv
+2026-11-25 19:22:12,012 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,017 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:22:12,042 35699 INFO wo2_probe_fresh odoo.modules.loading: Module calendar loaded in 0.32s, 1064 queries (+1064 other)
+2026-11-25 19:22:12,042 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module contacts (27/52)
+2026-11-25 19:22:12,048 35699 INFO wo2_probe_fresh odoo.registry: module contacts: creating or updating database tables
+2026-11-25 19:22:12,065 35699 INFO wo2_probe_fresh odoo.modules.loading: loading contacts/views/contact_views.xml
+2026-11-25 19:22:12,096 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,097 35699 INFO wo2_probe_fresh odoo.modules.loading: Module contacts loaded in 0.06s, 204 queries (+204 other)
+2026-11-25 19:22:12,097 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module google_gmail (28/52)
+2026-11-25 19:22:12,103 35699 INFO wo2_probe_fresh odoo.registry: module google_gmail: creating or updating database tables
+2026-11-25 19:22:12,124 35699 INFO wo2_probe_fresh odoo.modules.loading: loading google_gmail/views/fetchmail_server_views.xml
+2026-11-25 19:22:12,131 35699 INFO wo2_probe_fresh odoo.modules.loading: loading google_gmail/views/ir_mail_server_views.xml
+2026-11-25 19:22:12,135 35699 INFO wo2_probe_fresh odoo.modules.loading: loading google_gmail/views/res_config_settings_views.xml
+2026-11-25 19:22:12,141 35699 INFO wo2_probe_fresh odoo.modules.loading: loading google_gmail/views/templates.xml
+2026-11-25 19:22:12,146 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,148 35699 INFO wo2_probe_fresh odoo.modules.loading: Module google_gmail loaded in 0.05s, 148 queries (+148 other)
+2026-11-25 19:22:12,148 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module iap_mail (29/52)
+2026-11-25 19:22:12,150 35699 INFO wo2_probe_fresh odoo.registry: module iap_mail: creating or updating database tables
+2026-11-25 19:22:12,161 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap_mail/data/mail_templates.xml
+2026-11-25 19:22:12,166 35699 INFO wo2_probe_fresh odoo.modules.loading: loading iap_mail/views/iap_views.xml
+2026-11-25 19:22:12,176 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,177 35699 INFO wo2_probe_fresh odoo.modules.loading: Module iap_mail loaded in 0.03s, 77 queries (+77 other)
+2026-11-25 19:22:12,177 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module mail_bot (30/52)
+2026-11-25 19:22:12,182 35699 INFO wo2_probe_fresh odoo.registry: module mail_bot: creating or updating database tables
+2026-11-25 19:22:12,198 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail_bot/views/res_users_views.xml
+2026-11-25 19:22:12,209 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail_bot/data/mailbot_data.xml
+2026-11-25 19:22:12,221 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,221 35699 INFO wo2_probe_fresh odoo.modules.loading: Module mail_bot loaded in 0.04s, 128 queries (+128 other)
+2026-11-25 19:22:12,221 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module microsoft_outlook (31/52)
+2026-11-25 19:22:12,227 35699 INFO wo2_probe_fresh odoo.registry: module microsoft_outlook: creating or updating database tables
+2026-11-25 19:22:12,246 35699 INFO wo2_probe_fresh odoo.modules.loading: loading microsoft_outlook/views/fetchmail_server_views.xml
+2026-11-25 19:22:12,254 35699 INFO wo2_probe_fresh odoo.modules.loading: loading microsoft_outlook/views/ir_mail_server_views.xml
+2026-11-25 19:22:12,258 35699 INFO wo2_probe_fresh odoo.modules.loading: loading microsoft_outlook/views/res_config_settings_views.xml
+2026-11-25 19:22:12,264 35699 INFO wo2_probe_fresh odoo.modules.loading: loading microsoft_outlook/views/templates.xml
+2026-11-25 19:22:12,269 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,270 35699 INFO wo2_probe_fresh odoo.modules.loading: Module microsoft_outlook loaded in 0.05s, 151 queries (+151 other)
+2026-11-25 19:22:12,270 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module phone_validation (32/52)
+2026-11-25 19:22:12,305 35699 INFO wo2_probe_fresh odoo.registry: module phone_validation: creating or updating database tables
+2026-11-25 19:22:12,311 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.partner.phone_sanitized in 5 records
+2026-11-25 19:22:12,551 35699 INFO wo2_probe_fresh odoo.modules.loading: loading phone_validation/views/phone_blacklist_views.xml
+2026-11-25 19:22:12,565 35699 INFO wo2_probe_fresh odoo.modules.loading: loading phone_validation/views/res_partner_views.xml
+2026-11-25 19:22:12,579 35699 INFO wo2_probe_fresh odoo.modules.loading: loading phone_validation/wizard/mail_activity_schedule_views.xml
+2026-11-25 19:22:12,583 35699 INFO wo2_probe_fresh odoo.modules.loading: loading phone_validation/wizard/phone_blacklist_remove_view.xml
+2026-11-25 19:22:12,584 35699 INFO wo2_probe_fresh odoo.modules.loading: loading phone_validation/security/ir.access.csv
+2026-11-25 19:22:12,629 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,633 35699 INFO wo2_probe_fresh odoo.modules.loading: Module phone_validation loaded in 0.36s, 2222 queries (+2222 other)
+2026-11-25 19:22:12,633 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module privacy_lookup (33/52)
+2026-11-25 19:22:12,640 35699 INFO wo2_probe_fresh odoo.registry: module privacy_lookup: creating or updating database tables
+2026-11-25 19:22:12,672 35699 INFO wo2_probe_fresh odoo.modules.loading: loading privacy_lookup/wizard/privacy_lookup_wizard_views.xml
+2026-11-25 19:22:12,698 35699 INFO wo2_probe_fresh odoo.modules.loading: loading privacy_lookup/views/privacy_log_views.xml
+2026-11-25 19:22:12,704 35699 INFO wo2_probe_fresh odoo.modules.loading: loading privacy_lookup/data/ir_actions_server_data.xml
+2026-11-25 19:22:12,712 35699 INFO wo2_probe_fresh odoo.modules.loading: loading privacy_lookup/security/ir.access.csv
+2026-11-25 19:22:12,724 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,728 35699 INFO wo2_probe_fresh odoo.modules.loading: Module privacy_lookup loaded in 0.09s, 322 queries (+322 other)
+2026-11-25 19:22:12,728 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module resource_mail (34/52)
+2026-11-25 19:22:12,732 35699 INFO wo2_probe_fresh odoo.registry: module resource_mail: creating or updating database tables
+2026-11-25 19:22:12,742 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,743 35699 INFO wo2_probe_fresh odoo.modules.loading: Module resource_mail loaded in 0.01s, 34 queries (+34 other)
+2026-11-25 19:22:12,743 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module sales_team (35/52)
+2026-11-25 19:22:12,748 35699 INFO wo2_probe_fresh odoo.registry: module sales_team: creating or updating database tables
+2026-11-25 19:22:12,754 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of res.users.sale_team_id in 4 records
+2026-11-25 19:22:12,785 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/security/sales_team_security.xml
+2026-11-25 19:22:12,817 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/data/crm_team_data.xml
+2026-11-25 19:22:12,832 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/views/crm_tag_views.xml
+2026-11-25 19:22:12,839 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/views/crm_team_views.xml
+2026-11-25 19:22:12,849 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/views/crm_team_member_views.xml
+2026-11-25 19:22:12,860 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/views/mail_activity_views.xml
+2026-11-25 19:22:12,861 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sales_team/security/ir.access.csv
+2026-11-25 19:22:12,877 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,878 35699 INFO wo2_probe_fresh odoo.modules.loading: Module sales_team loaded in 0.14s, 472 queries (+472 other)
+2026-11-25 19:22:12,878 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module partner_autocomplete (36/52)
+2026-11-25 19:22:12,886 35699 INFO wo2_probe_fresh odoo.registry: module partner_autocomplete: creating or updating database tables
+2026-11-25 19:22:12,911 35699 INFO wo2_probe_fresh odoo.modules.loading: loading partner_autocomplete/views/res_company_views.xml
+2026-11-25 19:22:12,920 35699 INFO wo2_probe_fresh odoo.modules.loading: loading partner_autocomplete/views/res_config_settings_views.xml
+2026-11-25 19:22:12,924 35699 INFO wo2_probe_fresh odoo.modules.loading: loading partner_autocomplete/views/res_partner_views.xml
+2026-11-25 19:22:12,938 35699 INFO wo2_probe_fresh odoo.modules.loading: loading partner_autocomplete/data/iap_service_data.xml
+2026-11-25 19:22:12,942 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:12,945 35699 INFO wo2_probe_fresh odoo.modules.loading: Module partner_autocomplete loaded in 0.07s, 179 queries (+179 other)
+2026-11-25 19:22:12,945 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module portal (37/52)
+2026-11-25 19:22:12,959 35699 INFO wo2_probe_fresh odoo.registry: module portal: creating or updating database tables
+2026-11-25 19:22:13,033 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/data/mail_templates.xml
+2026-11-25 19:22:13,038 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/data/portal_entry_data.xml
+2026-11-25 19:22:13,043 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/views/address_templates.xml
+2026-11-25 19:22:13,055 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/views/mail_templates_public.xml
+2026-11-25 19:22:13,058 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/views/portal_templates.xml
+2026-11-25 19:22:13,094 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/views/res_config_settings_views.xml
+2026-11-25 19:22:13,104 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/wizard/portal_share_views.xml
+2026-11-25 19:22:13,107 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/wizard/portal_wizard_views.xml
+2026-11-25 19:22:13,119 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal/security/ir.access.csv
+2026-11-25 19:22:13,141 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,147 35699 INFO wo2_probe_fresh odoo.modules.loading: Module portal loaded in 0.20s, 707 queries (+707 other)
+2026-11-25 19:22:13,147 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module sms (38/52)
+2026-11-25 19:22:13,162 35699 INFO wo2_probe_fresh odoo.registry: module sms: creating or updating database tables
+2026-11-25 19:22:13,165 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of ir.actions.server.sms_template_id in 31 records
+2026-11-25 19:22:13,269 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/data/iap_service_data.xml
+2026-11-25 19:22:13,271 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/data/ir_cron_data.xml
+2026-11-25 19:22:13,283 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_account_code_views.xml
+2026-11-25 19:22:13,292 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_account_phone_views.xml
+2026-11-25 19:22:13,294 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_account_sender_views.xml
+2026-11-25 19:22:13,296 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_composer_views.xml
+2026-11-25 19:22:13,300 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_template_preview_views.xml
+2026-11-25 19:22:13,303 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/wizard/sms_template_reset_views.xml
+2026-11-25 19:22:13,306 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/ir_actions_server_views.xml
+2026-11-25 19:22:13,311 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/mail_notification_views.xml
+2026-11-25 19:22:13,316 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/res_config_settings_views.xml
+2026-11-25 19:22:13,321 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/res_partner_views.xml
+2026-11-25 19:22:13,326 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/iap_account_views.xml
+2026-11-25 19:22:13,330 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/sms_sms_views.xml
+2026-11-25 19:22:13,340 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/views/sms_template_views.xml
+2026-11-25 19:22:13,347 35699 INFO wo2_probe_fresh odoo.modules.loading: loading sms/security/ir.access.csv
+2026-11-25 19:22:13,373 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,378 35699 INFO wo2_probe_fresh odoo.modules.loading: Module sms loaded in 0.23s, 860 queries (+860 other)
+2026-11-25 19:22:13,378 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_passkey_portal (39/52)
+2026-11-25 19:22:13,384 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_passkey_portal/views/templates.xml
+2026-11-25 19:22:13,392 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-25 19:22:13,393 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_passkey_portal loaded in 0.02s, 24 queries (+24 other)
+2026-11-25 19:22:13,393 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module auth_totp_portal (40/52)
+2026-11-25 19:22:13,398 35699 INFO wo2_probe_fresh odoo.registry: module auth_totp_portal: creating or updating database tables
+2026-11-25 19:22:13,407 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_portal/views/templates.xml
+2026-11-25 19:22:13,414 35699 INFO wo2_probe_fresh odoo.modules.loading: loading auth_totp_portal/security/ir.access.csv
+2026-11-25 19:22:13,426 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,427 35699 INFO wo2_probe_fresh odoo.modules.loading: Module auth_totp_portal loaded in 0.03s, 106 queries (+106 other)
+2026-11-25 19:22:13,427 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module calendar_sms (41/52)
+2026-11-25 19:22:13,430 35699 INFO wo2_probe_fresh odoo.registry: module calendar_sms: creating or updating database tables
+2026-11-25 19:22:13,431 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of calendar.alarm.sms_template_id in 8 records
+2026-11-25 19:22:13,447 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar_sms/data/sms_data.xml
+2026-11-25 19:22:13,450 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar_sms/views/calendar_alarm_views.xml
+2026-11-25 19:22:13,457 35699 INFO wo2_probe_fresh odoo.modules.loading: loading calendar_sms/views/calendar_views.xml
+2026-11-25 19:22:13,467 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,469 35699 INFO wo2_probe_fresh odoo.modules.loading: Module calendar_sms loaded in 0.04s, 122 queries (+122 other)
+2026-11-25 19:22:13,469 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module digest (42/52)
+2026-11-25 19:22:13,476 35699 INFO wo2_probe_fresh odoo.registry: module digest: creating or updating database tables
+2026-11-25 19:22:13,513 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/data/digest_data.xml
+2026-11-25 19:22:13,520 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/data/digest_tips_data.xml
+2026-11-25 19:22:13,526 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/data/ir_cron_data.xml
+2026-11-25 19:22:13,539 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/data/res_config_settings_data.xml
+2026-11-25 19:22:13,541 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/views/digest_views.xml
+2026-11-25 19:22:13,559 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/views/digest_templates.xml
+2026-11-25 19:22:13,561 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/views/res_config_settings_views.xml
+2026-11-25 19:22:13,566 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/wizard/digest_test_views.xml
+2026-11-25 19:22:13,568 35699 INFO wo2_probe_fresh odoo.modules.loading: loading digest/security/ir.access.csv
+2026-11-25 19:22:13,584 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,585 35699 INFO wo2_probe_fresh odoo.modules.loading: Module digest loaded in 0.12s, 397 queries (+397 other)
+2026-11-25 19:22:13,585 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module portal_discuss (43/52)
+2026-11-25 19:22:13,590 35699 INFO wo2_probe_fresh odoo.registry: module portal_discuss: creating or updating database tables
+2026-11-25 19:22:13,602 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal_discuss/data/portal_entry_data.xml
+2026-11-25 19:22:13,605 35699 INFO wo2_probe_fresh odoo.modules.loading: loading portal_discuss/views/portal_templates.xml
+2026-11-25 19:22:13,611 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,612 35699 INFO wo2_probe_fresh odoo.modules.loading: Module portal_discuss loaded in 0.03s, 84 queries (+84 other)
+2026-11-25 19:22:13,612 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module base_automation (44/52)
+2026-11-25 19:22:13,618 35699 INFO wo2_probe_fresh odoo.registry: module base_automation: creating or updating database tables
+2026-11-25 19:22:13,620 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of base.automation.on_change_field_ids
+2026-11-25 19:22:13,621 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of base.automation.trigger_field_ids
+2026-11-25 19:22:13,650 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_automation/data/base_automation_data.xml
+2026-11-25 19:22:13,664 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_automation/data/digest_data.xml
+2026-11-25 19:22:13,665 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_automation/views/base_automation_views.xml
+2026-11-25 19:22:13,680 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_automation/views/ir_actions_server_views.xml
+2026-11-25 19:22:13,685 35699 INFO wo2_probe_fresh odoo.modules.loading: loading base_automation/security/ir.access.csv
+2026-11-25 19:22:13,697 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:13,701 35699 INFO wo2_probe_fresh odoo.modules.loading: Module base_automation loaded in 0.09s, 258 queries (+258 other)
+2026-11-25 19:22:13,701 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module crm (45/52)
+2026-11-25 19:22:13,715 35699 INFO wo2_probe_fresh odoo.registry: module crm: creating or updating database tables
+2026-11-25 19:22:13,751 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of crm.lead2opportunity.partner.mass.duplicated_lead_ids
+2026-11-25 19:22:13,752 35699 INFO wo2_probe_fresh odoo.fields: Prepare computation of crm.lead2opportunity.partner.mass.duplicated_lead_ids_domain
+2026-11-25 19:22:13,798 35699 INFO wo2_probe_fresh odoo.addons.mail.models.mail_alias_mixin: Mail alias created for crm.team Sales (id 1)
+2026-11-25 19:22:13,799 35699 INFO wo2_probe_fresh odoo.addons.mail.models.mail_alias_mixin: Mail alias created for crm.team Point of Sale (id 3)
+2026-11-25 19:22:13,799 35699 INFO wo2_probe_fresh odoo.addons.mail.models.mail_alias_mixin: Mail alias created for crm.team Website (id 2)
+2026-11-25 19:22:13,877 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/security/crm_security.xml
+2026-11-25 19:22:13,895 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_lead_merge_template.xml
+2026-11-25 19:22:13,899 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_lead_prediction_data.xml
+2026-11-25 19:22:13,922 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_lost_reason_data.xml
+2026-11-25 19:22:13,925 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_stage_data.xml
+2026-11-25 19:22:13,927 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_team_data.xml
+2026-11-25 19:22:13,936 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/digest_data.xml
+2026-11-25 19:22:13,942 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/ir_cron_data.xml
+2026-11-25 19:22:13,948 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/mail_message_subtype_data.xml
+2026-11-25 19:22:13,955 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_recurring_plan_data.xml
+2026-11-25 19:22:13,957 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/mail_templates.xml
+2026-11-25 19:22:13,960 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/data/crm_tour.xml
+2026-11-25 19:22:13,961 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/wizard/crm_lead_lost_views.xml
+2026-11-25 19:22:13,967 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/wizard/crm_lead_to_opportunity_mass_views.xml
+2026-11-25 19:22:13,971 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/wizard/crm_merge_opportunities_views.xml
+2026-11-25 19:22:13,973 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/wizard/crm_lead_pls_update_views.xml
+2026-11-25 19:22:13,978 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/calendar_views.xml
+2026-11-25 19:22:13,982 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_recurring_plan_views.xml
+2026-11-25 19:22:13,985 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_lost_reason_views.xml
+2026-11-25 19:22:13,990 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_stage_views.xml
+2026-11-25 19:22:13,995 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_lead_views.xml
+2026-11-25 19:22:14,058 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_team_member_views.xml
+2026-11-25 19:22:14,069 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/digest_views.xml
+2026-11-25 19:22:14,073 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/mail_activity_plan_views.xml
+2026-11-25 19:22:14,074 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/mail_activity_views.xml
+2026-11-25 19:22:14,075 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/res_config_settings_views.xml
+2026-11-25 19:22:14,082 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/res_partner_views.xml
+2026-11-25 19:22:14,086 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/utm_campaign_views.xml
+2026-11-25 19:22:14,091 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/report/crm_activity_report_views.xml
+2026-11-25 19:22:14,098 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/report/crm_opportunity_report_views.xml
+2026-11-25 19:22:14,114 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_team_views.xml
+2026-11-25 19:22:14,132 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_menu_views.xml
+2026-11-25 19:22:14,160 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_helper_templates.xml
+2026-11-25 19:22:14,162 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/views/crm_lead_templates.xml
+2026-11-25 19:22:14,164 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm/security/ir.access.csv
+2026-11-25 19:22:14,201 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,205 35699 INFO wo2_probe_fresh odoo.modules.loading: Module crm loaded in 0.50s, 2005 queries (+2005 other)
+2026-11-25 19:22:14,205 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module test_crm_offline_probe (46/52)
+2026-11-25 19:22:14,214 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:22:14,216 35699 INFO wo2_probe_fresh odoo.modules.loading: Module test_crm_offline_probe loaded in 0.01s, 12 queries (+12 other)
+2026-11-25 19:22:14,216 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module mail_plugin (47/52)
+2026-11-25 19:22:14,219 35699 INFO wo2_probe_fresh odoo.registry: module mail_plugin: creating or updating database tables
+2026-11-25 19:22:14,225 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail_plugin/data/digest_tips.xml
+2026-11-25 19:22:14,226 35699 INFO wo2_probe_fresh odoo.modules.loading: loading mail_plugin/views/mail_plugin_login.xml
+2026-11-25 19:22:14,231 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,232 35699 INFO wo2_probe_fresh odoo.modules.loading: Module mail_plugin loaded in 0.02s, 39 queries (+39 other)
+2026-11-25 19:22:14,232 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module crm_mail_plugin (48/52)
+2026-11-25 19:22:14,249 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:22:14,250 35699 INFO wo2_probe_fresh odoo.modules.loading: Module crm_mail_plugin loaded in 0.02s, 12 queries (+12 other)
+2026-11-25 19:22:14,250 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module crm_sms (49/52)
+2026-11-25 19:22:14,254 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_sms/views/crm_lead_views.xml
+2026-11-25 19:22:14,274 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_sms/security/ir.access.csv
+2026-11-25 19:22:14,287 35699 INFO wo2_probe_fresh odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-25 19:22:14,288 35699 INFO wo2_probe_fresh odoo.modules.loading: Module crm_sms loaded in 0.04s, 110 queries (+110 other)
+2026-11-25 19:22:14,288 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module iap_crm (50/52)
+2026-11-25 19:22:14,291 35699 INFO wo2_probe_fresh odoo.registry: module iap_crm: creating or updating database tables
+2026-11-25 19:22:14,310 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,310 35699 INFO wo2_probe_fresh odoo.modules.loading: Module iap_crm loaded in 0.02s, 67 queries (+67 other)
+2026-11-25 19:22:14,310 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module crm_iap_enrich (51/52)
+2026-11-25 19:22:14,314 35699 INFO wo2_probe_fresh odoo.registry: module crm_iap_enrich: creating or updating database tables
+2026-11-25 19:22:14,330 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_enrich/data/ir_cron.xml
+2026-11-25 19:22:14,341 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_enrich/data/ir_action.xml
+2026-11-25 19:22:14,345 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_enrich/data/mail_templates.xml
+2026-11-25 19:22:14,348 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_enrich/views/crm_lead_views.xml
+2026-11-25 19:22:14,356 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_enrich/views/res_config_settings_view.xml
+2026-11-25 19:22:14,367 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,370 35699 INFO wo2_probe_fresh odoo.modules.loading: Module crm_iap_enrich loaded in 0.06s, 173 queries (+173 other)
+2026-11-25 19:22:14,370 35699 INFO wo2_probe_fresh odoo.modules.loading: Loading module crm_iap_mine (52/52)
+2026-11-25 19:22:14,375 35699 INFO wo2_probe_fresh odoo.registry: module crm_iap_mine: creating or updating database tables
+2026-11-25 19:22:14,431 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.division.csv
+2026-11-25 19:22:14,433 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.csv
+2026-11-25 19:22:14,440 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.role.csv
+2026-11-25 19:22:14,442 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.seniority.csv
+2026-11-25 19:22:14,444 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/mail_template_data.xml
+2026-11-25 19:22:14,446 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/data/ir_sequence_data.xml
+2026-11-25 19:22:14,448 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_industry_views.xml
+2026-11-25 19:22:14,456 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_mining_request_views.xml
+2026-11-25 19:22:14,462 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/views/res_config_settings_views.xml
+2026-11-25 19:22:14,467 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/views/mail_templates.xml
+2026-11-25 19:22:14,470 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/views/crm_menus.xml
+2026-11-25 19:22:14,472 35699 INFO wo2_probe_fresh odoo.modules.loading: loading crm_iap_mine/security/ir.access.csv
+2026-11-25 19:22:14,488 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,489 35699 INFO wo2_probe_fresh odoo.modules.loading: Module crm_iap_mine loaded in 0.12s, 421 queries (+421 other)
+2026-11-25 19:22:14,489 35699 INFO wo2_probe_fresh odoo.modules.loading: 52 modules loaded in 5.89s, 24374 queries (+24375 extra)
+2026-11-25 19:22:14,575 35699 INFO wo2_probe_fresh odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:22:14,637 35699 INFO wo2_probe_fresh odoo.modules.loading: Modules loaded.
+2026-11-25 19:22:14,640 35699 INFO wo2_probe_fresh odoo.registry: Registry loaded in 8.301s
+2026-11-25 19:22:14,640 35699 INFO wo2_probe_fresh odoo.service.server: Starting post tests
+2026-11-25 19:22:14,649 35699 INFO wo2_probe_fresh odoo.registry: Reloading the model registry after database signaling.
+2026-11-25 19:22:14,654 35699 INFO wo2_probe_fresh odoo.modules.loading: loading 1 modules...
+2026-11-25 19:22:14,657 35699 INFO wo2_probe_fresh odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-25 19:22:14,657 35699 INFO wo2_probe_fresh odoo.modules.loading: loading 52 modules...
+2026-11-25 19:22:14,663 35699 INFO wo2_probe_fresh odoo.modules.loading: 52 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-11-25 19:22:14,690 35699 INFO wo2_probe_fresh odoo.modules.loading: Modules loaded.
+2026-11-25 19:22:14,693 35699 INFO wo2_probe_fresh odoo.registry: Registry loaded in 0.044s
+2026-11-25 19:22:14,693 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-25 19:22:15,233 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/0e09403/api_doc.assets.min.js (id:28)
+2026-11-25 19:22:15,241 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/ddac468/bus.websocket_worker_assets.min.js (id:29)
+2026-11-25 19:22:15,245 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/bdd90fa/html_editor.assets_history_diff.min.js (id:30)
+2026-11-25 19:22:15,254 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/58ec54e/html_editor.assets_image_cropper.min.js (id:31)
+2026-11-25 19:22:15,268 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/a34e9da/mail.assets_discuss_public_test_tours.min.js (id:32)
+2026-11-25 19:22:15,299 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/45d78b2/mail.assets_lamejs.min.js (id:33)
+2026-11-25 19:22:15,373 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/b53611b/mail.assets_odoo_sfu.min.js (id:34)
+2026-11-25 19:22:15,960 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/5c81e17/mail.assets_public.min.js (id:35)
+2026-11-25 19:22:16,116 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/f275c49/portal.assets_chatter.min.js (id:36)
+2026-11-25 19:22:16,173 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/a0d4b26/web.__assets_tests_call__.min.js (id:37)
+2026-11-25 19:22:16,232 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d281998/web.ace_lib.min.js (id:38)
+2026-11-25 19:22:16,239 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/166fcdf/web.assets_clickbot.min.js (id:39)
+2026-11-25 19:22:16,309 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/b2b39e3/web.assets_emoji.min.js (id:40)
+2026-11-25 19:22:16,382 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/0d09d82/web.assets_frontend_lazy.min.js (id:41)
+2026-11-25 19:22:16,385 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/9a85be3/web.assets_frontend_minimal.min.js (id:42)
+2026-11-25 19:22:16,388 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/1424ded/web.assets_tests.min.js (id:43)
+2026-11-25 19:22:18,270 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/2cd5de0/web.assets_unit_tests.min.js (id:44)
+2026-11-25 19:22:18,900 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d151c17/web.assets_unit_tests_setup.min.js (id:45)
+2026-11-25 19:22:19,043 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/994ff4b/web.assets_web.min.js (id:46)
+2026-11-25 19:22:19,082 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/fff9292/web.chartjs_lib.min.js (id:47)
+2026-11-25 19:22:19,120 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/7009449/web.fullcalendar_lib.min.js (id:48)
+2026-11-25 19:22:19,121 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.material_symbols_outlined.min.js (id:49)
+2026-11-25 19:22:19,122 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.odoo_ui_icons.min.js (id:50)
+2026-11-25 19:22:19,149 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/a9e4c40/web.report_assets_common.min.js (id:51)
+2026-11-25 19:22:19,150 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.report_assets_pdf.min.js (id:52)
+2026-11-25 19:22:19,152 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/9d904ac/web_tour.interactive.min.js (id:53)
+2026-11-25 19:22:19,154 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/6d09eed/web_tour.recorder.min.js (id:54)
+2026-11-25 19:22:19,154 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 4.1962950229644775 seconds
+2026-11-25 19:22:19,155 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/876e1be/web.material_symbols_outlined.min.woff2 (id:55)
+2026-11-25 19:22:19,156 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/8407e16/web.odoo_ui_icons.min.woff2 (id:56)
+2026-11-25 19:22:19,156 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0023567676544189453 seconds
+2026-11-25 19:22:19,544 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/f357cae/api_doc.assets.min.css (id:57)
+2026-11-25 19:22:19,545 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/bus.websocket_worker_assets.min.css (id:58)
+2026-11-25 19:22:19,547 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/592a823/html_editor.assets_history_diff.min.css (id:59)
+2026-11-25 19:22:19,549 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/ff8eb44/html_editor.assets_image_cropper.min.css (id:60)
+2026-11-25 19:22:19,549 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/mail.assets_discuss_public_test_tours.min.css (id:61)
+2026-11-25 19:22:19,550 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/mail.assets_lamejs.min.css (id:62)
+2026-11-25 19:22:19,552 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/2f80895/mail.assets_markdown.min.css (id:63)
+2026-11-25 19:22:19,553 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/mail.assets_odoo_sfu.min.css (id:64)
+2026-11-25 19:22:19,781 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/dda936c/mail.assets_public.min.css (id:65)
+2026-11-25 19:22:19,811 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d062450/portal.assets_chatter.min.css (id:66)
+2026-11-25 19:22:19,812 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.__assets_tests_call__.min.css (id:67)
+2026-11-25 19:22:19,813 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.ace_lib.min.css (id:68)
+2026-11-25 19:22:19,813 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.assets_clickbot.min.css (id:69)
+2026-11-25 19:22:19,814 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.assets_emoji.min.css (id:70)
+2026-11-25 19:22:20,040 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/30617fa/web.assets_frontend.min.css (id:71)
+2026-11-25 19:22:20,241 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/30617fa/web.assets_frontend_lazy.min.css (id:72)
+2026-11-25 19:22:20,242 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.assets_frontend_minimal.min.css (id:73)
+2026-11-25 19:22:20,243 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.assets_tests.min.css (id:74)
+2026-11-25 19:22:20,248 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/541eae3/web.assets_unit_tests.min.css (id:75)
+2026-11-25 19:22:20,640 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/16ef063/web.assets_unit_tests_setup.min.css (id:76)
+2026-11-25 19:22:21,019 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/ad2ef1a/web.assets_web.min.css (id:77)
+2026-11-25 19:22:21,496 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/69d8f85/web.assets_web_dark.min.css (id:78)
+2026-11-25 19:22:21,957 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/92a42e4/web.assets_web_print.min.css (id:79)
+2026-11-25 19:22:21,958 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.chartjs_lib.min.css (id:80)
+2026-11-25 19:22:21,959 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web.fullcalendar_lib.min.css (id:81)
+2026-11-25 19:22:21,960 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/f40db7d/web.material_symbols_outlined.min.css (id:82)
+2026-11-25 19:22:21,961 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/685118b/web.odoo_ui_icons.min.css (id:83)
+2026-11-25 19:22:22,140 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/30bf212/web.report_assets_common.min.css (id:84)
+2026-11-25 19:22:22,141 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/73baad2/web.report_assets_pdf.min.css (id:85)
+2026-11-25 19:22:22,142 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web_tour.interactive.min.css (id:86)
+2026-11-25 19:22:22,142 35699 INFO wo2_probe_fresh odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cf83e13/web_tour.recorder.min.css (id:87)
+2026-11-25 19:22:22,143 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 2.98610520362854 seconds
+2026-11-25 19:22:22,239 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 5 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:22,239 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 6 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:22,239 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 7 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:22:22,342 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:22,393 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 8 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:22,466 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:22:22,495 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:22:22,511 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:22:22,511 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_company_context ...
+2026-11-25 19:22:22,521 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 8 who belonged to [21, 10, 6, 18] with changes [(<Command.UNLINK: 3>, 6, 0)]
+2026-11-25 19:22:22,527 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-COMPANY-CONTEXT {"after_company_removed": false, "both_active": true, "no_context": true, "only_main_active": false, "unauthorized_company_context": "AccessError"}
+2026-11-25 19:22:22,527 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_create ...
+2026-11-25 19:22:22,548 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: create on record ids: [11], uid: 7, model: crm.lead
+2026-11-25 19:22:22,630 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-CREATE {"internal_no_sales_group|nobody": false, "internal_no_sales_group|other": false, "internal_no_sales_group|self": false, "salesman_all_leads|nobody": true, "salesman_all_leads|other": true, "salesman_all_leads|self": true, "salesman_own_docs|nobody": true, "salesman_own_docs|other": false, "salesman_own_docs|self": true}
+2026-11-25 19:22:22,630 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_group_removal_takes_effect_immediately ...
+2026-11-25 19:22:22,645 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 6 who belonged to [20, 10, 18, 22] with changes [(3, 20)]
+2026-11-25 19:22:22,651 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_lost_access_by_reassignment_is_denied_not_missing ...
+2026-11-25 19:22:22,673 35699 INFO wo2_probe_fresh odoo.models.unlink: User #1 deleted crm.lead records with IDs: [6]
+2026-11-25 19:22:22,682 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: read on record ids: [4], uid: 7, model: crm.lead
+2026-11-25 19:22:22,685 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-OUTCOME-CLASSIFICATION {"deleted": "MissingError / exists() empty (missing)", "reassigned": "AccessError (denied)"}
+2026-11-25 19:22:22,685 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_lost_leads_hidden_from_default_search ...
+2026-11-25 19:22:22,691 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_matrix ...
+2026-11-25 19:22:22,700 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [5], uid: 7, model: crm.lead
+2026-11-25 19:22:22,712 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [9], uid: 7, model: crm.lead
+2026-11-25 19:22:22,729 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [9], uid: 6, model: crm.lead
+2026-11-25 19:22:22,746 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [9], uid: 5, model: crm.lead
+2026-11-25 19:22:22,795 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-ACCESS-MATRIX {"internal_no_sales_group|company2": "---", "internal_no_sales_group|other": "---", "internal_no_sales_group|own": "---", "internal_no_sales_group|own_lost": "---", "internal_no_sales_group|own_no_company": "---", "internal_no_sales_group|unassigned": "---", "portal|company2": "---", "portal|other": "---", "portal|own": "---", "portal|own_lost": "---", "portal|own_no_company": "---", "portal|unassigned": "---", "sales_manager_2_companies|company2": "rwu", "sales_manager_2_companies|other": "rwu", "sales_manager_2_companies|own": "rwu", "sales_manager_2_companies|own_lost": "rwu", "sales_manager_2_companies|own_no_company": "rwu", "sales_manager_2_companies|unassigned": "rwu", "sales_manager|company2": "---", "sales_manager|other": "rwu", "sales_manager|own": "rwu", "sales_manager|own_lost": "rwu", "sales_manager|own_no_company": "rwu", "sales_manager|unassigned": "rwu", "salesman_all_leads|company2": "---", "salesman_all_leads|other": "rw-", "salesman_all_leads|own": "rw-", "salesman_all_leads|own_lost": "rw-", "salesman_all_leads|own_no_company": "rw-", "salesman_all_leads|unassigned": "rw-", "salesman_own_docs|company2": "---", "salesman_own_docs|other": "---", "salesman_own_docs|own": "rw-", "salesman_own_docs|own_lost": "rw-", "salesman_own_docs|own_no_company": "rw-", "salesman_own_docs|unassigned": "rw-"}
+2026-11-25 19:22:22,795 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_notes_and_activities_follow_lead_access ...
+2026-11-25 19:22:22,860 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-NOTES-ACTIVITIES-ACCESS {"assign_to_user_without_access": "allowed", "complete_own_activity_after_lead_access_lost": "allowed", "edit_own_activity_after_lead_access_lost": "allowed", "lead_mail_post_access": "write"}
+2026-11-25 19:22:22,867 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_attachment: filestore gc 67 checked, 5 removed
+2026-11-25 19:22:22,956 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 11 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:22,957 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 12 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:22,957 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 13 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:22:23,051 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:23,101 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 14 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:23,163 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:22:23,184 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:22:23,199 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:22:23,199 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_activity_lifecycle_effects ...
+2026-11-25 19:22:23,243 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-ACTIVITY-EFFECTS {"complete": {"activities": 0, "activity_active": false, "date_done": true, "emails": 0, "followers": 0, "message_activity_type": "Call", "message_subtype": "Activities", "messages": 1, "notifications": 0, "tracking_messages": 0}, "edit_reassign": {"activities": 0, "emails_to_new_assignee": 0, "followers": 1, "messages": 0, "notifications": 0, "tracking_messages": 0}, "schedule": {"activities": 1, "assignee_follows": true, "emails_to_assignee": 0, "followers": 1, "messages": 0, "notifications": 0, "tracking_messages": 0}}
+2026-11-25 19:22:23,244 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_field_mapping_and_tracking ...
+2026-11-25 19:22:23,244 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-FIELD-MAP {"description": {"field": "description", "readonly": false, "tracked": false, "type": "html"}, "expected_closing_date": {"field": "date_deadline", "readonly": false, "tracked": false, "type": "date"}, "expected_revenue": {"field": "expected_revenue", "readonly": false, "tracked": true, "type": "monetary"}, "priority": {"field": "priority", "readonly": false, "tracked": false, "type": "selection"}, "stage": {"field": "stage_id", "readonly": false, "tracked": true, "type": "many2one"}, "title": {"field": "name", "readonly": false, "tracked": false, "type": "char"}}
+2026-11-25 19:22:23,244 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_note_effects ...
+2026-11-25 19:22:23,263 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-NOTE-EFFECTS {"author_is_rep": true, "delta": {"activities": 0, "followers": 0, "messages": 1, "notifications": 1, "tracking_messages": 0}, "emails_sent": 0, "message_is_internal_flag": false, "notified_partners": ["Laetitia Sales Leads"], "subtype_internal": true}
+2026-11-25 19:22:23,263 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_stage_change_effects ...
+2026-11-25 19:22:23,287 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-STAGE-EFFECTS {"last_message_subtype": "Opportunity Won", "rainbowman_is_read_only_ui_effect": true, "to_normal_stage": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "to_won_stage": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "won_sets": {"date_closed_set": true, "probability": 100.0, "won_status": "won"}}
+2026-11-25 19:22:23,288 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_web_save_equals_write ...
+2026-11-25 19:22:23,319 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-EDIT-EFFECTS {"web_save": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "write": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}}
+2026-11-25 19:22:23,323 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 5 removed
+2026-11-25 19:22:23,335 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_altered_payload_rejected ...
+2026-11-25 19:22:23,335 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_blocked_command_holds_floor_and_its_receipts ...
+2026-11-25 19:22:23,335 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_compacted_command_is_expired_not_executed ...
+2026-11-25 19:22:23,335 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_discard_lets_floor_pass_a_gap ...
+2026-11-25 19:22:23,335 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_randomized_schedules ...
+2026-11-25 19:22:23,395 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-RETENTION-PROPERTY {"expired_responses_checked": 20618, "schedules": 2000}
+2026-11-25 19:22:23,395 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_retry_returns_stored_outcome ...
+2026-11-25 19:22:23,483 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 17 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:23,483 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 18 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:22:23,483 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 19 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:22:23,567 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:23,619 35699 INFO wo2_probe_fresh odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 20 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:22:23,678 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:22:23,700 35699 INFO wo2_probe_fresh odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:22:23,714 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:22:23,738 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_client_retry_without_receipt ...
+2026-11-25 19:22:23,798 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-CLIENT-RETRY {"activity_done": {"feedback_after_retry": "done again", "first": {"messages": 1}, "retry": {"messages": 0}}, "activity_schedule": {"first": {"activities": 1, "messages": 0}, "retry": {"activities": 1, "messages": 0}}, "field_edit": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 0}}, "note": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 1}}, "stage_change": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 0}}}
+2026-11-25 19:22:23,799 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_full_rollback_clears_postcommit ...
+2026-11-25 19:22:23,799 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-FULL-ROLLBACK {"fired": ["postrollback"], "postcommit_left": 0}
+2026-11-25 19:22:23,800 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_inline_effects_run_once_per_attempt ...
+2026-11-25 19:22:23,828 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-INLINE-AUTOMATION {"automation_messages_in_db": 1}
+2026-11-25 19:22:23,829 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_onchange_automation_is_ui_only ...
+2026-11-25 19:22:23,844 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-ONCHANGE-AUTOMATION {"description_after_write": "False", "onchange_returns_description": "<p>set by UI onchange automation</p>"}
+2026-11-25 19:22:23,844 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_webhook_registered_after_commit_and_rollback_semantics ...
+2026-11-25 19:22:23,859 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2
+2026-11-25 19:22:23,872 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2
+2026-11-25 19:22:23,893 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2 - succeeded
+2026-11-25 19:22:23,893 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2 - succeeded
+2026-11-25 19:22:23,894 35699 INFO wo2_probe_fresh odoo.addons.test_crm_offline_probe: WO2-WEBHOOK-ROLLBACK {"committed_lead": 30, "postcommit_callbacks_after_successful_command": 1, "postcommit_callbacks_left_by_rolled_back_savepoint": 1, "rolled_back_lead": 32, "rolled_back_lead_stage_is_won": false, "webhook_posted_for_lead_ids": [30, 32]}
+2026-11-25 19:22:23,922 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 5 removed
+2026-11-25 19:22:23,940 35699 INFO wo2_probe_fresh odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
+2026-11-25 19:22:23,940 35699 INFO wo2_probe_fresh odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
+2026-11-25 19:22:23,942 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed
+2026-11-25 19:22:23,955 35699 INFO wo2_probe_fresh odoo.tests.suite: Auto retry disabled for test_unit_mobile (odoo.addons.web.tests.test_js.MobileWebSuite.test_unit_mobile)
+2026-11-25 19:22:23,955 35699 INFO wo2_probe_fresh odoo.addons.web.tests.test_js: Starting MobileWebSuite.test_unit_mobile ...
+2026-11-25 19:22:23,957 35699 INFO wo2_probe_fresh odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.service.server: 25 post-tests in 9.33s, 5575 queries
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.tests.stats: test_crm_offline_probe: 31 tests 1.79s 5077 queries
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.tests.stats: web: 6 tests 0.03s 14 queries
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.tests.result: 0 failed, 0 error(s) of 25 tests when loading database 'wo2_probe_fresh'
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-25 19:22:23,969 35699 INFO wo2_probe_fresh odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 19:22:24,092 35699 INFO wo2_probe_fresh odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections 

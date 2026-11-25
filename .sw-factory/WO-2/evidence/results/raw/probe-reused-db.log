@@ -1,0 +1,111 @@
+2026-11-25 19:21:57,379 35656 INFO ? odoo: Odoo version 20.0
+2026-11-25 19:21:57,379 35656 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons', '~/dev/odoo/.sw-factory/WO-2/evidence/addons'])
+2026-11-25 19:21:57,379 35656 INFO ? odoo: database: odoo@localhost:5433
+2026-11-25 19:21:57,602 35656 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-25 19:21:57,604 35656 INFO wo2_smoke odoo.tests.common: Importing test framework
+2026-11-25 19:21:57,614 35656 INFO wo2_smoke odoo.modules.loading: loading 1 modules...
+2026-11-25 19:21:57,615 35656 INFO wo2_smoke odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-25 19:21:57,624 35656 INFO wo2_smoke odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-25 19:21:57,625 35656 INFO wo2_smoke odoo.modules.loading: updating modules list
+2026-11-25 19:21:57,625 35656 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-11-25 19:21:57,804 35656 WARNING wo2_smoke odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:21:57,804 35656 WARNING wo2_smoke odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:21:57,825 35656 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['WO-2 CRM offline probe (tests only)'] to user __system__ #1 via n/a
+2026-11-25 19:21:57,825 35656 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['WO-2 CRM offline probe (tests only)'] to user __system__ #1 via n/a
+2026-11-25 19:21:57,929 35656 WARNING wo2_smoke odoo.modules.module: Missing `author` key in manifest for 'test_crm_offline_probe', defaulting to ''
+2026-11-25 19:21:57,941 35656 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a
+2026-11-25 19:21:57,951 35656 INFO wo2_smoke odoo.modules.loading: loading 52 modules...
+2026-11-25 19:21:58,071 35656 INFO wo2_smoke odoo.modules.loading: Loading module test_crm_offline_probe (46/52)
+2026-11-25 19:21:58,117 35656 INFO wo2_smoke odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:21:58,139 35656 INFO wo2_smoke odoo.modules.loading: Module test_crm_offline_probe loaded in 0.07s, 14 queries (+14 other)
+2026-11-25 19:21:58,142 35656 INFO wo2_smoke odoo.modules.loading: 52 modules loaded in 0.19s, 14 queries (+14 extra)
+2026-11-25 19:21:58,213 35656 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:21:58,284 35656 INFO wo2_smoke odoo.modules.loading: Modules loaded.
+2026-11-25 19:21:58,288 35656 INFO wo2_smoke odoo.registry: Registry loaded in 0.685s
+2026-11-25 19:21:58,288 35656 INFO wo2_smoke odoo.service.server: Starting post tests
+2026-11-25 19:21:58,360 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 83 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:58,360 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 84 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:58,360 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 85 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:21:58,451 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:58,497 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 86 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:58,560 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:21:58,586 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:21:58,599 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:21:58,600 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_company_context ...
+2026-11-25 19:21:58,609 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 86 who belonged to [21, 10, 6, 18] with changes [(<Command.UNLINK: 3>, 6, 0)]
+2026-11-25 19:21:58,614 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-COMPANY-CONTEXT {"after_company_removed": false, "both_active": true, "no_context": true, "only_main_active": false, "unauthorized_company_context": "AccessError"}
+2026-11-25 19:21:58,614 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_create ...
+2026-11-25 19:21:58,632 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: create on record ids: [815], uid: 85, model: crm.lead
+2026-11-25 19:21:58,710 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-CREATE {"internal_no_sales_group|nobody": false, "internal_no_sales_group|other": false, "internal_no_sales_group|self": false, "salesman_all_leads|nobody": true, "salesman_all_leads|other": true, "salesman_all_leads|self": true, "salesman_own_docs|nobody": true, "salesman_own_docs|other": false, "salesman_own_docs|self": true}
+2026-11-25 19:21:58,710 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_group_removal_takes_effect_immediately ...
+2026-11-25 19:21:58,724 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 84 who belonged to [20, 10, 18, 22] with changes [(3, 20)]
+2026-11-25 19:21:58,729 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_lost_access_by_reassignment_is_denied_not_missing ...
+2026-11-25 19:21:58,750 35656 INFO wo2_smoke odoo.models.unlink: User #1 deleted crm.lead records with IDs: [810]
+2026-11-25 19:21:58,759 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: read on record ids: [808], uid: 85, model: crm.lead
+2026-11-25 19:21:58,765 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-OUTCOME-CLASSIFICATION {"deleted": "MissingError / exists() empty (missing)", "reassigned": "AccessError (denied)"}
+2026-11-25 19:21:58,765 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_lost_leads_hidden_from_default_search ...
+2026-11-25 19:21:58,770 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_matrix ...
+2026-11-25 19:21:58,779 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [809], uid: 85, model: crm.lead
+2026-11-25 19:21:58,790 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [813], uid: 85, model: crm.lead
+2026-11-25 19:21:58,807 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [813], uid: 84, model: crm.lead
+2026-11-25 19:21:58,823 35656 INFO wo2_smoke odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [813], uid: 83, model: crm.lead
+2026-11-25 19:21:58,869 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-ACCESS-MATRIX {"internal_no_sales_group|company2": "---", "internal_no_sales_group|other": "---", "internal_no_sales_group|own": "---", "internal_no_sales_group|own_lost": "---", "internal_no_sales_group|own_no_company": "---", "internal_no_sales_group|unassigned": "---", "portal|company2": "---", "portal|other": "---", "portal|own": "---", "portal|own_lost": "---", "portal|own_no_company": "---", "portal|unassigned": "---", "sales_manager_2_companies|company2": "rwu", "sales_manager_2_companies|other": "rwu", "sales_manager_2_companies|own": "rwu", "sales_manager_2_companies|own_lost": "rwu", "sales_manager_2_companies|own_no_company": "rwu", "sales_manager_2_companies|unassigned": "rwu", "sales_manager|company2": "---", "sales_manager|other": "rwu", "sales_manager|own": "rwu", "sales_manager|own_lost": "rwu", "sales_manager|own_no_company": "rwu", "sales_manager|unassigned": "rwu", "salesman_all_leads|company2": "---", "salesman_all_leads|other": "rw-", "salesman_all_leads|own": "rw-", "salesman_all_leads|own_lost": "rw-", "salesman_all_leads|own_no_company": "rw-", "salesman_all_leads|unassigned": "rw-", "salesman_own_docs|company2": "---", "salesman_own_docs|other": "---", "salesman_own_docs|own": "rw-", "salesman_own_docs|own_lost": "rw-", "salesman_own_docs|own_no_company": "rw-", "salesman_own_docs|unassigned": "rw-"}
+2026-11-25 19:21:58,870 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_access_matrix: Starting TestOfflineAccessMatrix.test_notes_and_activities_follow_lead_access ...
+2026-11-25 19:21:58,930 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-NOTES-ACTIVITIES-ACCESS {"assign_to_user_without_access": "allowed", "complete_own_activity_after_lead_access_lost": "allowed", "edit_own_activity_after_lead_access_lost": "allowed", "lead_mail_post_access": "write"}
+2026-11-25 19:21:58,934 35656 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 5 removed
+2026-11-25 19:21:59,014 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 89 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,014 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 90 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,014 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 91 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,096 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:59,143 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 92 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:59,201 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:21:59,222 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:21:59,237 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:21:59,237 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_activity_lifecycle_effects ...
+2026-11-25 19:21:59,280 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-ACTIVITY-EFFECTS {"complete": {"activities": 0, "activity_active": false, "date_done": true, "emails": 0, "followers": 0, "message_activity_type": "Call", "message_subtype": "Activities", "messages": 1, "notifications": 0, "tracking_messages": 0}, "edit_reassign": {"activities": 0, "emails_to_new_assignee": 0, "followers": 1, "messages": 0, "notifications": 0, "tracking_messages": 0}, "schedule": {"activities": 1, "assignee_follows": true, "emails_to_assignee": 0, "followers": 1, "messages": 0, "notifications": 0, "tracking_messages": 0}}
+2026-11-25 19:21:59,280 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_field_mapping_and_tracking ...
+2026-11-25 19:21:59,280 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-FIELD-MAP {"description": {"field": "description", "readonly": false, "tracked": false, "type": "html"}, "expected_closing_date": {"field": "date_deadline", "readonly": false, "tracked": false, "type": "date"}, "expected_revenue": {"field": "expected_revenue", "readonly": false, "tracked": true, "type": "monetary"}, "priority": {"field": "priority", "readonly": false, "tracked": false, "type": "selection"}, "stage": {"field": "stage_id", "readonly": false, "tracked": true, "type": "many2one"}, "title": {"field": "name", "readonly": false, "tracked": false, "type": "char"}}
+2026-11-25 19:21:59,280 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_note_effects ...
+2026-11-25 19:21:59,299 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-NOTE-EFFECTS {"author_is_rep": true, "delta": {"activities": 0, "followers": 0, "messages": 1, "notifications": 1, "tracking_messages": 0}, "emails_sent": 0, "message_is_internal_flag": false, "notified_partners": ["Laetitia Sales Leads"], "subtype_internal": true}
+2026-11-25 19:21:59,299 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_stage_change_effects ...
+2026-11-25 19:21:59,323 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-STAGE-EFFECTS {"last_message_subtype": "Opportunity Won", "rainbowman_is_read_only_ui_effect": true, "to_normal_stage": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "to_won_stage": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "won_sets": {"date_closed_set": true, "probability": 100.0, "won_status": "won"}}
+2026-11-25 19:21:59,323 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_operation_mapping: Starting TestOfflineOperationMapping.test_web_save_equals_write ...
+2026-11-25 19:21:59,354 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-EDIT-EFFECTS {"web_save": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}, "write": {"activities": 0, "followers": 0, "messages": 1, "notifications": 0, "tracking_messages": 1}}
+2026-11-25 19:21:59,358 35656 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 5 removed
+2026-11-25 19:21:59,370 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_altered_payload_rejected ...
+2026-11-25 19:21:59,370 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_blocked_command_holds_floor_and_its_receipts ...
+2026-11-25 19:21:59,370 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_compacted_command_is_expired_not_executed ...
+2026-11-25 19:21:59,370 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_discard_lets_floor_pass_a_gap ...
+2026-11-25 19:21:59,370 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_randomized_schedules ...
+2026-11-25 19:21:59,429 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-RETENTION-PROPERTY {"expired_responses_checked": 20618, "schedules": 2000}
+2026-11-25 19:21:59,429 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_receipt_retention: Starting TestReceiptRetention.test_retry_returns_stored_outcome ...
+2026-11-25 19:21:59,507 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 95 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,507 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 96 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,507 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 97 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:21:59,588 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:59,635 35656 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 98 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:21:59,694 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_employee> to <w.w@example.com>
+2026-11-25 19:21:59,715 35656 INFO wo2_smoke odoo.addons.auth_signup.models.res_users: Signup email sent for user <wo2_portal> to <w.w@example.com>
+2026-11-25 19:21:59,729 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-TEST-CONTEXT {"base_env_context_keys": []}
+2026-11-25 19:21:59,752 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_client_retry_without_receipt ...
+2026-11-25 19:21:59,810 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-CLIENT-RETRY {"activity_done": {"feedback_after_retry": "done again", "first": {"messages": 1}, "retry": {"messages": 0}}, "activity_schedule": {"first": {"activities": 1, "messages": 0}, "retry": {"activities": 1, "messages": 0}}, "field_edit": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 0}}, "note": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 1}}, "stage_change": {"first": {"activities": 0, "messages": 1}, "retry": {"activities": 0, "messages": 0}}}
+2026-11-25 19:21:59,811 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_full_rollback_clears_postcommit ...
+2026-11-25 19:21:59,814 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-FULL-ROLLBACK {"fired": ["postrollback"], "postcommit_left": 0}
+2026-11-25 19:21:59,814 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_inline_effects_run_once_per_attempt ...
+2026-11-25 19:21:59,843 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-INLINE-AUTOMATION {"automation_messages_in_db": 1}
+2026-11-25 19:21:59,843 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_onchange_automation_is_ui_only ...
+2026-11-25 19:21:59,858 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-ONCHANGE-AUTOMATION {"description_after_write": "False", "onchange_returns_description": "<p>set by UI onchange automation</p>"}
+2026-11-25 19:21:59,858 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe.tests.test_side_effects: Starting TestOfflineReplaySideEffects.test_webhook_registered_after_commit_and_rollback_semantics ...
+2026-11-25 19:21:59,874 35656 INFO wo2_smoke odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2
+2026-11-25 19:21:59,886 35656 INFO wo2_smoke odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2
+2026-11-25 19:21:59,908 35656 INFO wo2_smoke odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2 - succeeded
+2026-11-25 19:21:59,908 35656 INFO wo2_smoke odoo.addons.base.models.ir_actions: Webhook call to https://hooks.example.invalid/wo2 - succeeded
+2026-11-25 19:21:59,908 35656 INFO wo2_smoke odoo.addons.test_crm_offline_probe: WO2-WEBHOOK-ROLLBACK {"committed_lead": 834, "postcommit_callbacks_after_successful_command": 1, "postcommit_callbacks_left_by_rolled_back_savepoint": 1, "rolled_back_lead": 836, "rolled_back_lead_stage_is_won": false, "webhook_posted_for_lead_ids": [834, 836]}
+2026-11-25 19:21:59,934 35656 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 5 removed
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.service.server: 23 post-tests in 1.66s, 5044 queries
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.tests.stats: test_crm_offline_probe: 31 tests 1.66s 5044 queries
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.tests.result: 0 failed, 0 error(s) of 23 tests when loading database 'wo2_smoke'
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-25 19:21:59,946 35656 INFO wo2_smoke odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 19:22:00,066 35656 INFO wo2_smoke odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections 

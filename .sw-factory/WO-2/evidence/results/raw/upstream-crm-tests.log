@@ -1,0 +1,206 @@
+2026-11-25 19:12:51,965 33577 INFO ? odoo: Odoo version 20.0
+2026-11-25 19:12:51,965 33577 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-25 19:12:51,965 33577 INFO ? odoo: database: odoo@localhost:5433
+2026-11-25 19:12:52,200 33577 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-25 19:12:52,202 33577 INFO wo2_smoke odoo.tests.common: Importing test framework
+2026-11-25 19:12:52,212 33577 INFO wo2_smoke odoo.modules.loading: loading 1 modules...
+2026-11-25 19:12:52,213 33577 INFO wo2_smoke odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-25 19:12:52,223 33577 INFO wo2_smoke odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-25 19:12:52,223 33577 INFO wo2_smoke odoo.modules.loading: updating modules list
+2026-11-25 19:12:52,224 33577 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-11-25 19:12:52,423 33577 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['CRM'] to user __system__ #1 via n/a
+2026-11-25 19:12:52,423 33577 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['CRM'] to user __system__ #1 via n/a
+2026-11-25 19:12:52,546 33577 INFO wo2_smoke odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a
+2026-11-25 19:12:52,563 33577 INFO wo2_smoke odoo.modules.loading: loading 51 modules...
+2026-11-25 19:12:52,685 33577 INFO wo2_smoke odoo.modules.loading: Loading module crm (45/51)
+2026-11-25 19:12:52,731 33577 INFO wo2_smoke odoo.registry: module crm: creating or updating database tables
+2026-11-25 19:12:52,812 33577 INFO wo2_smoke odoo.modules.loading: loading crm/security/crm_security.xml
+2026-11-25 19:12:52,829 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_lead_merge_template.xml
+2026-11-25 19:12:52,833 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_lead_prediction_data.xml
+2026-11-25 19:12:52,849 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_lost_reason_data.xml
+2026-11-25 19:12:52,850 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_stage_data.xml
+2026-11-25 19:12:52,851 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_team_data.xml
+2026-11-25 19:12:52,853 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/digest_data.xml
+2026-11-25 19:12:52,859 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/ir_cron_data.xml
+2026-11-25 19:12:52,860 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/mail_message_subtype_data.xml
+2026-11-25 19:12:52,862 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_recurring_plan_data.xml
+2026-11-25 19:12:52,863 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/mail_templates.xml
+2026-11-25 19:12:52,868 33577 INFO wo2_smoke odoo.modules.loading: loading crm/data/crm_tour.xml
+2026-11-25 19:12:52,869 33577 INFO wo2_smoke odoo.modules.loading: loading crm/wizard/crm_lead_lost_views.xml
+2026-11-25 19:12:52,877 33577 INFO wo2_smoke odoo.modules.loading: loading crm/wizard/crm_lead_to_opportunity_mass_views.xml
+2026-11-25 19:12:52,881 33577 INFO wo2_smoke odoo.modules.loading: loading crm/wizard/crm_merge_opportunities_views.xml
+2026-11-25 19:12:52,885 33577 INFO wo2_smoke odoo.modules.loading: loading crm/wizard/crm_lead_pls_update_views.xml
+2026-11-25 19:12:52,888 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/calendar_views.xml
+2026-11-25 19:12:52,893 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_recurring_plan_views.xml
+2026-11-25 19:12:52,899 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_lost_reason_views.xml
+2026-11-25 19:12:52,906 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_stage_views.xml
+2026-11-25 19:12:52,915 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_lead_views.xml
+2026-11-25 19:12:53,005 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_team_member_views.xml
+2026-11-25 19:12:53,024 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/digest_views.xml
+2026-11-25 19:12:53,029 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/mail_activity_plan_views.xml
+2026-11-25 19:12:53,030 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/mail_activity_views.xml
+2026-11-25 19:12:53,032 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/res_config_settings_views.xml
+2026-11-25 19:12:53,047 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/res_partner_views.xml
+2026-11-25 19:12:53,056 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/utm_campaign_views.xml
+2026-11-25 19:12:53,064 33577 INFO wo2_smoke odoo.modules.loading: loading crm/report/crm_activity_report_views.xml
+2026-11-25 19:12:53,074 33577 INFO wo2_smoke odoo.modules.loading: loading crm/report/crm_opportunity_report_views.xml
+2026-11-25 19:12:53,098 33577 INFO wo2_smoke odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [76, 77, 78]
+2026-11-25 19:12:53,101 33577 INFO wo2_smoke odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [79, 80, 81, 82]
+2026-11-25 19:12:53,103 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_team_views.xml
+2026-11-25 19:12:53,105 33577 INFO wo2_smoke odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [83, 84]
+2026-11-25 19:12:53,128 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_menu_views.xml
+2026-11-25 19:12:53,159 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_helper_templates.xml
+2026-11-25 19:12:53,161 33577 INFO wo2_smoke odoo.modules.loading: loading crm/views/crm_lead_templates.xml
+2026-11-25 19:12:53,163 33577 INFO wo2_smoke odoo.modules.loading: loading crm/security/ir.access.csv
+2026-11-25 19:12:53,255 33577 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:12:53,377 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 21 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:12:53,377 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 22 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:12:53,377 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 23 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:12:53,441 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_contact_fields_mixed ...
+2026-11-25 19:12:53,481 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_create_pipe_data ...
+2026-11-25 19:12:53,501 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_creation_no_partner ...
+2026-11-25 19:12:53,517 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_creation_partner ...
+2026-11-25 19:12:53,535 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_creation_partner_address ...
+2026-11-25 19:12:53,556 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_creation_partner_company ...
+2026-11-25 19:12:53,578 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_creation_partner_no_address ...
+2026-11-25 19:12:53,598 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_currency_sync ...
+2026-11-25 19:12:53,611 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 21 with IP n/a changed groups of user 21 who belonged to [21, 10, 18, 22] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:12:53,635 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 21 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:12:53,674 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_date_closed ...
+2026-11-25 19:12:53,729 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_lost_date_closed ...
+2026-11-25 19:12:53,744 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_meeting_display_fields ...
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.message records with IDs: [907, 906]
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted calendar.event records with IDs: [14, 15]
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.followers records with IDs: [125, 126]
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.message records with IDs: [905]
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted calendar.event records with IDs: [13]
+2026-11-25 19:12:53,000 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.followers records with IDs: [124]
+2026-11-25 19:12:53,813 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_meeting_display_fields_with_timezone ...
+2026-11-25 19:12:53,848 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_partner_sync ...
+2026-11-25 19:12:53,870 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_partner_sync_email_phone ...
+2026-11-25 19:12:53,984 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_partner_sync_email_phone_corner_cases ...
+2026-11-25 19:12:54,137 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_stages ...
+2026-11-25 19:12:54,165 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_stages_with_multiple_possible_teams ...
+2026-11-25 19:12:54,190 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_unlink_calendar_event ...
+2026-11-25 19:12:54,221 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.message records with IDs: [918]
+2026-11-25 19:12:54,226 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted crm.lead records with IDs: [484]
+2026-11-25 19:12:54,228 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.activity records with IDs: [5, 6]
+2026-11-25 19:12:54,229 33577 INFO wo2_smoke odoo.models.unlink: User #21 deleted mail.followers records with IDs: [130]
+2026-11-25 19:12:54,231 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_update_contact ...
+2026-11-25 19:12:54,255 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_lead_update_dates ...
+2026-11-25 19:12:54,334 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_team_alias ...
+2026-11-25 19:12:54,346 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_crm_team_alias_helper ...
+2026-11-25 19:12:54,370 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:12:54,422 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 24 who belonged to [21, 10, 18] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-25 19:12:54,490 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_mailgateway ...
+2026-11-25 19:12:54,523 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_phone_mobile_search ...
+2026-11-25 19:12:54,561 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_phone_mobile_search_format ...
+2026-11-25 19:12:54,590 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead: Starting TestCRMLead.test_phone_mobile_update ...
+2026-11-25 19:12:54,610 33577 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 9 checked, 4 removed
+2026-11-25 19:12:54,699 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 25 who belonged to [21, 10, 18] with changes [(4, 22)]
+2026-11-25 19:12:54,700 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 26 who belonged to [20, 10, 18] with changes [(4, 22)]
+2026-11-25 19:12:54,700 33577 INFO wo2_smoke odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 27 who belonged to [19, 18] with changes [(4, 22)]
+2026-11-25 19:12:54,819 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead_duplicates: Starting TestCRMLead.test_assert_initial_values ...
+2026-11-25 19:12:54,842 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead_duplicates: Starting TestCRMLead.test_crm_lead_duplicates_fetch ...
+2026-11-25 19:12:54,851 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead_duplicates: Starting TestCRMLead.test_crm_lead_email_domain_criterion ...
+2026-11-25 19:12:54,885 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_lead_duplicates: Starting TestCRMLead.test_iap_tools ...
+2026-11-25 19:12:54,887 33577 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 3 checked, 3 removed
+2026-11-25 19:12:54,900 33577 INFO wo2_smoke odoo.modules.loading: Module crm loaded in 2.21s (incl. 1.62s test), 2028 queries (+4253 test, +2028 other)
+2026-11-25 19:12:54,901 33577 INFO wo2_smoke odoo.modules.loading: Loading module crm_mail_plugin (47/51)
+2026-11-25 19:12:54,913 33577 INFO wo2_smoke odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-25 19:12:54,914 33577 INFO wo2_smoke odoo.modules.loading: Module crm_mail_plugin loaded in 0.01s, 14 queries (+14 other)
+2026-11-25 19:12:54,914 33577 INFO wo2_smoke odoo.modules.loading: Loading module crm_sms (48/51)
+2026-11-25 19:12:54,923 33577 INFO wo2_smoke odoo.modules.loading: loading crm_sms/views/crm_lead_views.xml
+2026-11-25 19:12:54,953 33577 INFO wo2_smoke odoo.modules.loading: loading crm_sms/security/ir.access.csv
+2026-11-25 19:12:54,969 33577 INFO wo2_smoke odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-25 19:12:54,970 33577 INFO wo2_smoke odoo.modules.loading: Module crm_sms loaded in 0.06s, 144 queries (+144 other)
+2026-11-25 19:12:54,970 33577 INFO wo2_smoke odoo.modules.loading: Loading module iap_crm (49/51)
+2026-11-25 19:12:54,976 33577 INFO wo2_smoke odoo.registry: module iap_crm: creating or updating database tables
+2026-11-25 19:12:54,993 33577 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:12:54,994 33577 INFO wo2_smoke odoo.modules.loading: Module iap_crm loaded in 0.02s, 62 queries (+62 other)
+2026-11-25 19:12:54,994 33577 INFO wo2_smoke odoo.modules.loading: Loading module crm_iap_enrich (50/51)
+2026-11-25 19:12:55,000 33577 INFO wo2_smoke odoo.registry: module crm_iap_enrich: creating or updating database tables
+2026-11-25 19:12:55,019 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_enrich/data/ir_cron.xml
+2026-11-25 19:12:55,032 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_enrich/data/ir_action.xml
+2026-11-25 19:12:55,036 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_enrich/data/mail_templates.xml
+2026-11-25 19:12:55,037 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_enrich/views/crm_lead_views.xml
+2026-11-25 19:12:55,053 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_enrich/views/res_config_settings_view.xml
+2026-11-25 19:12:55,073 33577 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:12:55,075 33577 INFO wo2_smoke odoo.modules.loading: Module crm_iap_enrich loaded in 0.08s, 198 queries (+198 other)
+2026-11-25 19:12:55,075 33577 INFO wo2_smoke odoo.modules.loading: Loading module crm_iap_mine (51/51)
+2026-11-25 19:12:55,083 33577 INFO wo2_smoke odoo.registry: module crm_iap_mine: creating or updating database tables
+2026-11-25 19:12:55,107 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.division.csv
+2026-11-25 19:12:55,109 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.csv
+2026-11-25 19:12:55,117 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.role.csv
+2026-11-25 19:12:55,119 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.seniority.csv
+2026-11-25 19:12:55,121 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/mail_template_data.xml
+2026-11-25 19:12:55,122 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/data/ir_sequence_data.xml
+2026-11-25 19:12:55,122 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_industry_views.xml
+2026-11-25 19:12:55,133 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_mining_request_views.xml
+2026-11-25 19:12:55,141 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/views/res_config_settings_views.xml
+2026-11-25 19:12:55,157 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/views/mail_templates.xml
+2026-11-25 19:12:55,162 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/views/crm_menus.xml
+2026-11-25 19:12:55,164 33577 INFO wo2_smoke odoo.modules.loading: loading crm_iap_mine/security/ir.access.csv
+2026-11-25 19:12:55,193 33577 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:12:55,194 33577 INFO wo2_smoke odoo.modules.loading: Module crm_iap_mine loaded in 0.12s, 380 queries (+380 other)
+2026-11-25 19:12:55,194 33577 INFO wo2_smoke odoo.modules.loading: 51 modules loaded in 2.63s, 2826 queries (+7079 extra)
+2026-11-25 19:12:55,268 33577 INFO wo2_smoke odoo.registry: Registry changed, signaling through the database
+2026-11-25 19:12:55,340 33577 INFO wo2_smoke odoo.modules.loading: Modules loaded.
+2026-11-25 19:12:55,343 33577 INFO wo2_smoke odoo.registry: Registry loaded in 3.142s
+2026-11-25 19:12:55,343 33577 INFO wo2_smoke odoo.service.server: Starting post tests
+2026-11-25 19:12:55,396 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_pls: Starting TestCrmPls.test_pls_no_share_stage ...
+2026-11-25 19:12:55,412 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,413 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,413 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (1 leads / 0 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,413 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:55,414 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_pls: Starting TestCrmPls.test_pls_tooltip_data ...
+2026-11-25 19:12:55,465 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,467 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,467 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (1 leads / 1 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,467 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:55,494 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,495 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,495 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (1 leads / 1 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,495 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:55,502 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,503 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,503 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (1 leads / 1 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,503 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:55,536 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_pls: Starting TestCrmPls.test_predictive_lead_scoring ...
+2026-11-25 19:12:55,662 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,664 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,665 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (5 leads / 5 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,665 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:55,676 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:55,678 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:55,679 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (5 leads / 5 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:55,679 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,227 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:56,229 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:56,231 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (7 leads / 7 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:56,231 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,249 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:56,250 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:56,252 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (7 leads / 7 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:56,252 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,330 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:56,332 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:56,333 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (7 leads / 4 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:56,333 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,364 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:56,368 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:56,369 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (7 leads / 5 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:56,370 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,419 33577 INFO wo2_smoke odoo.addons.crm.tests.test_crm_pls: Starting TestCrmPls.test_predictive_lead_scoring_always_won ...
+2026-11-25 19:12:56,478 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : crm.lead.scoring.frequency table rebuilt
+2026-11-25 19:12:56,479 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : New automated probabilities computed
+2026-11-25 19:12:56,479 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : All automated probabilities updated (1 leads / 1 transactions (0 failed) / 0 seconds)
+2026-11-25 19:12:56,479 33577 INFO wo2_smoke odoo.addons.crm.models.crm_lead: Predictive Lead Scoring : Cron duration = 0 seconds
+2026-11-25 19:12:56,511 33577 INFO wo2_smoke odoo.addons.base.models.ir_attachment: filestore gc 1 checked, 1 removed
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.service.server: 4 post-tests in 1.18s, 2935 queries
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.tests.stats: crm: 40 tests 2.80s 7188 queries
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.tests.result: 0 failed, 0 error(s) of 34 tests when loading database 'wo2_smoke'
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-25 19:12:56,525 33577 INFO wo2_smoke odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 19:12:56,648 33577 INFO wo2_smoke odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections 
