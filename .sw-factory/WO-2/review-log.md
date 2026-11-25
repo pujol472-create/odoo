@@ -163,6 +163,28 @@ No tracked repository file changed on this branch. The untracked WO-1 prototype 
 
 ---
 
+## Round 3 (closeout, 2026-11-25)
+
+**Reviewer:** run inline by the implementing agent.
+**Scope:** the Round 2 blocker, evidence access, and project records.
+
+- **Requirements:** the 6 suggestions were accepted in 8090 at 19:53 UTC; the requirements show no pending edits. Round 2's blocker is cleared.
+- **Evidence:** branch `wo-2-crm-access-replay-investigation` is pushed to `pujol472-create/odoo` and publicly readable. Before the push, the commit was rewritten to drop machine-specific paths.
+- **Consistency:** the requirements (AC-OFF-004.3/004.4 and 004.7–004.12), the blueprint (ADR-006, `CrmOfflineReceipt`) and WO-2/4/5/6/10/13/14 agree. WO-1 is untouched.
+- **Comments:** the requirements thread "Open decisions before implementation" is answered; resolving it needs the assignee's rating.
+- **Remaining limits (unchanged, documented):**
+  - apps outside the tested 51-module set, and Enterprise;
+  - concurrent receipts (WO-4) and HTTP replay (WO-5);
+  - email and bus timing comes from source reading;
+  - no production receipt or replay code exists yet.
+
+### Round 3 Verdict
+
+- Total blocking: 0
+- **Verdict:** APPROVED. WO-2 can be marked Completed.
+
+---
+
 <!-- template below kept for subsequent rounds -->
 ## Round 1 (template)
 

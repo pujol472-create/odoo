@@ -86,8 +86,8 @@
 
 ## Closeout (2026-11-25, 8090 closeout prompt)
 
-- [x] Requirements reconciled: 6 suggestions submitted; accepted by the assignee in Claude Code; **still pending in 8090** (7 suggestion threads).
+- [x] Requirements reconciled: 6 suggestions submitted and accepted in 8090 (19:53 UTC).
 - [x] Work orders aligned: WO-2, 4, 5, 6, 10, 13, 14 updated (23 edits); WO-3, 7, 8, 9, 11, 12 checked with no conflicts; WO-1 untouched.
-- [ ] Evidence accessible to the project: committed locally on branch wo-2-crm-access-replay-investigation. **Push refused (403):** this Mac's stored GitHub credential is not the project account (pujol472-create).
-- [x] Final review round 2 recorded: CHANGES_REQUESTED on blocker 1 (pending suggestions).
-- [ ] WO-2 Completed: held In Review until the suggestions are accepted in 8090 and the branch is pushed and linked.
+- [x] Evidence accessible to the project: branch wo-2-crm-access-replay-investigation pushed to pujol472-create/odoo (public).
+- [x] Final review: round 2 CHANGES_REQUESTED (pending suggestions), round 3 APPROVED after acceptance and push.
+- [x] WO-2 Completed in 8090 after the completion report (2026-11-25).
