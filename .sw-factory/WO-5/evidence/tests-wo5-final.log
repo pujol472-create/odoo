@@ -1,0 +1,525 @@
+2026-11-30 16:56:37,987 45974 INFO ? odoo: Odoo version 20.0
+2026-11-30 16:56:37,987 45974 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-30 16:56:37,987 45974 INFO ? odoo: database: odoo@localhost:5433
+2026-11-30 16:56:38,215 45974 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-30 16:56:38,218 45974 INFO wo5_test odoo.tests.common: Importing test framework
+2026-11-30 16:56:38,228 45974 INFO wo5_test odoo.modules.loading: loading 1 modules...
+2026-11-30 16:56:38,229 45974 INFO wo5_test odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-30 16:56:38,239 45974 INFO wo5_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-30 16:56:38,239 45974 INFO wo5_test odoo.modules.loading: updating modules list
+2026-11-30 16:56:38,240 45974 INFO wo5_test odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-11-30 16:56:38,433 45974 INFO wo5_test odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['CRM'] to user __system__ #1 via n/a
+2026-11-30 16:56:38,433 45974 INFO wo5_test odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['CRM'] to user __system__ #1 via n/a
+2026-11-30 16:56:38,549 45974 INFO wo5_test odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a
+2026-11-30 16:56:38,564 45974 INFO wo5_test odoo.modules.loading: loading 51 modules...
+2026-11-30 16:56:38,684 45974 INFO wo5_test odoo.modules.loading: Loading module crm (45/51)
+2026-11-30 16:56:38,730 45974 INFO wo5_test odoo.registry: module crm: creating or updating database tables
+2026-11-30 16:56:38,800 45974 INFO wo5_test odoo.modules.loading: loading crm/security/crm_security.xml
+2026-11-30 16:56:38,815 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_lead_merge_template.xml
+2026-11-30 16:56:38,819 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_lead_prediction_data.xml
+2026-11-30 16:56:38,833 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_lost_reason_data.xml
+2026-11-30 16:56:38,835 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_stage_data.xml
+2026-11-30 16:56:38,836 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_team_data.xml
+2026-11-30 16:56:38,837 45974 INFO wo5_test odoo.modules.loading: loading crm/data/digest_data.xml
+2026-11-30 16:56:38,843 45974 INFO wo5_test odoo.modules.loading: loading crm/data/ir_cron_data.xml
+2026-11-30 16:56:38,843 45974 INFO wo5_test odoo.modules.loading: loading crm/data/mail_message_subtype_data.xml
+2026-11-30 16:56:38,845 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_recurring_plan_data.xml
+2026-11-30 16:56:38,846 45974 INFO wo5_test odoo.modules.loading: loading crm/data/mail_templates.xml
+2026-11-30 16:56:38,851 45974 INFO wo5_test odoo.modules.loading: loading crm/data/crm_tour.xml
+2026-11-30 16:56:38,852 45974 INFO wo5_test odoo.modules.loading: loading crm/wizard/crm_lead_lost_views.xml
+2026-11-30 16:56:38,860 45974 INFO wo5_test odoo.modules.loading: loading crm/wizard/crm_lead_to_opportunity_mass_views.xml
+2026-11-30 16:56:38,864 45974 INFO wo5_test odoo.modules.loading: loading crm/wizard/crm_merge_opportunities_views.xml
+2026-11-30 16:56:38,867 45974 INFO wo5_test odoo.modules.loading: loading crm/wizard/crm_lead_pls_update_views.xml
+2026-11-30 16:56:38,870 45974 INFO wo5_test odoo.modules.loading: loading crm/views/calendar_views.xml
+2026-11-30 16:56:38,874 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_recurring_plan_views.xml
+2026-11-30 16:56:38,880 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_lost_reason_views.xml
+2026-11-30 16:56:38,886 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_stage_views.xml
+2026-11-30 16:56:38,893 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_lead_views.xml
+2026-11-30 16:56:38,977 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_team_member_views.xml
+2026-11-30 16:56:38,994 45974 INFO wo5_test odoo.modules.loading: loading crm/views/digest_views.xml
+2026-11-30 16:56:38,999 45974 INFO wo5_test odoo.modules.loading: loading crm/views/mail_activity_plan_views.xml
+2026-11-30 16:56:39,001 45974 INFO wo5_test odoo.modules.loading: loading crm/views/mail_activity_views.xml
+2026-11-30 16:56:39,002 45974 INFO wo5_test odoo.modules.loading: loading crm/views/res_config_settings_views.xml
+2026-11-30 16:56:39,016 45974 INFO wo5_test odoo.modules.loading: loading crm/views/res_partner_views.xml
+2026-11-30 16:56:39,024 45974 INFO wo5_test odoo.modules.loading: loading crm/views/utm_campaign_views.xml
+2026-11-30 16:56:39,031 45974 INFO wo5_test odoo.modules.loading: loading crm/report/crm_activity_report_views.xml
+2026-11-30 16:56:39,041 45974 INFO wo5_test odoo.modules.loading: loading crm/report/crm_opportunity_report_views.xml
+2026-11-30 16:56:39,064 45974 INFO wo5_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [185, 186, 187]
+2026-11-30 16:56:39,068 45974 INFO wo5_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [188, 189, 190, 191]
+2026-11-30 16:56:39,069 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_team_views.xml
+2026-11-30 16:56:39,071 45974 INFO wo5_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [192, 193]
+2026-11-30 16:56:39,093 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_menu_views.xml
+2026-11-30 16:56:39,125 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_helper_templates.xml
+2026-11-30 16:56:39,127 45974 INFO wo5_test odoo.modules.loading: loading crm/views/crm_lead_templates.xml
+2026-11-30 16:56:39,130 45974 INFO wo5_test odoo.modules.loading: loading crm/security/ir.access.csv
+2026-11-30 16:56:39,238 45974 INFO wo5_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:56:39,262 45974 INFO wo5_test odoo.modules.loading: Module crm loaded in 0.58s, 2072 queries (+2072 other)
+2026-11-30 16:56:39,263 45974 INFO wo5_test odoo.modules.loading: Loading module crm_mail_plugin (47/51)
+2026-11-30 16:56:39,275 45974 INFO wo5_test odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-30 16:56:39,276 45974 INFO wo5_test odoo.modules.loading: Module crm_mail_plugin loaded in 0.01s, 14 queries (+14 other)
+2026-11-30 16:56:39,276 45974 INFO wo5_test odoo.modules.loading: Loading module crm_sms (48/51)
+2026-11-30 16:56:39,285 45974 INFO wo5_test odoo.modules.loading: loading crm_sms/views/crm_lead_views.xml
+2026-11-30 16:56:39,312 45974 INFO wo5_test odoo.modules.loading: loading crm_sms/security/ir.access.csv
+2026-11-30 16:56:39,327 45974 INFO wo5_test odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-30 16:56:39,328 45974 INFO wo5_test odoo.modules.loading: Module crm_sms loaded in 0.05s, 144 queries (+144 other)
+2026-11-30 16:56:39,328 45974 INFO wo5_test odoo.modules.loading: Loading module iap_crm (49/51)
+2026-11-30 16:56:39,333 45974 INFO wo5_test odoo.registry: module iap_crm: creating or updating database tables
+2026-11-30 16:56:39,348 45974 INFO wo5_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:56:39,349 45974 INFO wo5_test odoo.modules.loading: Module iap_crm loaded in 0.02s, 62 queries (+62 other)
+2026-11-30 16:56:39,349 45974 INFO wo5_test odoo.modules.loading: Loading module crm_iap_enrich (50/51)
+2026-11-30 16:56:39,354 45974 INFO wo5_test odoo.registry: module crm_iap_enrich: creating or updating database tables
+2026-11-30 16:56:39,369 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_enrich/data/ir_cron.xml
+2026-11-30 16:56:39,382 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_enrich/data/ir_action.xml
+2026-11-30 16:56:39,385 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_enrich/data/mail_templates.xml
+2026-11-30 16:56:39,386 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_enrich/views/crm_lead_views.xml
+2026-11-30 16:56:39,398 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_enrich/views/res_config_settings_view.xml
+2026-11-30 16:56:39,415 45974 INFO wo5_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:56:39,416 45974 INFO wo5_test odoo.modules.loading: Module crm_iap_enrich loaded in 0.07s, 198 queries (+198 other)
+2026-11-30 16:56:39,416 45974 INFO wo5_test odoo.modules.loading: Loading module crm_iap_mine (51/51)
+2026-11-30 16:56:39,423 45974 INFO wo5_test odoo.registry: module crm_iap_mine: creating or updating database tables
+2026-11-30 16:56:39,444 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.division.csv
+2026-11-30 16:56:39,446 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.csv
+2026-11-30 16:56:39,453 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.role.csv
+2026-11-30 16:56:39,455 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.seniority.csv
+2026-11-30 16:56:39,456 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/mail_template_data.xml
+2026-11-30 16:56:39,457 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/data/ir_sequence_data.xml
+2026-11-30 16:56:39,458 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_industry_views.xml
+2026-11-30 16:56:39,466 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_mining_request_views.xml
+2026-11-30 16:56:39,474 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/views/res_config_settings_views.xml
+2026-11-30 16:56:39,488 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/views/mail_templates.xml
+2026-11-30 16:56:39,492 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/views/crm_menus.xml
+2026-11-30 16:56:39,494 45974 INFO wo5_test odoo.modules.loading: loading crm_iap_mine/security/ir.access.csv
+2026-11-30 16:56:39,518 45974 INFO wo5_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:56:39,519 45974 INFO wo5_test odoo.modules.loading: Module crm_iap_mine loaded in 0.10s, 380 queries (+380 other)
+2026-11-30 16:56:39,519 45974 INFO wo5_test odoo.modules.loading: 51 modules loaded in 0.95s, 2870 queries (+2870 extra)
+2026-11-30 16:56:39,587 45974 INFO wo5_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:56:39,660 45974 INFO wo5_test odoo.modules.loading: Modules loaded.
+2026-11-30 16:56:39,663 45974 INFO wo5_test odoo.registry: Registry loaded in 1.448s
+2026-11-30 16:56:39,663 45974 INFO wo5_test odoo.service.server: Starting post tests
+2026-11-30 16:56:39,664 45974 INFO wo5_test odoo.registry: Reloading the model registry after database signaling.
+2026-11-30 16:56:39,670 45974 INFO wo5_test odoo.modules.loading: loading 1 modules...
+2026-11-30 16:56:39,672 45974 INFO wo5_test odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-30 16:56:39,673 45974 INFO wo5_test odoo.modules.loading: loading 51 modules...
+2026-11-30 16:56:39,679 45974 INFO wo5_test odoo.modules.loading: 51 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-11-30 16:56:39,707 45974 INFO wo5_test odoo.modules.loading: Modules loaded.
+2026-11-30 16:56:39,710 45974 INFO wo5_test odoo.registry: Registry loaded in 0.046s
+2026-11-30 16:56:39,710 45974 INFO wo5_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-30 16:56:40,242 45974 INFO wo5_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 0.35378098487854004 seconds
+2026-11-30 16:56:40,242 45974 INFO wo5_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.00026297569274902344 seconds
+2026-11-30 16:56:40,461 45974 INFO wo5_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.21866893768310547 seconds
+2026-11-30 16:56:40,516 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_receipt_rep> to <o.o@example.com>
+2026-11-30 16:56:40,550 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_receipt_other> to <o.o@example.com>
+2026-11-30 16:56:40,553 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_altered_resubmissions_mismatch ...
+2026-11-30 16:56:40,558 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_applied_once_then_replayed ...
+2026-11-30 16:56:40,562 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_compaction_and_expired ...
+2026-11-30 16:56:40,566 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,568 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_discard_lets_floor_pass_gap ...
+2026-11-30 16:56:40,572 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_enrollment_and_owner_checks ...
+2026-11-30 16:56:40,575 45974 INFO wo5_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 7630facc… revoked for 'offline_receipt_rep' (#286) by #1 from n/a
+2026-11-30 16:56:40,601 45974 INFO wo5_test odoo.models.unlink: User #1 deleted crm.offline.queue records with IDs: [21743]
+2026-11-30 16:56:40,601 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 1 revoked queues deleted
+2026-11-30 16:56:40,602 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_final_failures_are_stored ...
+2026-11-30 16:56:40,606 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_fingerprint ...
+2026-11-30 16:56:40,606 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_invalid_sequences ...
+2026-11-30 16:56:40,608 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_non_final_outcomes_store_nothing ...
+2026-11-30 16:56:40,612 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_queues_are_per_enrollment ...
+2026-11-30 16:56:40,615 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_randomized_schedules ...
+2026-11-30 16:56:40,621 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,630 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,634 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,640 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,641 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,646 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,647 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,661 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 7 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,664 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,666 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,667 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,673 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,673 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,675 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,683 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,685 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,694 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,698 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,699 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,704 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,713 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,713 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,714 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,717 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,725 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,726 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,730 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,730 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,733 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,739 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,740 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,743 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,745 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,748 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,750 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,751 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,753 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,753 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,757 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,758 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,759 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,760 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,769 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,770 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,777 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,789 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,790 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,792 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,799 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,803 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,806 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,810 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,824 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,829 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,831 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,836 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,841 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,842 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,855 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 7 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,858 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,859 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,860 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,863 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,867 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,870 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,872 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,873 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,879 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,880 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,881 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,885 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,887 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,888 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,889 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,890 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,893 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,897 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,897 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,902 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,905 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,909 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,910 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,918 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,919 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,932 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,941 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,945 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,947 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,950 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,957 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,958 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,970 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 8 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,982 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,985 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,988 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:40,991 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,000 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,002 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,019 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 8 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,025 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,043 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,046 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,049 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,056 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,058 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,061 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,064 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,068 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,070 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,073 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,076 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,080 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,085 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,107 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 12 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,109 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,112 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,122 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,126 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,134 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,136 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,139 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,143 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,152 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,160 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,175 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,180 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,183 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,189 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,192 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,201 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,204 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,207 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,210 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,213 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,218 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,227 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,240 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,246 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,250 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,259 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,266 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,275 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,280 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,285 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,291 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,296 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,300 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,304 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,312 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,321 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,330 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,334 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,338 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,348 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,353 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,363 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,369 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,376 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,381 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,394 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,401 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,406 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,409 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,414 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,424 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,427 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,433 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,447 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,457 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,461 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,466 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,474 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,484 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,491 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,496 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,527 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 12 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,531 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,539 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,544 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,549 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,558 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,562 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,567 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,573 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,579 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,584 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,588 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,592 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,610 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,617 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,627 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,637 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,643 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,648 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,653 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,659 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,668 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,673 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,685 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,697 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,712 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,721 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,740 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,745 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,756 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,762 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,777 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,783 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,802 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,815 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,826 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,832 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,850 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,861 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,868 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,880 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,891 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,898 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,910 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,919 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,940 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 3 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,949 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,956 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,967 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,974 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,984 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:41,991 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,007 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,017 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,028 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,036 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,042 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,054 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,064 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 6 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,075 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,083 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,091 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,098 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,108 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,123 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,132 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,140 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,147 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,158 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,166 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,179 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,190 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,204 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,213 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,225 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,240 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,253 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,261 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,269 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,278 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,287 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,300 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,314 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,323 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,354 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 14 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,363 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,376 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,389 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,401 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,410 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,420 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,436 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,446 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,457 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,466 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,477 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,495 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 8 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,512 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 5 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,521 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,541 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,550 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,570 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 2 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,580 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,600 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 4 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,608 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,618 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,629 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,633 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_receipts_store_no_field_values ...
+2026-11-30 16:56:42,636 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_retention_period ...
+2026-11-30 16:56:42,639 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 0 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,640 45974 INFO wo5_test odoo.addons.crm.models.crm_offline_receipt: CRM offline receipts: 1 compacted, 0 revoked queues deleted
+2026-11-30 16:56:42,641 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceipt.test_transient_errors_propagate ...
+2026-11-30 16:56:42,649 45974 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 3 checked, 2 removed
+2026-11-30 16:56:42,660 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceiptTransactions.test_concurrent_commands_of_one_queue ...
+2026-11-30 16:56:42,699 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceiptTransactions.test_concurrent_submissions_of_one_command ...
+2026-11-30 16:56:42,915 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceiptTransactions.test_failure_rolls_back_everything ...
+2026-11-30 16:56:42,929 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceiptTransactions.test_revocation_races_command ...
+2026-11-30 16:56:42,934 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_receipt: Starting TestCrmOfflineReceiptTransactions.test_success_commits_effect_and_receipt_together ...
+2026-11-30 16:56:42,955 45974 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed
+2026-11-30 16:56:43,006 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_rep> to <rep@example.com>
+2026-11-30 16:56:43,039 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_colleague> to <o.o@example.com>
+2026-11-30 16:56:43,066 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_manager> to <o.o@example.com>
+2026-11-30 16:56:43,093 45974 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_portal> to <o.o@example.com>
+2026-11-30 16:56:43,127 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_activity_choices_are_revalidated ...
+2026-11-30 16:56:43,130 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,134 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,148 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/TntxKRTI - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 136 25 0.003 0.011 rw
+2026-11-30 16:56:43,158 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/TntxKRTI - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 139 25 0.003 0.006 rw
+2026-11-30 16:56:43,163 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/TntxKRTI - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 136 19 0.002 0.002 rw
+2026-11-30 16:56:43,168 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/TntxKRTI - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 119 19 0.002 0.002 rw
+2026-11-30 16:56:43,195 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/TntxKRTI - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 81 63 0.008 0.017 rw
+2026-11-30 16:56:43,195 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_activity_schedule_then_complete_through_local_reference ...
+2026-11-30 16:56:43,197 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,199 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,207 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 157 12 0.001 0.008 rw
+2026-11-30 16:56:43,219 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 81 27 0.003 0.007 rw
+2026-11-30 16:56:43,225 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 187 18 0.002 0.003 rw
+2026-11-30 16:56:43,238 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 81 35 0.004 0.008 rw
+2026-11-30 16:56:43,242 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 99 8 0.001 0.002 rw
+2026-11-30 16:56:43,246 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/tB7vuG0a - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 108 14 0.001 0.002 rw
+2026-11-30 16:56:43,246 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_altered_resubmission_and_discard ...
+2026-11-30 16:56:43,248 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,250 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,266 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/pTowhwN5 - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 168 29 0.004 0.013 rw
+2026-11-30 16:56:43,269 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/pTowhwN5 - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 80 8 0.001 0.002 rw
+2026-11-30 16:56:43,272 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/pTowhwN5 - [30/Nov/2026 16:56:43] "POST /crm/offline/discard HTTP/1.1" 200 81 9 0.001 0.001 rw
+2026-11-30 16:56:43,275 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/pTowhwN5 - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 99 8 0.001 0.001 rw
+2026-11-30 16:56:43,276 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_automations_run_as_online_except_ui_change ...
+2026-11-30 16:56:43,277 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,303 45974 INFO wo5_test odoo.tests.common: Simulating signal changes during tests
+2026-11-30 16:56:43,304 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,332 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/hsRRzjzC - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 187 62 0.008 0.021 rw
+2026-11-30 16:56:43,355 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_client_context_is_never_applied ...
+2026-11-30 16:56:43,360 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,364 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,392 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_conflicting_field_is_held_and_others_apply ...
+2026-11-30 16:56:43,394 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,405 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,417 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/ganzs6eQ - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 271 23 0.002 0.009 rw
+2026-11-30 16:56:43,421 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/ganzs6eQ - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 166 10 0.001 0.002 rw
+2026-11-30 16:56:43,422 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_description_compared_as_text ...
+2026-11-30 16:56:43,423 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,428 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,443 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/JJvvGmJ6 - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 211 25 0.003 0.012 rw
+2026-11-30 16:56:43,443 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_equal_value_is_not_a_conflict ...
+2026-11-30 16:56:43,445 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,454 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,464 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/eMTxaBs8 - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 158 20 0.002 0.008 rw
+2026-11-30 16:56:43,465 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_execution_companies ...
+2026-11-30 16:56:43,466 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,481 45974 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-30 16:56:43,510 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_failed_dependency_blocks_dependent ...
+2026-11-30 16:56:43,511 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,513 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,530 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/uQNtYYHt - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 141 31 0.004 0.013 rw
+2026-11-30 16:56:43,534 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/uQNtYYHt - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 156 12 0.001 0.002 rw
+2026-11-30 16:56:43,535 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_lead_write_applied_once ...
+2026-11-30 16:56:43,536 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,538 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,560 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/U1U56F3P - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 243 48 0.006 0.016 rw
+2026-11-30 16:56:43,565 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/U1U56F3P - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 180 10 0.001 0.002 rw
+2026-11-30 16:56:43,566 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_note_needs_write_access ...
+2026-11-30 16:56:43,567 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,569 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,600 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/sBf-ocpL - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 141 26 0.003 0.029 rw
+2026-11-30 16:56:43,601 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_note_post_as_in_chatter ...
+2026-11-30 16:56:43,602 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,612 45974 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-30 16:56:43,649 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,672 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/VlWZstPM - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 84 62 0.007 0.017 rw
+2026-11-30 16:56:43,676 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/VlWZstPM - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 102 8 0.001 0.002 rw
+2026-11-30 16:56:43,677 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_owner_and_enrollment ...
+2026-11-30 16:56:43,679 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,681 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,687 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/yEaARwyi - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 113 4 0.0 0.006 rw
+2026-11-30 16:56:43,689 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_colleague from n/a
+2026-11-30 16:56:43,692 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/HOSxoVrn - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 110 4 0.0 0.002 rw
+2026-11-30 16:56:43,693 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_rejected_changes_are_final_and_kept ...
+2026-11-30 16:56:43,695 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,696 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,708 45974 INFO wo5_test odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [5516], uid: 288, model: crm.lead
+2026-11-30 16:56:43,711 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 141 25 0.003 0.012 rw
+2026-11-30 16:56:43,715 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 96 11 0.001 0.002 rw
+2026-11-30 16:56:43,733 45974 INFO wo5_test odoo.models.unlink: User #1 deleted mail.message records with IDs: [10849, 10848]
+2026-11-30 16:56:43,736 45974 INFO wo5_test odoo.models.unlink: User #1 deleted crm.lead records with IDs: [5517]
+2026-11-30 16:56:43,737 45974 INFO wo5_test odoo.models.unlink: User #1 deleted mail.followers records with IDs: [1621]
+2026-11-30 16:56:43,742 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 79 12 0.001 0.002 rw
+2026-11-30 16:56:43,747 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 152 15 0.001 0.002 rw
+2026-11-30 16:56:43,752 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 128 15 0.001 0.002 rw
+2026-11-30 16:56:43,756 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 136 15 0.001 0.002 rw
+2026-11-30 16:56:43,761 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 145 16 0.001 0.002 rw
+2026-11-30 16:56:43,765 45974 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y49kfMen - [30/Nov/2026 16:56:43] "POST /crm/offline/replay HTTP/1.1" 200 131 15 0.001 0.002 rw
+2026-11-30 16:56:43,766 45974 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_request_checks ...
+2026-11-30 16:56:43,768 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-11-30 16:56:43,769 45974 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:56:43,794 45974 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_portal from n/a
+2026-11-30 16:56:43,802 45974 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 7 checked, 3 removed
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.service.server: 35 post-tests in 4.15s, 15463 queries
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.tests.stats: crm: 41 tests 3.35s 15165 queries
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.tests.result: 0 failed, 0 error(s) of 35 tests when loading database 'wo5_test'
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-30 16:56:43,814 45974 INFO wo5_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-30 16:56:43,930 45974 INFO wo5_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 3 connections 
