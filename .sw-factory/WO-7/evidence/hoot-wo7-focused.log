@@ -1,0 +1,122 @@
+2026-11-30 20:44:16,787 72111 INFO ? odoo: Odoo version 20.0
+2026-11-30 20:44:16,787 72111 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-30 20:44:16,787 72111 INFO ? odoo: database: odoo@localhost:5433
+2026-11-30 20:44:17,016 72111 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-30 20:44:17,020 72111 INFO wo5_test odoo.tests.common: Importing test framework
+2026-11-30 20:44:17,027 72111 INFO wo5_test odoo.modules.loading: loading 1 modules...
+2026-11-30 20:44:17,038 72111 INFO wo5_test odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-11-30 20:44:17,044 72111 INFO wo5_test odoo.modules.loading: loading 51 modules...
+2026-11-30 20:44:17,176 72111 INFO wo5_test odoo.modules.loading: 51 modules loaded in 0.13s, 0 queries (+0 extra)
+2026-11-30 20:44:17,207 72111 INFO wo5_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-30 20:44:17,208 72111 INFO wo5_test odoo.modules.loading: Modules loaded.
+2026-11-30 20:44:17,220 72111 INFO wo5_test odoo.registry: Registry loaded in 0.204s
+2026-11-30 20:44:17,221 72111 INFO wo5_test odoo.service.server: Starting post tests
+2026-11-30 20:44:17,228 72111 INFO wo5_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-30 20:44:19,338 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/eec003f/web.assets_unit_tests.min.js (id:2123)
+2026-11-30 20:44:19,339 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Deleting attachments [2122] (matching /web/assets/_______/web.assets_unit_tests.min.js) because it was replaced with /web/assets/eec003f/web.assets_unit_tests.min.js
+2026-11-30 20:44:20,797 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/690639f/web.assets_unit_tests_setup.min.js (id:2124)
+2026-11-30 20:44:20,797 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Deleting attachments [2119] (matching /web/assets/_______/web.assets_unit_tests_setup.min.js) because it was replaced with /web/assets/690639f/web.assets_unit_tests_setup.min.js
+2026-11-30 20:44:20,953 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/6c4d920/web.assets_web.min.js (id:2125)
+2026-11-30 20:44:20,953 72111 INFO wo5_test odoo.addons.base.models.assetsbundle: Deleting attachments [2120] (matching /web/assets/_______/web.assets_web.min.js) because it was replaced with /web/assets/6c4d920/web.assets_web.min.js
+2026-11-30 20:44:20,982 72111 INFO wo5_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 3.6038930416107178 seconds
+2026-11-30 20:44:20,983 72111 INFO wo5_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0002589225769042969 seconds
+2026-11-30 20:44:21,221 72111 INFO wo5_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.23869991302490234 seconds
+2026-11-30 20:44:21,230 72111 INFO wo5_test odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
+2026-11-30 20:44:21,230 72111 INFO wo5_test odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
+2026-11-30 20:44:21,470 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome pid: 72120
+2026-11-30 20:44:21,470 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: <tmp>
+2026-11-30 20:44:21,471 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:53224/json/version
+2026-11-30 20:44:21,473 72111 INFO wo5_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:53224', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-30 20:44:21,589 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Browser version: Chrome/156.0.8078.80
+2026-11-30 20:44:21,590 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:53224/json
+2026-11-30 20:44:21,591 72111 INFO wo5_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:53224', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-30 20:44:21,601 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Websocket url found: ws://127.0.0.1:53224/devtools/page/2759A04F5B555FC68CA59EEAB431F631
+2026-11-30 20:44:21,606 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Enable chrome headless console log notification
+2026-11-30 20:44:21,611 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless enable page notifications
+2026-11-30 20:44:21,618 72111 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-11-30 20:44:21,621 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Setting session cookie in browser
+2026-11-30 20:44:21,622 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Open "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df47fd6f&id=df5d1cb3&id=51873489" in browser
+2026-11-30 20:44:21,622 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigating to: "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df47fd6f&id=df5d1cb3&id=51873489"
+2026-11-30 20:44:21,632 72111 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 20:44:21,662 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df47fd6f&id=df5d1cb3&id=51873489 HTTP/1.1" 200 2146 14 0.004 0.035 ro
+2026-11-30 20:44:21,663 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigation result: {'frameId': '2759A04F5B555FC68CA59EEAB431F631', 'loaderId': 'A3B4ED82695C0DFAB0E5EFBB71EC889C', 'isDownload': False}
+2026-11-30 20:44:21,663 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Waiting for frame '2759A04F5B555FC68CA59EEAB431F631' to stop loading
+2026-11-30 20:44:21,677 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/assets/541eae3/web.assets_unit_tests.min.css HTTP/1.1" 200 10032 2 0.0 0.005 ro
+2026-11-30 20:44:21,679 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/assets/16ef063/web.assets_unit_tests_setup.min.css HTTP/1.1" 200 1083850 2 0.0 0.054 ro
+2026-11-30 20:44:21,708 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/assets/690639f/web.assets_unit_tests_setup.min.js HTTP/1.1" 200 7540311 2 0.0 0.036 ro
+2026-11-30 20:44:21,715 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/assets/eec003f/web.assets_unit_tests.min.js HTTP/1.1" 200 11833076 2 0.001 0.033 ro
+2026-11-30 20:44:21,927 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate ready code "document.readyState === 'complete'"
+2026-11-30 20:44:21,942 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate test code ""
+2026-11-30 20:44:21,944 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.002 -
+2026-11-30 20:44:21,955 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:21] "POST /web/dataset/call_kw/ir.module.module.dependency/all_dependencies#ir.module.module.dependency.all_dependencies HTTP/1.1" 200 1008 17 0.004 0.009 rw
+2026-11-30 20:44:21,977 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Configuration (click to expand)
+2026-11-30 20:44:21,977 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: Object(bail=0, debug='', debugTest=false, events=3, fps=60, fun=false, headless=true, loglevel=2, manual=false, networkDelay='0', notrycatch=false, order='fifo', preset='desktop', random=0, showdetail='first-fail', timeout=15000, filter='', id='[df47fd6f, df5d1cb3, 51873489]', tag='[]')
+2026-11-30 20:44:21,977 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: console.groupEnd
+2026-11-30 20:44:21,977 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Starting test suites
+2026-11-30 20:44:21,977 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/the pipeline is restored as last loaded, empty results included"
+2026-11-30 20:44:22,052 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:22] "POST /web/model/get_definitions HTTP/1.1" 200 530789 187 0.023 0.045 rw
+2026-11-30 20:44:22,238 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/a search or page never loaded online needs a connection"
+2026-11-30 20:44:22,420 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/a viewed lead opens offline; a lead never opened is unavailable, not empty"
+2026-11-30 20:44:22,604 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/pending optimistic values survive an online refresh and show offline"
+2026-11-30 20:44:23,154 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/reads are kept per owner"
+2026-11-30 20:44:23,336 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/the CRM kanban loaded online is shown offline"
+2026-11-30 20:44:23,391 72111 INFO wo5_test odoo.http.server: 127.0.0.1 S/9yT0CxfJ - [30/Nov/2026 20:44:23] "GET /web/assets/876e1be/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38732 2 0.0 0.003 ro
+2026-11-30 20:44:23,587 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/a lead whose access is lost disappears from every offline copy"
+2026-11-30 20:44:23,601 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/partial detection and request keys"
+2026-11-30 20:44:23,601 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/loaded chatter history is shown offline; older pages need a connection"
+2026-11-30 20:44:23,767 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/history never loaded is unavailable offline"
+2026-11-30 20:44:23,767 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/unavailable data is reported, not shown as empty"
+2026-11-30 20:44:23,774 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_reads/the indicator tells that offline data may be out of date"
+2026-11-30 20:44:23,819 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm/crm_offline_reads" ended (passed: 12 / time: 1838 ms)
+2026-11-30 20:44:23,827 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @crm/crm_offline_reads (after GC) - used: 45082141 - total: 114061773 - limit: 4395630592 - tests: 12
+2026-11-30 20:44:23,837 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/commands get contiguous sequences that survive reopening the store"
+2026-11-30 20:44:23,838 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/concurrent adds from two tabs never share a sequence"
+2026-11-30 20:44:23,839 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/logout clears snapshots and keeps commands sealed; other owners see nothing"
+2026-11-30 20:44:23,839 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/identity and payload are frozen; status changes and discard are kept"
+2026-11-30 20:44:23,839 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a save that fails consumes no sequence"
+2026-11-30 20:44:23,840 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/sequences are per enrollment, and destroy() never restarts an active one"
+2026-11-30 20:44:23,845 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a command needs an enrollment; a failed add is always a LocalSaveError or locked"
+2026-11-30 20:44:23,850 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a schema upgrade keeps pending commands"
+2026-11-30 20:44:23,855 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/pending work survives logout and is recovered with the same user's key only"
+2026-11-30 20:44:23,909 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/logout racing snapshot saves leaves no snapshot behind"
+2026-11-30 20:44:23,910 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a counter sealed under a replaced data key rejects with LocalSaveError"
+2026-11-30 20:44:23,916 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a logout broadcast from another tab locks only that owner's store"
+2026-11-30 20:44:23,919 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm/crm_offline_store" ended (passed: 12 / time: 80 ms)
+2026-11-30 20:44:23,925 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @crm/crm_offline_store (after GC) - used: 46433515 - total: 112229055 - limit: 4395630592 - tests: 12
+2026-11-30 20:44:23,933 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/pending changes sync in order, then everything is saved"
+2026-11-30 20:44:23,935 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a lost response pauses sync; the resend gets the original result once"
+2026-11-30 20:44:23,935 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a failed change is kept and blocks its dependents; independent work continues"
+2026-11-30 20:44:23,936 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a conflict is held for review while independent changes sync"
+2026-11-30 20:44:23,936 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/dependent activity work waits for the change it depends on"
+2026-11-30 20:44:23,936 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/an expired login pauses sync, which resumes after signing in"
+2026-11-30 20:44:23,937 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/nothing is sent while another user is signed in"
+2026-11-30 20:44:23,942 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/the server's owner check also pauses sync"
+2026-11-30 20:44:23,947 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/an expired change is dropped, refreshed and reported"
+2026-11-30 20:44:23,951 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a denied change hides the offline copy of its record"
+2026-11-30 20:44:23,957 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a revoked enrollment pauses sync"
+2026-11-30 20:44:23,961 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a dropped change is sent as a discard"
+2026-11-30 20:44:23,966 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a server error keeps the change and continues"
+2026-11-30 20:44:23,971 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/two tabs syncing the same owner send each change once"
+2026-11-30 20:44:23,976 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/a locked store is not synced"
+2026-11-30 20:44:23,981 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_sync/the web client syncs when the connection comes back"
+2026-11-30 20:44:23,994 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm/crm_offline_sync" ended (passed: 16 / time: 58 ms)
+2026-11-30 20:44:24,006 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @crm/crm_offline_sync (after GC) - used: 47139130 - total: 113041266 - limit: 4395630592 - tests: 16
+2026-11-30 20:44:24,010 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] tests done (after GC) - used: 44375340 - total: 112994128 - limit: 4395630592
+2026-11-30 20:44:24,010 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm" ended (passed: 40 / time: 1976 ms)
+2026-11-30 20:44:24,011 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Passed 40 tests (150 assertions, total time: 00:00:02)
+2026-11-30 20:44:24,011 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test suite succeeded
+2026-11-30 20:44:24,024 72111 INFO wo5_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-30 20:44:24,024 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: heap 23922860 (allocated 25378816)
+2026-11-30 20:44:24,130 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing chrome headless with pid 72120
+2026-11-30 20:44:24,130 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing websocket connection
+2026-11-30 20:44:24,130 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Terminating chrome headless with pid 72120
+2026-11-30 20:44:24,212 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: <tmp>
+2026-11-30 20:44:24,212 72111 INFO wo5_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "<tmp>"
+2026-11-30 20:44:24,243 72111 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 6 checked, 3 removed
+2026-11-30 20:44:24,257 72111 INFO wo5_test odoo.service.server: 1 post-tests in 7.04s, 544 queries
+2026-11-30 20:44:24,257 72111 INFO wo5_test odoo.tests.stats: web: 3 tests 3.03s 247 queries
+2026-11-30 20:44:24,257 72111 INFO wo5_test odoo.tests.result: 0 failed, 0 error(s) of 1 tests when loading database 'wo5_test'
+2026-11-30 20:44:24,257 72111 INFO wo5_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-30 20:44:24,257 72111 INFO wo5_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-30 20:44:24,258 72111 INFO wo5_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-30 20:44:24,380 72111 INFO wo5_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 
