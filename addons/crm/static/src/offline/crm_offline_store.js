@@ -104,6 +104,11 @@ export class CrmOfflineStore {
         return this.store.get("snapshots", key);
     }
 
+    /** Stop showing an offline copy, e.g. once access to the record is denied. */
+    deleteSnapshot(key) {
+        return this.store.delete("snapshots", key);
+    }
+
     // -------------------------------------------------------------------------
     // Commands
     // -------------------------------------------------------------------------
