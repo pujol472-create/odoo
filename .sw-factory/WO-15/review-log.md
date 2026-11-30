@@ -120,3 +120,10 @@ This file records review and verification rounds. Append new rounds; do not over
 ---
 
 <!-- Subsequent rounds: copy the structure above and increment the round number. -->
+
+## Round 2
+
+**Reviewer:** run inline on 2026-11-30. WO-4's tests exercised this code from another module.
+**Finding (blocking, fixed):** the `mail` alert hook built the device list with `", ".join(enrollments.mapped('name'))`. That raises `TypeError` for an enrollment without a device label. `_enroll` always sets a label, but rows created any other way, such as in WO-4's tests, have none. The hook now falls back to "Unknown device", and a test covers it.
+**Tests:** `/mail:TestNotifySecurityUpdate` 5/5 on `wo15_test`.
+**Verdict:** APPROVED
