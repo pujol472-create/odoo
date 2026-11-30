@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_res_users_offline_keyring_list" model="ir.ui.view">
+        <field name="name">res.users.offline.keyring.list</field>
+        <field name="model">res.users.offline.keyring</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" decoration-muted="revoke_date">
+                <field name="name"/>
+                <field name="create_date" string="Enrolled"/>
+                <field name="revoke_date" string="Revoked"/>
+                <button name="action_revoke" type="object" string="Revoke" icon="fa-ban"
+                    invisible="revoke_date"/>
+                <field name="last_recovery_date" optional="hide"/>
+                <field name="revoked_by_id" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Administrators: user form -->
+    <record id="view_users_form_offline_keyring" model="ir.ui.view">
+        <field name="name">res.users.form.offline.keyring</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='page_security']" position="inside">
+                <div name="offline_keyring" class="d-md-flex mt-3" groups="base.group_system"
+                    invisible="not offline_keyring_ids">
+                    <div class="w-md-50 w-lg-25 d-flex flex-column">
+                        <span class="o_form_label">Offline Access</span>
+                        <span class="text-muted">
+                            Devices that can recover offline data after signing in.
+                        </span>
+                    </div>
+                    <div class="w-md-50 w-lg-75 d-flex flex-column my-auto">
+                        <field name="offline_keyring_ids" readonly="1" nolabel="1"
+                            context="{'list_view_ref': 'web.view_res_users_offline_keyring_list'}"/>
+                        <div>
+                            <button name="action_revoke_offline_keyrings" type="object"
+                                string="Revoke all offline access" class="btn btn-secondary h-100"/>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Users: preferences -->
+    <record id="view_users_form_simple_modif_offline_keyring" model="ir.ui.view">
+        <field name="name">res.users.preferences.form.offline.keyring</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form_simple_modif"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='page_security']" position="inside">
+                <div name="offline_keyring" class="d-lg-flex mt-3" invisible="not offline_keyring_ids">
+                    <div class="col-lg-3 d-flex flex-column">
+                        <span class="o_form_label">Offline Access</span>
+                        <span class="text-muted">
+                            Revoke a lost device. Revoking is not a remote wipe.
+                        </span>
+                    </div>
+                    <div class="w-lg-75 d-flex flex-column my-auto">
+                        <field name="offline_keyring_ids" readonly="1" nolabel="1"
+                            context="{'list_view_ref': 'web.view_res_users_offline_keyring_list'}"/>
+                        <div>
+                            <button name="action_revoke_offline_keyrings" type="object"
+                                string="Revoke all offline access" class="btn btn-secondary h-100"/>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

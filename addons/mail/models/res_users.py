@@ -309,6 +309,20 @@ class ResUsers(models.Model):
         for user_logs_batch in split_every(1000, user_logs.items(), dict):
             self.browse(user_logs_batch.keys())._message_log_batch(user_logs_batch, message_type='tracking')
 
+    def _notify_offline_keyring_change(self, event, enrollments):
+        super()._notify_offline_keyring_change(event, enrollments)
+        devices = ", ".join(enrollments.mapped('name'))
+        if event == 'enroll':
+            self._notify_security_setting_update(
+                _("Security Update: Offline Access Enabled"),
+                _("A device can now recover your offline data after you sign in: %(devices)s", devices=devices),
+            )
+        elif event == 'revoke':
+            self._notify_security_setting_update(
+                _("Security Update: Offline Access Revoked"),
+                _("These devices can no longer recover your offline data: %(devices)s", devices=devices),
+            )
+
     def _notify_security_setting_update(self, subject, content, mail_values=None, **kwargs):
         """ This method is meant to be called whenever a sensitive update is done on the user's account.
         It will send an email to the concerned user warning him about this change and making some security suggestions.

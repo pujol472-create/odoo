@@ -14,4 +14,5 @@ from . import res_partner
 from . import res_users_settings_embedded_action
 from . import res_users_settings
 from . import res_users
+from . import res_users_offline_keyring
 from . import properties_base_definition
