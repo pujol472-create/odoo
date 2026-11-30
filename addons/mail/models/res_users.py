@@ -311,7 +311,7 @@ class ResUsers(models.Model):
 
     def _notify_offline_keyring_change(self, event, enrollments):
         super()._notify_offline_keyring_change(event, enrollments)
-        devices = ", ".join(enrollments.mapped('name'))
+        devices = ", ".join(enrollment.name or _("Unknown device") for enrollment in enrollments)
         if event == 'enroll':
             self._notify_security_setting_update(
                 _("Security Update: Offline Access Enabled"),
