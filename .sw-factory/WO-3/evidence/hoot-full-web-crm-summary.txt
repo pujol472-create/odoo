@@ -1,0 +1,12 @@
+Full @web + @crm hoot run on WO-3 code (2026-11-25, Chrome 156 headless, Odoo 20.0 4b3ae5a + WO-3 changes)
+tests started: 6641
+[HOOT] Test "@web/core/code_editor/initial value cannot be undone" failed:
+[HOOT] Test "@web/core/utils/sortable/Sorting in groups with distinct per-axis scrolling" failed:
+[HOOT] Test "@web/views/fields/daterange_field/list daterange: start date input width matches its span counterpart" failed:
+[HOOT] Test "@web/webclient/barcode/barcode_scanner/Barcode scanner crop overlay" failed:
+[HOOT] "@web" ended (passed: 6602 / failed: 4 / time: 535310 ms)
+[HOOT] "@crm" ended (passed: 34 / time: 2509 ms)
+    self.browser_js(f'/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000{filters}', "", "", login='admin', timeout=timeout, success_signal="[HOOT] Test suite succeeded", error_checker=unit_test_error_checker)
+2026-11-25 21:25:43,730 49160 ERROR wo3_test odoo.tests.result: 1 failed, 0 error(s) of 1 tests when loading database 'wo3_test'
+
+The 4 failures also fail on upstream code with the WO-3 shared-file changes stashed: see hoot-upstream-baseline-4-ui-suites.log.

@@ -1,0 +1,302 @@
+2026-11-25 21:26:35,867 51073 INFO ? odoo: Odoo version 20.0
+2026-11-25 21:26:35,867 51073 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-25 21:26:35,867 51073 INFO ? odoo: database: odoo@localhost:5433
+2026-11-25 21:26:36,090 51073 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-25 21:26:36,094 51073 INFO wo3_test odoo.tests.common: Importing test framework
+2026-11-25 21:26:36,102 51073 INFO wo3_test odoo.modules.loading: loading 1 modules...
+2026-11-25 21:26:36,113 51073 INFO wo3_test odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-11-25 21:26:36,118 51073 INFO wo3_test odoo.modules.loading: loading 50 modules...
+2026-11-25 21:26:36,248 51073 INFO wo3_test odoo.modules.loading: 50 modules loaded in 0.13s, 0 queries (+0 extra)
+2026-11-25 21:26:36,279 51073 INFO wo3_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-25 21:26:36,280 51073 INFO wo3_test odoo.modules.loading: Modules loaded.
+2026-11-25 21:26:36,292 51073 INFO wo3_test odoo.registry: Registry loaded in 0.201s
+2026-11-25 21:26:36,292 51073 INFO wo3_test odoo.service.server: Starting post tests
+2026-11-25 21:26:36,300 51073 INFO wo3_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-25 21:26:36,708 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/f6ae80d/api_doc.assets.min.js (id:113)
+2026-11-25 21:26:36,708 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [107] (matching /web/assets/_______/api_doc.assets.min.js) because it was replaced with /web/assets/f6ae80d/api_doc.assets.min.js
+2026-11-25 21:26:37,280 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/b4bb141/mail.assets_public.min.js (id:114)
+2026-11-25 21:26:37,280 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [108] (matching /web/assets/_______/mail.assets_public.min.js) because it was replaced with /web/assets/b4bb141/mail.assets_public.min.js
+2026-11-25 21:26:37,401 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d1d9cf2/web.assets_frontend_lazy.min.js (id:115)
+2026-11-25 21:26:37,401 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [109] (matching /web/assets/_______/web.assets_frontend_lazy.min.js) because it was replaced with /web/assets/d1d9cf2/web.assets_frontend_lazy.min.js
+2026-11-25 21:26:39,212 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/4e27127/web.assets_unit_tests.min.js (id:116)
+2026-11-25 21:26:39,212 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [110] (matching /web/assets/_______/web.assets_unit_tests.min.js) because it was replaced with /web/assets/4e27127/web.assets_unit_tests.min.js
+2026-11-25 21:26:39,898 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/e90611c/web.assets_unit_tests_setup.min.js (id:117)
+2026-11-25 21:26:39,899 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [111] (matching /web/assets/_______/web.assets_unit_tests_setup.min.js) because it was replaced with /web/assets/e90611c/web.assets_unit_tests_setup.min.js
+2026-11-25 21:26:40,042 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/bff1fb2/web.assets_web.min.js (id:118)
+2026-11-25 21:26:40,043 51073 INFO wo3_test odoo.addons.base.models.assetsbundle: Deleting attachments [112] (matching /web/assets/_______/web.assets_web.min.js) because it was replaced with /web/assets/bff1fb2/web.assets_web.min.js
+2026-11-25 21:26:40,072 51073 INFO wo3_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 3.6237540245056152 seconds
+2026-11-25 21:26:40,073 51073 INFO wo3_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0002512931823730469 seconds
+2026-11-25 21:26:40,324 51073 INFO wo3_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.25093889236450195 seconds
+2026-11-25 21:26:40,329 51073 INFO wo3_test odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
+2026-11-25 21:26:40,330 51073 INFO wo3_test odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
+2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome pid: 51078
+2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: <tmp>
+2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61851/json/version
+2026-11-25 21:26:40,575 51073 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61851', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-25 21:26:40,678 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Browser version: Chrome/156.0.8078.80
+2026-11-25 21:26:40,679 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61851/json
+2026-11-25 21:26:40,681 51073 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61851', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-25 21:26:40,687 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Websocket url found: ws://127.0.0.1:61851/devtools/page/3407EFDF660FACA3AF98EB7BE3023F6E
+2026-11-25 21:26:40,697 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Enable chrome headless console log notification
+2026-11-25 21:26:40,701 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless enable page notifications
+2026-11-25 21:26:40,722 51073 INFO wo3_test odoo.addons.base.models.res_users: Login successful for login:admin from n/a
+2026-11-25 21:26:40,725 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Setting session cookie in browser
+2026-11-25 21:26:40,729 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Open "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df5d1cb3&id=d73a4178&id=0a9526d9&id=4065da8e&id=b9d5125f" in browser
+2026-11-25 21:26:40,729 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigating to: "http://127.0.0.1:8069/web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df5d1cb3&id=d73a4178&id=0a9526d9&id=4065da8e&id=b9d5125f"
+2026-11-25 21:26:40,734 51073 INFO wo3_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-25 21:26:40,758 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:40] "GET /web/tests?&headless&loglevel=2&preset=desktop&timeout=15000&id=df5d1cb3&id=d73a4178&id=0a9526d9&id=4065da8e&id=b9d5125f HTTP/1.1" 200 2146 14 0.003 0.026 ro
+2026-11-25 21:26:40,759 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Navigation result: {'frameId': '3407EFDF660FACA3AF98EB7BE3023F6E', 'loaderId': '8907331D358ABBEE7826D9062DB186DC', 'isDownload': False}
+2026-11-25 21:26:40,759 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Waiting for frame '3407EFDF660FACA3AF98EB7BE3023F6E' to stop loading
+2026-11-25 21:26:40,769 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:40] "GET /web/assets/541eae3/web.assets_unit_tests.min.css HTTP/1.1" 200 10032 2 0.0 0.002 ro
+2026-11-25 21:26:40,774 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:40] "GET /web/assets/c5fcabf/web.assets_unit_tests_setup.min.css HTTP/1.1" 200 1082982 2 0.0 0.041 ro
+2026-11-25 21:26:40,802 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:40] "GET /web/assets/e90611c/web.assets_unit_tests_setup.min.js HTTP/1.1" 200 7500671 2 0.0 0.035 ro
+2026-11-25 21:26:40,811 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:40] "GET /web/assets/4e27127/web.assets_unit_tests.min.js HTTP/1.1" 200 11795072 2 0.0 0.035 ro
+2026-11-25 21:26:41,016 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate ready code "document.readyState === 'complete'"
+2026-11-25 21:26:41,048 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Configuration (click to expand)
+2026-11-25 21:26:41,049 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: Object(bail=0, debug='', debugTest=false, events=3, fps=60, fun=false, headless=true, loglevel=2, manual=false, networkDelay='0', notrycatch=false, order='fifo', preset='desktop', random=0, showdetail='first-fail', timeout=15000, filter='', id='[df5d1cb3, d73a4178, 0a9526d9, 4065da8e, b9d5125f]', tag='[]')
+2026-11-25 21:26:41,049 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: console.groupEnd
+2026-11-25 21:26:41,049 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Starting test suites
+2026-11-25 21:26:41,049 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/getLocalYearAndWeek"
+2026-11-25 21:26:41,050 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Evaluate test code ""
+2026-11-25 21:26:41,051 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:41] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.001 -
+2026-11-25 21:26:41,058 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/formatLocalWeekRange"
+2026-11-25 21:26:41,059 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/formatLocalWeekRange with different numbering system"
+2026-11-25 21:26:41,060 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/formatDate/formatDateTime specs"
+2026-11-25 21:26:41,061 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/formatDate/formatDateTime specs, at midnight"
+2026-11-25 21:26:41,061 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/formatDateTime in different timezone"
+2026-11-25 21:26:41,066 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate(Time) outputs DateTime objects in local TZ"
+2026-11-25 21:26:41,075 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime in different timezone"
+2026-11-25 21:26:41,080 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate with different numbering system"
+2026-11-25 21:26:41,086 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime"
+2026-11-25 21:26:41,092 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime (norwegian locale)"
+2026-11-25 21:26:41,098 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate"
+2026-11-25 21:26:41,103 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate without separator"
+2026-11-25 21:26:41,108 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime without separator"
+2026-11-25 21:26:41,113 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime with escaped characters (eg. Basque locale)"
+2026-11-25 21:26:41,119 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parse smart date input"
+2026-11-25 21:26:41,125 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime ISO8601 Format"
+2026-11-25 21:26:41,130 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime SQL Format"
+2026-11-25 21:26:41,135 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDate"
+2026-11-25 21:26:41,140 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDate, with DateTime.now()"
+2026-11-25 21:26:41,144 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDate, with DateTime.now(), midnight"
+2026-11-25 21:26:41,149 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDate with different numbering system"
+2026-11-25 21:26:41,154 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDateTime"
+2026-11-25 21:26:41,159 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDateTime, with DateTime.now()"
+2026-11-25 21:26:41,164 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDateTime, with DateTime.now(), midnight"
+2026-11-25 21:26:41,169 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/serializeDateTime with different numbering system"
+2026-11-25 21:26:41,174 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/deserializeDate"
+2026-11-25 21:26:41,179 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/deserializeDate with different numbering system"
+2026-11-25 21:26:41,184 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/deserializeDateTime"
+2026-11-25 21:26:41,189 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/deserializeDateTime with different numbering system"
+2026-11-25 21:26:41,194 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/deserializeDateTime with different timezone"
+2026-11-25 21:26:41,199 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/toLocaleDateTimeString: showWeekday"
+2026-11-25 21:26:41,205 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate with short notations"
+2026-11-25 21:26:41,210 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime with short notations"
+2026-11-25 21:26:41,215 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate with textual month notation"
+2026-11-25 21:26:41,220 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDate (various entries)"
+2026-11-25 21:26:41,229 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime (various entries)"
+2026-11-25 21:26:41,238 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/dates/parseDateTime: arab locale, latin numbering system as input"
+2026-11-25 21:26:41,245 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/l10n/dates" ended (passed: 38 / time: 196 ms)
+2026-11-25 21:26:41,265 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/l10n/dates (after GC) - used: 41121883 - total: 129085515 - limit: 4395630592 - tests: 38
+2026-11-25 21:26:41,271 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/time/parseTime (various entries)"
+2026-11-25 21:26:41,273 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/time/parseTime (no seconds)"
+2026-11-25 21:26:41,273 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/time/parseTime (arabic numbers)"
+2026-11-25 21:26:41,274 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/time/parseTime (localized meridiem)"
+2026-11-25 21:26:41,274 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/l10n/time" ended (passed: 4 / time: 3 ms)
+2026-11-25 21:26:41,281 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/l10n/time (after GC) - used: 41058050 - total: 104443818 - limit: 4395630592 - tests: 4
+2026-11-25 21:26:41,285 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/lang is given by the user context"
+2026-11-25 21:26:41,287 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/lang is given by an attribute on the DOM root node"
+2026-11-25 21:26:41,288 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/url is given by the session"
+2026-11-25 21:26:41,289 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/can translate a text node"
+2026-11-25 21:26:41,323 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/[cache] write into the cache"
+2026-11-25 21:26:41,374 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/[cache] read from cache, and don't wait to render"
+2026-11-25 21:26:41,439 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/[cache] don't fetch if the cache is up to date with the session hash"
+2026-11-25 21:26:41,506 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/[cache] update the cache if hash are different - template"
+2026-11-25 21:26:41,590 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/[cache] update the cache if hash are different - js"
+2026-11-25 21:26:41,675 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/can lazy translate"
+2026-11-25 21:26:41,724 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/luxon is configured in the correct lang"
+2026-11-25 21:26:41,742 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (generic)"
+2026-11-25 21:26:41,743 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (Algeria)"
+2026-11-25 21:26:41,744 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (Lybia)"
+2026-11-25 21:26:41,746 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (Morocco)"
+2026-11-25 21:26:41,747 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (Saudi Arabia)"
+2026-11-25 21:26:41,753 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/arabic has the correct numbering system (Tunisia)"
+2026-11-25 21:26:41,760 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/bengalese has the correct numbering system"
+2026-11-25 21:26:41,766 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/punjabi (gurmukhi) has the correct numbering system"
+2026-11-25 21:26:41,772 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/tamil has the correct numbering system"
+2026-11-25 21:26:41,778 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t fills the format specifiers in translated terms with its extra arguments"
+2026-11-25 21:26:41,783 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t fills the format specifiers in translated terms with formatted lists"
+2026-11-25 21:26:41,789 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t fills the format specifiers in lazy translated terms with its extra arguments"
+2026-11-25 21:26:41,794 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t with markups/non-markup values are escaped"
+2026-11-25 21:26:41,799 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t with markups/translations are escaped"
+2026-11-25 21:26:41,804 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/l10n/translation/_t with markups/a lazy term with a markup value converts to a string"
+2026-11-25 21:26:41,808 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/l10n/translation/_t with markups" ended (passed: 3 / time: 13 ms)
+2026-11-25 21:26:41,809 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/l10n/translation" ended (passed: 26 / time: 521 ms)
+2026-11-25 21:26:41,820 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/l10n/translation (after GC) - used: 41902582 - total: 104710842 - limit: 4395630592 - tests: 26
+2026-11-25 21:26:41,826 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/parse: tab character in quoted-string filename is valid per RFC 2616"
+2026-11-25 21:26:41,827 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/handles connection error when behind a server"
+2026-11-25 21:26:41,827 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/handles connection error when network unavailable"
+2026-11-25 21:26:41,828 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/handles business error from server"
+2026-11-25 21:26:41,829 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/handles arbitrary error"
+2026-11-25 21:26:41,829 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/handles success download"
+2026-11-25 21:26:41,899 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/download/url with an apostrophe is fetched, not turned into a text blob"
+2026-11-25 21:26:41,923 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/network/download" ended (passed: 7 / time: 96 ms)
+2026-11-25 21:26:41,930 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/network/download (after GC) - used: 41950638 - total: 104711058 - limit: 4395630592 - tests: 7
+2026-11-25 21:26:41,936 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/http_service/method is correctly set"
+2026-11-25 21:26:41,936 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/http_service/check status 502"
+2026-11-25 21:26:41,936 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/http_service/FormData is built by post"
+2026-11-25 21:26:41,937 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/http_service/FormData is given to post"
+2026-11-25 21:26:41,937 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/network/http_service" ended (passed: 4 / time: 2 ms)
+2026-11-25 21:26:41,943 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/network/http_service (after GC) - used: 41999435 - total: 104711047 - limit: 4395630592 - tests: 4
+2026-11-25 21:26:41,948 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/can perform a simple rpc"
+2026-11-25 21:26:41,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/trigger an error when response has 'error' key"
+2026-11-25 21:26:41,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/rpc with simple routes"
+2026-11-25 21:26:41,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/check trigger RPC:REQUEST and RPC:RESPONSE for a simple rpc"
+2026-11-25 21:26:41,950 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/check trigger RPC:REQUEST and RPC:RESPONSE for a rpc with an error"
+2026-11-25 21:26:41,950 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/check connection aborted"
+2026-11-25 21:26:41,950 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/trigger a ConnectionLostError when response isn't json parsable"
+2026-11-25 21:26:41,955 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/trigger a RequestEntityTooLargeError when status is 413 even if response isn't json parsable"
+2026-11-25 21:26:41,960 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/rpc can send additional headers"
+2026-11-25 21:26:41,965 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc/Cache: can cache a simple rpc"
+2026-11-25 21:26:41,970 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/network/rpc" ended (passed: 10 / time: 22 ms)
+2026-11-25 21:26:41,980 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/network/rpc (after GC) - used: 42029485 - total: 104711109 - limit: 4395630592 - tests: 10
+2026-11-25 21:26:41,985 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/isRPCCacheDisabled: depends on the 'cache' url param"
+2026-11-25 21:26:41,985 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: can cache a simple call"
+2026-11-25 21:26:41,986 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: ram is set with promises, timestamp and expires"
+2026-11-25 21:26:41,989 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/PersistentCache: can cache a simple call"
+2026-11-25 21:26:42,006 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/invalidate table"
+2026-11-25 21:26:42,006 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/invalidate multiple tables"
+2026-11-25 21:26:42,006 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/IndexedDB Crypt: can cache a simple call"
+2026-11-25 21:26:42,007 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/update callback - Ram Value"
+2026-11-25 21:26:42,007 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/update callback - Disk Value"
+2026-11-25 21:26:42,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/Ram value shouldn't change (update the rpc response)"
+2026-11-25 21:26:42,017 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/Ram value shouldn't change (update the Ram response)"
+2026-11-25 21:26:42,022 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/Ram value shouldn't change (update the IndexedDB response)"
+2026-11-25 21:26:42,026 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/Changing the result shouldn't force the call to callback with hasChanged (RAM value)"
+2026-11-25 21:26:42,031 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/Changing the result shouldn't force the call to callback with hasChanged (IndexedDB value)"
+2026-11-25 21:26:42,036 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache (no update): consecutive calls (success)"
+2026-11-25 21:26:42,046 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache (no update): consecutive calls and rejected promise"
+2026-11-25 21:26:42,055 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: pending request and call to invalidate"
+2026-11-25 21:26:42,070 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: pending request and call to invalidate, update callbacks"
+2026-11-25 21:26:42,088 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: pending request and call to invalidate, update callbacks in error"
+2026-11-25 21:26:42,116 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: multiple consecutive calls, empty cache"
+2026-11-25 21:26:42,126 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: multiple consecutive calls, value already in disk cache"
+2026-11-25 21:26:42,156 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: multiple consecutive calls, fallback fails"
+2026-11-25 21:26:42,190 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: multiple consecutive calls, empty cache, fallback fails"
+2026-11-25 21:26:42,214 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: entry not expired, fallback not executed, data returned"
+2026-11-25 21:26:42,215 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/RamCache: entry expired, fallback executed, cache refilled with new timestamp and expires"
+2026-11-25 21:26:42,223 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: entry expired, fallback executed, cache refilled with new timestamps and expires"
+2026-11-25 21:26:42,240 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/network/rpc_cache/DiskCache: write throws an IDBQuotaExceededError"
+2026-11-25 21:26:42,242 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/network/rpc_cache" ended (passed: 27 / time: 254 ms)
+2026-11-25 21:26:42,252 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/network/rpc_cache (after GC) - used: 42249688 - total: 105498708 - limit: 4395630592 - tests: 27
+2026-11-25 21:26:42,258 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_error/ConnectionLostError handler"
+2026-11-25 21:26:42,261 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/offline/offline_error" ended (passed: 1 / time: 3 ms)
+2026-11-25 21:26:42,267 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/offline/offline_error (after GC) - used: 44786290 - total: 107594882 - limit: 4395630592 - tests: 1
+2026-11-25 21:26:42,276 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/provision returns a non-extractable data key that unlocks with the PIN"
+2026-11-25 21:26:42,368 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/a wrong PIN is counted before it is checked; a correct PIN resets the count"
+2026-11-25 21:26:42,490 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/data sealed for one owner cannot be opened as another owner"
+2026-11-25 21:26:42,530 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/logout removes local unlock; only the same user's recovery reopens data"
+2026-11-25 21:26:42,651 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/10 wrong PINs erase local unlock but keep recovery"
+2026-11-25 21:26:43,077 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/the enrollment policy is enforced by provision and resetPin"
+2026-11-25 21:26:43,119 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/rewrapRecovery re-keys recovery after the server secret changes"
+2026-11-25 21:26:43,200 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/a keyring schema upgrade keeps keys and wraps"
+2026-11-25 21:26:43,281 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_keyring/unlock secret policy: standard and high"
+2026-11-25 21:26:43,283 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/offline/offline_keyring" ended (passed: 9 / time: 1006 ms)
+2026-11-25 21:26:43,290 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/offline/offline_keyring (after GC) - used: 44944239 - total: 111667295 - limit: 4395630592 - tests: 9
+2026-11-25 21:26:43,295 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/RPC:RESPONSE: rpc returning a status 502"
+2026-11-25 21:26:43,297 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/RPC:RESPONSE: any succesfull rpc turns offline off"
+2026-11-25 21:26:43,298 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/'offline' and 'online' events fired on window"
+2026-11-25 21:26:43,303 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/'offline' and 'online' events fired on window (false positive)"
+2026-11-25 21:26:43,323 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/offlineUI: disable interactive elements except [data-available-offline]"
+2026-11-25 21:26:43,340 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/offlineUI: don't disable already disabled elements"
+2026-11-25 21:26:43,389 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/offlineUI: react to [data-available-offline] attribute changes"
+2026-11-25 21:26:43,456 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/Repeatedly check connection when going offline"
+2026-11-25 21:26:43,506 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/isAvailableOffline"
+2026-11-25 21:26:43,508 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/getAvailableSearches"
+2026-11-25 21:26:43,509 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/getAvailableSearches (searches order)"
+2026-11-25 21:26:43,515 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/relative date filter available offline, loosing its navigation capabilities"
+2026-11-25 21:26:43,532 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:43] "GET /web/assets/876e1be/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38732 2 0.001 0.002 ro
+2026-11-25 21:26:43,640 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/scheduleORM"
+2026-11-25 21:26:43,658 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/offline_plugin/syncORM ConnectionLost"
+2026-11-25 21:26:43,724 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/offline/offline_plugin" ended (passed: 14 / time: 426 ms)
+2026-11-25 21:26:43,732 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/offline/offline_plugin (after GC) - used: 46002331 - total: 110509275 - limit: 4395630592 - tests: 14
+2026-11-25 21:26:43,738 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/values are encrypted at rest and bound to owner, table and id"
+2026-11-25 21:26:43,745 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/another owner on the device lists and reads none of the records"
+2026-11-25 21:26:43,751 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/a locked store refuses reads and writes"
+2026-11-25 21:26:43,752 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/logout clears only this owner's replaceable tables"
+2026-11-25 21:26:43,752 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/a write that does not reach storage rejects with LocalSaveError"
+2026-11-25 21:26:43,753 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/a schema upgrade runs migrations once and keeps existing data"
+2026-11-25 21:26:43,758 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/offline/protected_store/caches without options keep the delete-on-version-change behaviour"
+2026-11-25 21:26:43,764 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/offline/protected_store" ended (passed: 7 / time: 25 ms)
+2026-11-25 21:26:43,770 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/offline/protected_store (after GC) - used: 46084727 - total: 111818595 - limit: 4395630592 - tests: 7
+2026-11-25 21:26:43,774 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - one cache, read"
+2026-11-25 21:26:43,778 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - two caches, read"
+2026-11-25 21:26:43,782 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - two caches, read (2)"
+2026-11-25 21:26:43,786 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - multiread/multiwrite"
+2026-11-25 21:26:43,790 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - search"
+2026-11-25 21:26:43,794 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - one cache, invalidate"
+2026-11-25 21:26:43,798 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - one cache, invalidate multi-tables"
+2026-11-25 21:26:43,802 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - invalidate multi-tables regex"
+2026-11-25 21:26:43,807 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - one cache, invalidate all tables"
+2026-11-25 21:26:43,811 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - one table, call getAllKeys"
+2026-11-25 21:26:43,814 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - invalidate all tables, empty cache"
+2026-11-25 21:26:43,818 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - invalidate non existing table"
+2026-11-25 21:26:43,819 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - invalidate non existing and existing table"
+2026-11-25 21:26:43,822 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - two caches, invalidate"
+2026-11-25 21:26:43,826 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - two caches, new DB version"
+2026-11-25 21:26:43,831 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - several tables"
+2026-11-25 21:26:43,835 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - several caches, several tables"
+2026-11-25 21:26:43,839 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - getAllEntries"
+2026-11-25 21:26:43,842 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/REAL - delete value"
+2026-11-25 21:26:43,845 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - one cache, read"
+2026-11-25 21:26:43,845 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - two caches, read"
+2026-11-25 21:26:43,845 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - two caches, read (2)"
+2026-11-25 21:26:43,846 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - multiread/multiwrite"
+2026-11-25 21:26:43,846 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - search"
+2026-11-25 21:26:43,846 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - one cache, invalidate"
+2026-11-25 21:26:43,850 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - one cache, invalidate multi-tables"
+2026-11-25 21:26:43,855 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - invalidate multi-tables regex"
+2026-11-25 21:26:43,860 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - one cache, invalidate all tables"
+2026-11-25 21:26:43,864 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - one table, call getAllKeys"
+2026-11-25 21:26:43,869 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - invalidate all tables, empty cache"
+2026-11-25 21:26:43,874 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - invalidate non existing table"
+2026-11-25 21:26:43,879 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - invalidate non existing and existing table"
+2026-11-25 21:26:43,883 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - two caches, invalidate"
+2026-11-25 21:26:43,888 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - two caches, new DB version"
+2026-11-25 21:26:43,893 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - several tables"
+2026-11-25 21:26:43,898 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - several caches, several tables"
+2026-11-25 21:26:43,902 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - getAllEntries"
+2026-11-25 21:26:43,907 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@web/core/utils/indexed_db/MOCK - delete value"
+2026-11-25 21:26:43,912 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web/core/utils/indexed_db" ended (passed: 38 / time: 135 ms)
+2026-11-25 21:26:43,924 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @web/core/utils/indexed_db (after GC) - used: 46245393 - total: 110506441 - limit: 4395630592 - tests: 38
+2026-11-25 21:26:43,937 51073 INFO wo3_test odoo.http.server: 127.0.0.1 S/MhzQNalH - [25/Nov/2026 21:26:43] "POST /web/dataset/call_kw/ir.module.module.dependency/all_dependencies#ir.module.module.dependency.all_dependencies HTTP/1.1" 200 1008 17 0.004 0.008 rw
+2026-11-25 21:26:43,948 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/commands get contiguous sequences that survive reopening the store"
+2026-11-25 21:26:43,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/concurrent adds from two tabs never share a sequence"
+2026-11-25 21:26:43,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/logout clears snapshots and keeps commands sealed; other owners see nothing"
+2026-11-25 21:26:43,949 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/identity and payload are frozen; status changes and discard are kept"
+2026-11-25 21:26:43,950 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a save that fails consumes no sequence"
+2026-11-25 21:26:43,950 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a schema upgrade keeps pending commands"
+2026-11-25 21:26:43,951 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/pending work survives logout and is recovered with the same user's key only"
+2026-11-25 21:26:43,998 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Running test "@crm/crm_offline_store/a logout broadcast from another tab locks only that owner's store"
+2026-11-25 21:26:44,001 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm/crm_offline_store" ended (passed: 8 / time: 51 ms)
+2026-11-25 21:26:44,007 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] @crm/crm_offline_store (after GC) - used: 47696331 - total: 111571759 - limit: 4395630592 - tests: 8
+2026-11-25 21:26:44,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [MEMINFO] tests done (after GC) - used: 47615619 - total: 111030703 - limit: 4395630592
+2026-11-25 21:26:44,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@web" ended (passed: 185 / time: 2689 ms)
+2026-11-25 21:26:44,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] "@crm" ended (passed: 8 / time: 51 ms)
+2026-11-25 21:26:44,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Passed 193 tests (976 assertions, total time: 00:00:02)
+2026-11-25 21:26:44,012 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: [HOOT] Test suite succeeded
+2026-11-25 21:26:44,023 51073 INFO wo3_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 21:26:44,023 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop.browser: heap 26100056 (allocated 28262400)
+2026-11-25 21:26:44,129 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing chrome headless with pid 51078
+2026-11-25 21:26:44,129 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing websocket connection
+2026-11-25 21:26:44,130 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Terminating chrome headless with pid 51078
+2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: <tmp>
+2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "<tmp>"
+2026-11-25 21:26:44,204 51073 INFO wo3_test odoo.addons.base.models.ir_attachment: filestore gc 12 checked, 6 removed
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.service.server: 1 post-tests in 7.93s, 372 queries
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.tests.stats: web: 3 tests 3.89s 60 queries
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.tests.result: 0 failed, 0 error(s) of 1 tests when loading database 'wo3_test'
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-25 21:26:44,340 51073 INFO wo3_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 
