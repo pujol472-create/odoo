@@ -256,7 +256,7 @@ class TestCrmOfflineReceiptTransactions(TransactionCase):
         callbacks = []
         with self.connection.cursor() as cr:
             reply = self.submit(cr, 1, 'a', fail=True, callbacks=callbacks)
-        self.assertEqual(reply, {'outcome': 'invalid', 'record_ids': []})
+        self.assertEqual(reply, {'outcome': 'invalid', 'record_ids': [], 'message': 'rejected by server validation'})
         self.assertEqual(self.partners(), 0, "the business effect is rolled back")
         self.assertEqual(callbacks, [], "post-commit effects of the failed attempt never run")
         self.assertEqual(self.receipts(), [(1, 'invalid')])

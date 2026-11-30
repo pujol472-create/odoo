@@ -73,8 +73,10 @@ class CrmOfflineQueue(models.Model):
         """ Process one command: at most one transaction commits its effects.
 
         ``mutation()`` performs the business operation in the current
-        transaction and returns ``(outcome, record_ids)``. A final outcome is
-        stored with its receipt in that same transaction; the caller commits.
+        transaction and returns ``(outcome, record_ids)`` or ``(outcome,
+        record_ids, details)``; ``details`` is added to this reply only, never
+        stored. A final outcome is stored with its receipt in that same
+        transaction; the caller commits.
         When the mutation raises a business failure, the whole transaction is
         rolled back (post-commit callbacks such as webhooks and mails are
         dropped with it) and the failure receipt is written in a new one.
@@ -83,15 +85,18 @@ class CrmOfflineQueue(models.Model):
         transaction: run one command per request, or commit between commands.
 
         :returns: ``{'outcome', 'record_ids'}``, plus ``'replayed': True`` for
-            a stored outcome, or ``'reason'`` for a rejected enrollment.
-            Replies never carry field values: read current data afresh.
+            a stored outcome, ``'reason'`` for a rejected enrollment, and
+            ``'message'`` for a business failure. Stored outcomes carry no
+            field values: read current data afresh.
         """
         args = (key_id, sequence, command_id, fingerprint)
         queue, reply = self._acquire(*args)
         if reply:
             return reply
+        details = {}
         try:
-            outcome, record_ids = mutation()
+            outcome, record_ids, *rest = mutation()
+            details = rest[0] if rest else {}
         except UserError as error:
             if isinstance(error, NOT_FINAL_ERRORS):
                 raise
@@ -101,10 +106,22 @@ class CrmOfflineQueue(models.Model):
             if reply:
                 return reply
             record_ids = []
+            details = {'message': self._failure_message(error, outcome)}
         record_ids = list(record_ids or [])
         if outcome in FINAL_OUTCOMES:
             queue._store(sequence, command_id, fingerprint, outcome, record_ids)
-        return {'outcome': outcome, 'record_ids': record_ids}
+        return {**details, 'outcome': outcome, 'record_ids': record_ids}
+
+    @api.model
+    def _failure_message(self, error, outcome):
+        """ What the rep sees for a rejected change. Validation messages are
+        meant for users; access and missing errors get a generic text, which
+        never names records the user can't read. """
+        if outcome == 'denied':
+            return self.env._("You are not allowed to make this change anymore.")
+        if outcome == 'missing':
+            return self.env._("The record was deleted.")
+        return str(error.args[0]) if error.args else str(error)
 
     @api.model
     def _discard(self, key_id, sequence, command_id, fingerprint):
