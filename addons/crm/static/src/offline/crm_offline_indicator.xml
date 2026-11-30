@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.OfflineIndicator">
+        <div t-if="this.visible"
+            class="o_nav_entry px-2 o_crm_offline_indicator"
+            data-available-offline=""
+            t-att-data-tooltip="this.tooltip">
+            <i class="fa fa-clock-o me-1" role="img" aria-hidden="true"/>
+            <span class="o_crm_offline_saved" t-out="this.savedLabel"/>
+            <span t-if="this.served().partial" class="o_crm_offline_partial ms-1 text-muted">· reconnect for more</span>
+        </div>
+    </t>
+</templates>

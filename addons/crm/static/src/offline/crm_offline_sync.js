@@ -46,6 +46,9 @@ export class CrmOfflineSyncCoordinator {
      * @param {(target: Object) => any} [params.onRefresh] reload a record
      *  whose result is no longer known
      * @param {(target: Object) => string[]} [params.snapshotKeys]
+     * @param {(target: Object) => any} [params.onDenied] stop showing the
+     *  offline copies of a record the user can no longer access; by default,
+     *  deletes the `snapshotKeys` snapshots
      */
     constructor({
         store,
@@ -54,6 +57,7 @@ export class CrmOfflineSyncCoordinator {
         onResult = () => {},
         onRefresh = () => {},
         snapshotKeys = defaultSnapshotKeys,
+        onDenied,
     }) {
         this.store = store;
         this.send = send;
@@ -61,6 +65,13 @@ export class CrmOfflineSyncCoordinator {
         this.onResult = onResult;
         this.onRefresh = onRefresh;
         this.snapshotKeys = snapshotKeys;
+        this.onDenied =
+            onDenied ||
+            (async (target) => {
+                for (const key of this.snapshotKeys(target)) {
+                    await this.store.deleteSnapshot(key);
+                }
+            });
         this.bus = new EventBus();
         this.status = { state: "idle", counts: {}, notices: [] };
     }
@@ -192,9 +203,7 @@ export class CrmOfflineSyncCoordinator {
         }
         if (FAILED_OUTCOMES.has(outcome)) {
             if (INVALIDATING_OUTCOMES.has(outcome)) {
-                for (const key of this.snapshotKeys(command.target)) {
-                    await this.store.deleteSnapshot(key);
-                }
+                await this.onDenied(command.target);
             }
             await this._update(command, {
                 status: "failed",
