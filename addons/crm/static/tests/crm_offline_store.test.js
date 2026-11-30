@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, test } from "@odoo/hoot";
 import { CrmOfflineStore } from "@crm/offline/crm_offline_store";
 import { openKeyring } from "@web/core/offline/offline_keyring";
-import { LocalSaveError } from "@web/core/offline/protected_store";
+import { LocalSaveError, StoreLockedError } from "@web/core/offline/protected_store";
 import { _OriginalIndexedDB as RealIndexedDB, IndexedDB } from "@web/core/utils/indexed_db";
 
 describe.current.tags("headless");
@@ -17,7 +17,11 @@ const EDIT = {
 
 const stores = [];
 function openStore(params) {
-    const store = new CrmOfflineStore({ name: "crm_offline_test", ...params });
+    const store = new CrmOfflineStore({
+        name: "crm_offline_test",
+        enrollmentKeyId: "k1",
+        ...params,
+    });
     stores.push(store);
     return store;
 }
@@ -88,6 +92,11 @@ test("identity and payload are frozen; status changes and discard are kept", asy
     await expect(
         store.updateCommand(command.command_id, { payload: { priority: "0" } })
     ).rejects.toThrow(/cannot change: payload/);
+    for (const field of ["enrollment_key_id", "companies", "dependencies", "created_at"]) {
+        await expect(store.updateCommand(command.command_id, { [field]: null })).rejects.toThrow(
+            /cannot change/
+        );
+    }
     await store.updateCommand(command.command_id, { status: "conflict", error: "stage changed" });
     await store.discardCommand(command.command_id);
     const [stored] = await store.listCommands();
@@ -126,6 +135,44 @@ test("a save that fails consumes no sequence", async () => {
     const next = await store.addCommand(EDIT);
     expect(next.sequence).toBe(2);
     expect((await store.listCommands()).map((c) => c.sequence)).toEqual([1, 2]);
+});
+
+test("sequences are per enrollment, and destroy() never restarts an active one", async () => {
+    const k1 = openStore({ owner: ALICE, enrollmentKeyId: "k1" });
+    k1.unlock(HEX_KEY);
+    await k1.addCommand(EDIT);
+    await k1.addCommand(EDIT);
+
+    // A new enrollment is a new server queue: it starts at 1.
+    const k2 = openStore({ owner: ALICE, enrollmentKeyId: "k2" });
+    k2.unlock(HEX_KEY);
+    const first = await k2.addCommand(EDIT);
+    expect([first.sequence, first.enrollment_key_id]).toEqual([1, "k2"]);
+
+    // Access revoked: the data goes, the counters stay.
+    await k1.destroy();
+    expect(k1.locked).toBe(true);
+    k1.unlock(HEX_KEY);
+    expect(await k1.listCommands()).toEqual([]);
+    expect((await k1.addCommand(EDIT)).sequence).toBe(3);
+    // destroy() ended the owner's session everywhere, including this "tab"
+    await expect(k2.addCommand(EDIT)).rejects.toThrow(StoreLockedError);
+    k2.unlock(HEX_KEY);
+    expect((await k2.addCommand(EDIT)).sequence).toBe(2);
+    // counters can't be edited or removed through the command API
+    await expect(k2.updateCommand("__queue__/k2", { lastSequence: 0 })).rejects.toThrow(
+        /Not an offline command/
+    );
+    await expect(k2.removeCommand("__queue__/k2")).rejects.toThrow(/Not an offline command/);
+});
+
+test("a command needs an enrollment; a failed add is always a LocalSaveError or locked", async () => {
+    const none = openStore({ owner: ALICE, enrollmentKeyId: null });
+    none.unlock(HEX_KEY);
+    await expect(none.addCommand(EDIT)).rejects.toThrow(LocalSaveError);
+    const locked = openStore({ owner: ALICE });
+    await expect(locked.addCommand(EDIT)).rejects.toThrow(StoreLockedError);
+    await expect(locked.saveSnapshot("pipeline", {})).rejects.toThrow(StoreLockedError);
 });
 
 test("a schema upgrade keeps pending commands", async () => {
@@ -189,6 +236,57 @@ test("pending work survives logout and is recovered with the same user's key onl
         recovered.unlock(await ring.recover(secret));
         expect((await recovered.listCommands()).map((c) => c.payload)).toEqual([{ priority: "2" }]);
         expect(await recovered.readSnapshot("pipeline")).toBe(undefined);
+    } finally {
+        Object.defineProperty(window, "crypto", descriptor);
+        frame.remove();
+    }
+});
+
+test("logout racing snapshot saves leaves no snapshot behind", async () => {
+    const store = openStore({ owner: ALICE });
+    store.unlock(HEX_KEY);
+    await store.saveSnapshot("pipeline", { leads: [101] });
+    const inFlight = store.saveSnapshot("lead/101", { name: "started before logout" });
+    const loggingOut = store.logout();
+    const during = store.saveSnapshot("lead/102", { name: "started during logout" });
+    await Promise.allSettled([inFlight, during]);
+    await loggingOut;
+    await store.unlock(HEX_KEY); // same user, after recovery
+    for (const key of ["pipeline", "lead/101", "lead/102"]) {
+        expect(await store.readSnapshot(key)).toBe(undefined);
+    }
+});
+
+test("a counter sealed under a replaced data key rejects with LocalSaveError", async () => {
+    const frame = document.createElement("iframe");
+    frame.style.display = "none";
+    document.body.append(frame);
+    const descriptor = Object.getOwnPropertyDescriptor(window, "crypto");
+    Object.defineProperty(window, "crypto", {
+        value: frame.contentWindow.crypto,
+        configurable: true,
+        writable: true,
+    });
+    const storeDb = `test-crm-stale-${Date.now()}`;
+    realDbNames.add(storeDb);
+    try {
+        const newKey = () =>
+            crypto.subtle.generateKey({ name: "AES-GCM", length: 256 }, false, [
+                "encrypt",
+                "decrypt",
+            ]);
+        const store = openStore({ owner: ALICE, name: storeDb, IndexedDBClass: RealIndexedDB });
+        store.unlock(await newKey());
+        await store.addCommand(EDIT);
+        store.unlock(await newKey()); // keyring replaced, same enrollment
+        let error;
+        try {
+            await store.addCommand(EDIT);
+        } catch (e) {
+            error = e;
+        }
+        expect(error).toBeInstanceOf(LocalSaveError);
+        expect(error.cause?.name).toBe("OperationError");
     } finally {
         Object.defineProperty(window, "crypto", descriptor);
         frame.remove();

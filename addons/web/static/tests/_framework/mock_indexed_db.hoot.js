@@ -151,7 +151,19 @@ export function mockIndexedDBFactory(name, { fn }) {
             }
 
             async delete(table, key) {
-                return this.mutex.exec(() => delete dbs[this.name][table]?.[key]);
+                return this.mutex.exec(() => {
+                    const records = dbs[this.name][table];
+                    if (records && key instanceof IDBKeyRange) {
+                        // same contract as IndexedDB: a key range deletes every key in it
+                        for (const recordKey of Object.keys(records)) {
+                            if (key.includes(recordKey)) {
+                                delete records[recordKey];
+                            }
+                        }
+                        return;
+                    }
+                    return delete records?.[key];
+                });
             }
 
             async invalidate(matchers = null) {

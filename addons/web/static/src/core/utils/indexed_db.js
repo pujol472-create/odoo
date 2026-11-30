@@ -29,6 +29,9 @@ export class IndexedDB {
      *  migration steps keyed by integer version; when given, a version upgrade
      *  runs the steps after the stored version instead of deleting the
      *  database. A stored version newer than `version` is left untouched.
+     *  Steps run in their own transactions and the version is recorded last,
+     *  so a step interrupted by a closed tab runs again: steps must be
+     *  idempotent.
      */
     constructor(name, version, { strict = false, migrations = null } = {}) {
         this.name = name;
@@ -142,7 +145,8 @@ export class IndexedDB {
      * Delete data from the given table
      *
      * @param {string} table
-     * @param {string} key
+     * @param {string|IDBKeyRange} key a key, or a range of keys deleted in one
+     *  transaction
      * @returns {Promise}
      */
     async delete(table, key) {

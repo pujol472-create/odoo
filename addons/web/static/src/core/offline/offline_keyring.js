@@ -18,8 +18,11 @@
  * wrap, so retained pending work can only be reopened after the same user
  * signs in online again.
  *
- * This module has no imports so it can run unchanged in a standalone harness.
+ * Its only import is the dependency-free unlock policy, so it still runs
+ * unchanged in a standalone harness.
  */
+
+import { checkUnlockSecret } from "./offline_unlock_policy.js";
 
 export const KEYRING_DB_NAME = "odoo-offline-keyring";
 export const KEYRING_SCHEMA_VERSION = 1;
@@ -50,10 +53,21 @@ function randomBytes(length) {
 }
 
 export function hexToBytes(hex) {
-    if (typeof hex !== "string" || hex.length % 2 || /[^0-9a-f]/i.test(hex)) {
+    if (typeof hex !== "string" || !hex || hex.length % 2 || /[^0-9a-f]/i.test(hex)) {
         throw new KeyringError("invalid_secret", "Expected an even-length hex string");
     }
     return new Uint8Array(hex.match(/../g).map((h) => parseInt(h, 16)));
+}
+
+// The server issues HMAC-SHA256 secrets (32 bytes); never derive a key from less.
+const MIN_RECOVERY_SECRET_BYTES = 32;
+
+function recoverySecretBytes(hex) {
+    const bytes = hexToBytes(hex);
+    if (bytes.length < MIN_RECOVERY_SECRET_BYTES) {
+        throw new KeyringError("invalid_secret", "The recovery secret is too short");
+    }
+    return bytes;
 }
 
 function ownerId({ db, uid }) {
@@ -236,8 +250,19 @@ function withOwnerLock(owner, callback) {
 // Keyring
 // -----------------------------------------------------------------------------
 
+/** Standard policy, without the owner's personal identifiers. */
+const standardPolicy = (secret) => checkUnlockSecret(secret);
+
 export class OfflineKeyring {
-    constructor(db, owner, { checkSecret } = {}) {
+    /**
+     * @param {IDBDatabase} db
+     * @param {{db: string, uid: number}} owner
+     * @param {Object} [options]
+     * @param {((secret: string) => {ok: boolean, errors: string[]})|null} [options.checkSecret]
+     *  policy for new PINs/passphrases; the Standard policy by default, null
+     *  to disable it (tests and harnesses only)
+     */
+    constructor(db, owner, { checkSecret = standardPolicy } = {}) {
         this._db = db;
         this._checkSecret = checkSecret;
         this.owner = { db: owner.db, uid: owner.uid };
@@ -324,7 +349,11 @@ export class OfflineKeyring {
 
     async _wrapRecovery(raw, recoverySecret, keyId = null) {
         const salt = randomBytes(16);
-        const kek = await hkdfKek(hexToBytes(recoverySecret), salt, `${AAD_PREFIX}:recovery`);
+        const kek = await hkdfKek(
+            recoverySecretBytes(recoverySecret),
+            salt,
+            `${AAD_PREFIX}:recovery`
+        );
         return { salt, keyId, ...(await seal(kek, raw, aad(this.owner, "recovery"))) };
     }
 
@@ -402,7 +431,11 @@ export class OfflineKeyring {
         if (!wrap) {
             throw new KeyringError("no_recovery");
         }
-        const kek = await hkdfKek(hexToBytes(recoverySecret), wrap.salt, `${AAD_PREFIX}:recovery`);
+        const kek = await hkdfKek(
+            recoverySecretBytes(recoverySecret),
+            wrap.salt,
+            `${AAD_PREFIX}:recovery`
+        );
         return importDek(await open(kek, wrap, aad(this.owner, "recovery")));
     }
 
@@ -419,7 +452,7 @@ export class OfflineKeyring {
                 throw new KeyringError("no_recovery");
             }
             const kek = await hkdfKek(
-                hexToBytes(recoverySecret),
+                recoverySecretBytes(recoverySecret),
                 record.wraps.recovery.salt,
                 `${AAD_PREFIX}:recovery`
             );
@@ -442,7 +475,7 @@ export class OfflineKeyring {
                 throw new KeyringError("no_recovery");
             }
             const kek = await hkdfKek(
-                hexToBytes(recoverySecret),
+                recoverySecretBytes(recoverySecret),
                 record.wraps.recovery.salt,
                 `${AAD_PREFIX}:recovery`
             );
@@ -504,9 +537,10 @@ export class OfflineKeyring {
 /**
  * @param {{db: string, uid: number}} owner
  * @param {object} [options]
- * @param {(secret: string) => {ok: boolean, errors: string[]}} [options.checkSecret]
- *   enrollment policy applied by provision() and resetPin(), e.g.
- *   `(s) => checkUnlockSecret(s, policy, { login, name, db })`
+ * @param {((secret: string) => {ok: boolean, errors: string[]})|null} [options.checkSecret]
+ *   enrollment policy applied by provision() and resetPin(); the Standard
+ *   policy by default. Pass the configured one with the owner's identifiers,
+ *   e.g. `(s) => checkUnlockSecret(s, policy, { login, name, db })`.
  */
 export async function openKeyring(owner, { dbName, schemaVersion, migrations, checkSecret } = {}) {
     const db = await openDatabase(dbName, schemaVersion, migrations);
@@ -516,6 +550,9 @@ export async function openKeyring(owner, { dbName, schemaVersion, migrations, ch
 // -----------------------------------------------------------------------------
 // Data encryption with an unlocked DEK
 // -----------------------------------------------------------------------------
+
+// Used by the WO-1 harness and the keyring tests. Production offline data goes
+// through ProtectedStore, which binds each record to its table and id.
 
 export async function encryptWithDek(dek, owner, purpose, value) {
     return seal(dek, encoder.encode(JSON.stringify(value)), aad(owner, `data:${purpose}`));

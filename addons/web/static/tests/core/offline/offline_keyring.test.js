@@ -169,6 +169,23 @@ test("the enrollment policy is enforced by provision and resetPin", async () => 
     );
 });
 
+test("the Standard policy applies by default; recovery secrets must be full length", async () => {
+    const ring = await newKeyring(ALICE);
+    expect(await errorCode(ring.provision({ pin: "123456", recoverySecret: randomSecret() }))).toBe(
+        "weak_secret"
+    );
+    expect(await errorCode(ring.provision({ pin: PIN, recoverySecret: "" }))).toBe(
+        "invalid_secret"
+    );
+    expect(await errorCode(ring.provision({ pin: PIN, recoverySecret: "00ff" }))).toBe(
+        "invalid_secret"
+    );
+    const optedOut = await newKeyring(BOB, { checkSecret: null });
+    expect(await errorCode(optedOut.provision({ pin: "1", recoverySecret: randomSecret() }))).toBe(
+        "no_error"
+    );
+});
+
 test("rewrapRecovery re-keys recovery after the server secret changes", async () => {
     const before = randomSecret();
     const after = randomSecret();
@@ -208,6 +225,11 @@ test("unlock secret policy: standard and high", () => {
     expect(errors("jsmith2024", UNLOCK_POLICY_DEFAULTS, { login: "jsmith@example.com" })).toEqual([
         "personal_info",
     ]);
+    const owner = { login: "jdoe@example.com", name: "Jane Doe", db: "prod" };
+    expect(errors("welcome home company", UNLOCK_POLICY_DEFAULTS, owner)).toEqual([]);
+    expect(errors("my product roadmap", UNLOCK_POLICY_DEFAULTS, owner)).toEqual([]);
+    expect(errors("jane1990 rocks hard", UNLOCK_POLICY_DEFAULTS, owner)).toEqual(["personal_info"]);
+    expect(errors("prod database 2025", UNLOCK_POLICY_DEFAULTS, owner)).toEqual(["personal_info"]);
     expect(checkUnlockSecret("251190").warnings).toEqual(["date"]);
     expect(errors("48291375", UNLOCK_POLICY_HIGH)).toEqual(["numeric_pin_not_allowed"]);
     expect(errors("harbor lantern 7", UNLOCK_POLICY_HIGH)).toEqual([]);

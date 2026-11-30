@@ -212,19 +212,38 @@ function looksLikeDate(digits) {
     return false;
 }
 
+const WORD_SEPARATOR = /[^\p{L}\p{N}]+/u;
+
+/**
+ * The owner's own identifiers: the login's local part (not the email domain,
+ * whose labels such as "com" would reject ordinary words), the name and the
+ * database, each whole and split into words of 3+ characters.
+ */
 function personalTokens({ login, name, db } = {}) {
+    const normalize = (text) => String(text).normalize("NFKC").toLowerCase();
+    const loginName = login ? normalize(login).split("@")[0] : "";
     const tokens = new Set();
-    for (const source of [login, name, db]) {
-        if (!source) {
-            continue;
-        }
-        const text = String(source).normalize("NFKC").toLowerCase();
-        tokens.add(text.split("@")[0]);
-        for (const part of text.split(/[^\p{L}\p{N}]+/u)) {
-            tokens.add(part);
+    for (const source of [loginName, name && normalize(name), db && normalize(db)]) {
+        if (source) {
+            tokens.add(source);
+            source.split(WORD_SEPARATOR).forEach((part) => tokens.add(part));
         }
     }
-    return [...tokens].filter((t) => t.length >= 3);
+    return { loginName, tokens: [...tokens].filter((t) => t.length >= 3) };
+}
+
+function containsPersonalInfo(lower, kind, context) {
+    const { loginName, tokens } = personalTokens(context);
+    if (kind === "pin") {
+        return tokens.some((token) => lower.includes(token) || token.includes(lower));
+    }
+    // The login name anywhere ("jsmith2024"); other identifiers as whole words,
+    // ignoring trailing digits ("acme2024"), so "product" passes on database "prod".
+    if (loginName.length >= 3 && lower.includes(loginName)) {
+        return true;
+    }
+    const words = lower.split(WORD_SEPARATOR).map((word) => word.replace(/\d+$/u, ""));
+    return words.some((word) => tokens.includes(word));
 }
 
 /**
@@ -290,11 +309,7 @@ export function checkUnlockSecret(secret, policy = UNLOCK_POLICY_DEFAULTS, conte
         }
     }
 
-    const lower = value.toLowerCase();
-    const personal = personalTokens(context);
-    if (
-        personal.some((token) => lower.includes(token) || (kind === "pin" && token.includes(lower)))
-    ) {
+    if (containsPersonalInfo(value.toLowerCase(), kind, context)) {
         errors.push("personal_info");
     }
 

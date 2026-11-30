@@ -1,21 +1,34 @@
 import { listenForLock, withExclusiveLock } from "@web/core/offline/offline_keyring";
-import { ProtectedStore } from "@web/core/offline/protected_store";
+import {
+    LocalSaveError,
+    ProtectedStore,
+    StoreLockedError,
+} from "@web/core/offline/protected_store";
 
 export const CRM_OFFLINE_DB = "crm_offline";
 export const CRM_OFFLINE_SCHEMA = 1;
 /** Migration steps keyed by schema version (1 is the initial schema). */
 export const CRM_OFFLINE_MIGRATIONS = {};
 
-const QUEUE_ID = "__queue__";
-// Identity and payload stay stable across retries of the same command.
+// Sequence counters, one per enrollment (server queue), kept with the commands
+// so that a command and its sequence are committed in one transaction.
+const QUEUE_PREFIX = "__queue__/";
+const isCommandId = (id) => !id.startsWith(QUEUE_PREFIX);
+// Identity and payload stay stable across retries of the same command: these
+// fields are what the server receives and fingerprints. A local reference in
+// `target` is resolved when the command is sent, not stored back.
 const FROZEN_FIELDS = [
     "command_id",
     "sequence",
     "owner",
+    "enrollment_key_id",
     "operation",
     "target",
     "payload",
     "baseline",
+    "dependencies",
+    "companies",
+    "created_at",
 ];
 
 /**
@@ -27,16 +40,21 @@ const FROZEN_FIELDS = [
  *
  * Everything is encrypted with the owner's data key (see ProtectedStore), so
  * another account on the device can neither list nor read it. A command is
- * acknowledged only once it and the queue's sequence counter are committed in
- * one durable transaction; otherwise `addCommand` rejects with LocalSaveError
- * and the caller reports the change as not saved locally.
+ * acknowledged only once it and its queue's sequence counter are committed in
+ * one durable transaction; otherwise `addCommand` rejects and the caller
+ * reports the change as not saved locally.
+ *
+ * Sequences are per enrollment, matching the server queue (ADR-006): a new
+ * enrollment starts at 1, and `destroy()` keeps the counters so an active
+ * enrollment never reuses a sequence.
  */
 export class CrmOfflineStore {
     /**
      * @param {Object} params
      * @param {{db: string, uid: number}} params.owner
      * @param {string} [params.enrollmentKeyId] the device's recovery enrollment,
-     *  which identifies the command queue on the server (ADR-006)
+     *  which identifies the command queue on the server (ADR-006); required to
+     *  add commands
      */
     constructor({
         owner,
@@ -66,7 +84,7 @@ export class CrmOfflineStore {
 
     /** @param {CryptoKey} dataKey from OfflineKeyring unlock or recovery */
     unlock(dataKey) {
-        this.store.unlock(dataKey);
+        return this.store.unlock(dataKey);
     }
 
     lock() {
@@ -92,7 +110,10 @@ export class CrmOfflineStore {
 
     /**
      * Record a pending command. Resolves with the stored command once it is
-     * durable; rejects with LocalSaveError otherwise (no sequence is consumed).
+     * durable. Otherwise no sequence is consumed and it rejects with
+     * StoreLockedError (locked, or logged out in another tab) or LocalSaveError
+     * (any other cause, e.g. storage full, no enrollment, or a counter sealed
+     * under a replaced data key: enroll again to start a new queue).
      */
     async addCommand({
         operation,
@@ -102,8 +123,17 @@ export class CrmOfflineStore {
         dependencies = [],
         companies = [],
     }) {
+        if (!this.enrollmentKeyId) {
+            throw new LocalSaveError(new Error("This device has no offline recovery enrollment"));
+        }
+        const queueId = QUEUE_PREFIX + this.enrollmentKeyId;
         return this._withQueueLock(async () => {
-            const queue = (await this.store.get("commands", QUEUE_ID)) || { lastSequence: 0 };
+            let queue;
+            try {
+                queue = (await this.store.get("commands", queueId)) || { lastSequence: 0 };
+            } catch (error) {
+                throw error instanceof StoreLockedError ? error : new LocalSaveError(error);
+            }
             const command = {
                 command_id: crypto.randomUUID(),
                 sequence: queue.lastSequence + 1,
@@ -119,7 +149,7 @@ export class CrmOfflineStore {
                 created_at: new Date().toISOString(),
             };
             await this.store.putMany("commands", [
-                { id: QUEUE_ID, value: { lastSequence: command.sequence } },
+                { id: queueId, value: { lastSequence: command.sequence } },
                 { id: command.command_id, value: command },
             ]);
             return command;
@@ -128,6 +158,7 @@ export class CrmOfflineStore {
 
     /** Change a command's state (status, error, result); identity and payload are frozen. */
     async updateCommand(commandId, changes) {
+        this._checkCommandId(commandId);
         const frozen = FROZEN_FIELDS.filter((field) => field in changes);
         if (frozen.length) {
             throw new Error(`Offline command fields cannot change: ${frozen.join(", ")}`);
@@ -145,11 +176,8 @@ export class CrmOfflineStore {
 
     /** Pending commands of this owner, in sequence order. */
     async listCommands() {
-        const records = await this.store.list("commands");
-        return records
-            .filter((record) => record.id !== QUEUE_ID)
-            .map((record) => record.value)
-            .sort((a, b) => a.sequence - b.sequence);
+        const records = await this.store.list("commands", { filter: isCommandId });
+        return records.map((record) => record.value).sort((a, b) => a.sequence - b.sequence);
     }
 
     /**
@@ -161,7 +189,8 @@ export class CrmOfflineStore {
     }
 
     /** Forget a command once the server holds its final receipt. */
-    removeCommand(commandId) {
+    async removeCommand(commandId) {
+        this._checkCommandId(commandId);
         return this._withQueueLock(() => this.store.delete("commands", commandId));
     }
 
@@ -169,20 +198,33 @@ export class CrmOfflineStore {
     // Lifecycle
     // -------------------------------------------------------------------------
 
-    /** Logout: clear visible snapshots, keep sealed commands, lock. */
-    async logout() {
-        await this.store.clearReplaceable();
-        this.lock();
+    /**
+     * Logout: lock this owner's stores in every tab, then clear visible
+     * snapshots; sealed commands are kept for the same user's recovery.
+     */
+    logout() {
+        return this.store.logout();
     }
 
-    /** Delete all of this owner's offline CRM data (e.g. access revoked). */
-    async destroy() {
-        await this.store.destroy();
-        this.lock();
+    /**
+     * Delete this owner's snapshots and commands (e.g. access revoked) and
+     * lock. Sequence counters are kept: they hold no business data.
+     */
+    destroy() {
+        return this.store.destroy({
+            keep: (table, id) => table === "commands" && !isCommandId(id),
+        });
     }
 
     dispose() {
         this._stopLockListener();
+    }
+
+    _checkCommandId(commandId) {
+        // Sequence counters are not commands: they must never be edited or removed.
+        if (typeof commandId !== "string" || !isCommandId(commandId)) {
+            throw new Error(`Not an offline command id: ${commandId}`);
+        }
     }
 
     _withQueueLock(callback) {

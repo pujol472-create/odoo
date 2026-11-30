@@ -10,7 +10,7 @@ export class Crypto {
      */
     constructor(secret) {
         this._cryptoKey = null;
-        if (typeof secret !== "string") {
+        if (secret && typeof secret === "object") {
             // A CryptoKey (not checked with instanceof: keys may come from another realm)
             this._cryptoKey = secret;
             this._ready = Promise.resolve();

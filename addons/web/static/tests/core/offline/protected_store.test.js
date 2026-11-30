@@ -6,6 +6,7 @@ import {
 } from "@web/core/offline/protected_store";
 import {
     IDBQuotaExceededError,
+    IndexedDB,
     _OriginalIndexedDB as RealIndexedDB,
 } from "@web/core/utils/indexed_db";
 
@@ -141,18 +142,76 @@ test("logout clears only this owner's replaceable tables", async () => {
     await alice.put("snapshots", "pipeline", { leads: [1] });
     await alice.put("commands", "c1", { lead: 1 });
     await bob.put("snapshots", "pipeline", { leads: [2] });
-    alice.lock();
-    await alice.clearReplaceable(); // works while locked
+    await alice.logout(); // needs no key
+    expect(alice.locked).toBe(true);
     alice.unlock(HEX_KEY);
     expect(await alice.list("snapshots")).toEqual([]);
     expect(await alice.list("commands")).toEqual([{ id: "c1", value: { lead: 1 } }]);
     expect(await bob.list("snapshots")).toEqual([{ id: "pipeline", value: { leads: [2] } }]);
-    await alice.destroy();
-    expect(await alice.list("commands")).toEqual([]);
+    await alice.put("commands", "c2", { lead: 2 });
+    await alice.destroy({ keep: (table, id) => id === "c2" });
+    expect(alice.locked).toBe(true);
+    alice.unlock(HEX_KEY);
+    expect(await alice.list("commands")).toEqual([{ id: "c2", value: { lead: 2 } }]);
+    expect(await alice.list("commands", { filter: (id) => id !== "c2" })).toEqual([]);
+});
+
+test("no snapshot write survives a logout, in this tab or in a tab that missed it", async () => {
+    const restore = useRealCrypto();
+    try {
+        const key = await newDataKey();
+        const tab = realStore(ALICE);
+        const name = [...realDbNames][0];
+        const otherTab = realStore(ALICE, { name }); // never receives a lock broadcast
+        tab.unlock(key);
+        otherTab.unlock(key);
+        await tab.put("snapshots", "pipeline", { leads: [1] });
+
+        const inFlight = tab.put("snapshots", "lead/1", { name: "started before logout" });
+        const loggingOut = tab.logout();
+        const during = tab.put("snapshots", "lead/2", { name: "started during logout" });
+        const elsewhere = otherTab.put("snapshots", "lead/3", { name: "other tab" });
+        const outcomes = await Promise.allSettled([inFlight, during, elsewhere, loggingOut]);
+        expect(outcomes.at(-1).status).toBe("fulfilled");
+
+        // The other tab is locked at its next access, broadcast or not.
+        await expect(otherTab.put("snapshots", "lead/4", {})).rejects.toThrow(StoreLockedError);
+        expect(otherTab.locked).toBe(true);
+
+        const recovered = realStore(ALICE, { name });
+        await recovered.unlock(key);
+        expect(await recovered.list("snapshots")).toEqual([]);
+    } finally {
+        restore();
+    }
+});
+
+test("a logout interrupted before its clear finishes is completed by the next unlock", async () => {
+    let crashes = 1;
+    class CrashingIndexedDB extends IndexedDB {
+        async delete(...args) {
+            if (crashes) {
+                crashes--;
+                throw new Error("tab closed");
+            }
+            return super.delete(...args);
+        }
+    }
+    const params = { name: "crash", owner: ALICE, schemaVersion: 1, tables: TABLES };
+    const store = new ProtectedStore({ ...params, IndexedDBClass: CrashingIndexedDB });
+    store.unlock(HEX_KEY);
+    await store.put("snapshots", "pipeline", { leads: [1] });
+    await store.put("commands", "c1", { lead: 1 });
+    await expect(store.logout()).rejects.toThrow("tab closed");
+
+    const next = new ProtectedStore(params);
+    await next.unlock(HEX_KEY);
+    expect(await next.list("snapshots")).toEqual([]);
+    expect(await next.list("commands")).toEqual([{ id: "c1", value: { lead: 1 } }]);
 });
 
 test("a write that does not reach storage rejects with LocalSaveError", async () => {
-    class FullIndexedDB {
+    class FullIndexedDB extends IndexedDB {
         async write() {
             throw new IDBQuotaExceededError();
         }
