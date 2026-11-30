@@ -30,7 +30,7 @@
 2026-11-25 21:26:05,506 51002 INFO wo3_test odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
 2026-11-25 21:26:05,506 51002 INFO wo3_test odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
 2026-11-25 21:26:05,854 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome pid: 51012
-2026-11-25 21:26:05,855 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmp2xljurwx_chrome_odoo
+2026-11-25 21:26:05,855 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: <tmp>
 2026-11-25 21:26:05,855 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61821/json/version
 2026-11-25 21:26:05,859 51002 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61821', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
 2026-11-25 21:26:05,992 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Browser version: Chrome/156.0.8078.80
@@ -200,12 +200,12 @@ test "Barcode scanner crop overlay" timed out after 15000 milliseconds
 Failed tests link: http://127.0.0.1:8069/web/tests?preset=desktop&id=5cff33eb&id=54ab8b41&id=39f58170&id=394173ac&debugTest=true&debug=assets
 2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Asking for screenshot
 2026-11-25 21:26:29,073 51002 INFO wo3_test odoo.addons.bus.websocket: Disconnecting 0 websockets
-2026-11-25 21:26:29,110 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Screenshot in: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/odoo_tests/wo3_test/screenshots/sc_20261125_212629_109642_test_unit_desktop.png
+2026-11-25 21:26:29,110 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Screenshot in: <tmp>
 2026-11-25 21:26:29,177 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing chrome headless with pid 51012
 2026-11-25 21:26:29,177 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing websocket connection
 2026-11-25 21:26:29,178 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Terminating chrome headless with pid 51012
-2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/odoo_tests/wo3_test/chrome_logs/chrome_log_20261125_212629_237368_test_unit_desktop.txt
-2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "/var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmp2xljurwx_chrome_odoo"
+2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: <tmp>
+2026-11-25 21:26:29,237 51002 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "<tmp>"
 2026-11-25 21:26:29,260 51002 INFO wo3_test odoo.addons.web.tests.test_js: ======================================================================
 2026-11-25 21:26:29,260 51002 ERROR wo3_test odoo.addons.web.tests.test_js: FAIL: WebSuite.test_unit_desktop
 Traceback (most recent call last):

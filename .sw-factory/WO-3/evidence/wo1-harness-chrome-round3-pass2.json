@@ -1,0 +1,564 @@
+{
+ "at": "2026-11-30T16:06:02.659Z",
+ "host": "Darwin 27.2.0 Apple M5 Pro",
+ "steps": {
+  "main": {
+   "stages": {
+    "probe": "done",
+    "lifecycle": "done",
+    "bench": "done",
+    "attack": "done",
+    "attempts": "done",
+    "recovery": "done"
+   },
+   "pass": 34,
+   "fail": [],
+   "results": [
+    {
+     "id": "P1",
+     "name": "Secure context",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "origin": "http://localhost:8765"
+     }
+    },
+    {
+     "id": "P2",
+     "name": "Required APIs present",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "subtle": true,
+      "indexedDB": true,
+      "webLocks": true,
+      "broadcastChannel": true,
+      "serviceWorker": true,
+      "storagePersist": true,
+      "webauthn": true
+     }
+    },
+    {
+     "id": "P3",
+     "name": "PBKDF2-SHA256 cost at the chosen iteration count",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "iterations": 600000,
+      "ms": 43
+     }
+    },
+    {
+     "id": "P4",
+     "name": "Non-extractable key refuses export",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "exportError": 15
+     }
+    },
+    {
+     "id": "P5",
+     "name": "Non-extractable CryptoKey stored in IndexedDB is usable after read-back",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "type": "CryptoKey"
+     }
+    },
+    {
+     "id": "P6",
+     "name": "Non-extractable CryptoKey crosses BroadcastChannel (structured clone)",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "P7",
+     "name": "Storage persistence and quota",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "persistedBefore": false,
+      "persistGranted": false,
+      "quotaMB": 10240,
+      "usageKB": 2
+     }
+    },
+    {
+     "id": "P8",
+     "name": "WebAuthn / PRF capability",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "webauthn": true,
+      "platformAuthenticator": true,
+      "clientCapabilities": {
+       "conditionalCreate": true,
+       "conditionalGet": true,
+       "extension:appid": true,
+       "extension:appidExclude": true,
+       "extension:cmtgKey": false,
+       "extension:credBlob": true,
+       "extension:credProps": true,
+       "extension:credentialProtectionPolicy": true,
+       "extension:crossDeviceFallbackUrl": false,
+       "extension:enforceCredentialProtectionPolicy": true,
+       "extension:getCredBlob": true,
+       "extension:hmacCreateSecret": true,
+       "extension:largeBlob": true,
+       "extension:minPinLength": true,
+       "extension:payment": true,
+       "extension:prf": true,
+       "hybridTransport": true,
+       "immediateGet": true,
+       "passkeyPlatformAuthenticator": true,
+       "relatedOrigins": true,
+       "signalAllAcceptedCredentials": true,
+       "signalCurrentUserDetails": true,
+       "signalUnknownCredential": true,
+       "userVerifyingPlatformAuthenticator": true
+      }
+     }
+    },
+    {
+     "id": "P9",
+     "name": "Display mode",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "standalone": false
+     }
+    },
+    {
+     "id": "P10",
+     "name": "IndexedDB accepts strict durability",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "durability": "strict"
+     }
+    },
+    {
+     "id": "L1",
+     "name": "Provision owner key (PIN + recovery wraps); DEK non-extractable",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": true,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      }
+     }
+    },
+    {
+     "id": "L2",
+     "name": "Correct PIN unlocks; data sealed under the DEK decrypts",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "L3",
+     "name": "Wrong PIN rejected and counted; correct PIN resets the counter",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "wrong_pin",
+      "after": 1,
+      "reset": 0
+     }
+    },
+    {
+     "id": "L4",
+     "name": "Owner binding: alice's wraps copied to bob's slot cannot be opened",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "pinCode": "wrong_pin",
+      "recAlice": "unwrap_failed",
+      "recBob": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L5",
+     "name": "Data binding: alice's sealed data cannot be opened as bob's",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L6",
+     "name": "Logout removes local unlock, keeps recovery wrap and sealed pending work",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": false,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      },
+      "code": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L7",
+     "name": "A different signed-in user cannot recover alice's key",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L8",
+     "name": "Same user after online sign-in recovers the key and pending work",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "L9",
+     "name": "Local unlock re-established after recovery (new PIN)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "oldPin": "wrong_pin"
+     }
+    },
+    {
+     "id": "L10",
+     "name": "Password change rotates browser_cache_secret but not the recovery secret",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "browserCacheSecretChanged": true
+     }
+    },
+    {
+     "id": "L11",
+     "name": "Recovery-epoch rotation (admin revoke) blocks server recovery; local PIN still opens offline",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "recoverCode": "unwrap_failed",
+      "pinStillWorks": true,
+      "note": "revocation needs a server-delivered signal to also drop local wraps"
+     }
+    },
+    {
+     "id": "L12",
+     "name": "PIN lockout after 10 failures erases local unlock; recovery still works",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "last": "local_unlock_erased",
+      "afterCode": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L13",
+     "name": "Concurrent wrong-PIN attempts are all counted (Web Locks serialization)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "attempts": 3
+     }
+    },
+    {
+     "id": "L14",
+     "name": "Cross-tab: logout in one context locks a peer that had unlocked",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "latencyMs": 1,
+      "relockCode": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L15",
+     "name": "Schema upgrade keeps keys and wraps (no registry-hash style deletion)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": true,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      }
+     }
+    },
+    {
+     "id": "B1",
+     "name": "PBKDF2-SHA256 cost by iteration count (median of 5, after one warm-up)",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "msByIterations": {
+       "100000": 6.1,
+       "210000": 12.4,
+       "310000": 18.4,
+       "600000": 35.5,
+       "1000000": 58.8,
+       "2000000": 117.8
+      },
+      "hardwareConcurrency": 18
+     }
+    },
+    {
+     "id": "B2",
+     "name": "Full keyring cost at 600000 iterations (median of 5)",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "provisionMs": 37,
+      "unlockWithPinMs": 37,
+      "wrongPinMs": 36
+     }
+    },
+    {
+     "id": "X1",
+     "name": "Same-origin code strips the device-key layer and finds a 4-digit PIN without moving the attempt counter",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "foundPin": "1777",
+      "wallMs": 70676,
+      "workers": 18,
+      "perWorkerGuessesPerSecond": 1.6,
+      "onDeviceGuessesPerSecondAllWorkers": 28,
+      "attemptCounterAfter": 0,
+      "deviceKeyExtractable": false,
+      "note": "decrypted the sealed snapshot with the recovered DEK"
+     }
+    },
+    {
+     "id": "A1",
+     "name": "Attempt is counted durably before the PIN is checked (count-first)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "wrong_pin",
+      "seenWhilePending": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "id": "A2",
+     "name": "Enrollment policy is enforced by provision() and resetPin() when configured",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "weak": {
+       "code": "weak_secret",
+       "errors": [
+        "sequence"
+       ]
+      },
+      "resetCode": "weak_secret"
+     }
+    },
+    {
+     "id": "V1",
+     "name": "Each browser storage enrolls separately; the route is no-store and the secret is never persisted",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "keyIdStored": true,
+      "secretInStorage": false
+     }
+    },
+    {
+     "id": "V2",
+     "name": "Enrollments are cryptographically separate: B's secret cannot open A's recovery wrap",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "wrongKey": "unwrap_failed"
+     }
+    },
+    {
+     "id": "V3",
+     "name": "Another user cannot obtain A's secret with A's key id (reported as unknown)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": 403,
+      "body": {
+       "error": "unknown"
+      }
+     }
+    },
+    {
+     "id": "V4",
+     "name": "Revoking enrollment A stops recovery for A only; B still recovers",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "statusHasSecrets": false,
+      "status": {
+       "d0382b7aaea96763f03e390ee9cf6b30": "revoked",
+       "6baaa0a19008c1efbc16bcb0dc91a011": "active"
+      }
+     }
+    },
+    {
+     "id": "V5",
+     "name": "Revocation does not reach an offline device: A's local PIN still unlocks until the client learns of it",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "V6",
+     "name": "On learning of revocation the client wipes its keyring; the PIN stops working",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "no_local_unlock"
+     }
+    },
+    {
+     "id": "V7",
+     "name": "Revocation stops issuing the secret; a secret captured earlier still opens the old wrap",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "stillOpens": true,
+      "note": "revocation is not cryptographic: it controls issuance"
+     }
+    },
+    {
+     "id": "V8",
+     "name": "Revoke-all affects every enrollment of that user and no other user",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "recB": "revoked",
+      "otherStatus": 200
+     }
+    },
+    {
+     "id": "V9",
+     "name": "database.secret rotation: old wrap fails; PIN-holding device re-wraps; logged-out device loses its pending work",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "failsBefore": "unwrap_failed",
+      "loggedOutCode": "unwrap_failed"
+     }
+    },
+    {
+     "id": "V10",
+     "name": "Backup restore: revocations made after the backup are undone; later enrollments become unknown",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "resurrectedStatus": 200,
+      "laterEnrollment": "unknown"
+     }
+    }
+   ]
+  },
+  "copyprep": {
+   "stages": {
+    "copyprep": "done"
+   },
+   "pass": 2,
+   "fail": [],
+   "results": [
+    {
+     "id": "K1",
+     "name": "Provision a keyring (4-digit PIN) and seal a snapshot for the copied-profile test",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "K2",
+     "name": "Store a non-extractable AES key imported from known bytes (to look for them on disk)",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    }
+   ]
+  },
+  "rawKeyOnDisk": {
+   "pass": null,
+   "question": "Is a non-extractable CryptoKey's raw material stored in clear in the profile files?",
+   "foundInClear": true,
+   "files": [
+    "Default/IndexedDB/http_localhost_8765.indexeddb.leveldb/000029.log"
+   ],
+   "bytesScanned": 105289165
+  },
+  "copycheck": {
+   "stages": {
+    "copycheck": "done"
+   },
+   "pass": 1,
+   "fail": [],
+   "results": [
+    {
+     "id": "K3",
+     "name": "In a copied profile, same-origin code reads the wrap, uses the device key and exports the PIN layer",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "failedAttemptsInCopy": 0
+     }
+    }
+   ]
+  },
+  "offlineCrack": {
+   "pass": true,
+   "foundPin": "1777",
+   "wallMs": 7620,
+   "threads": 18,
+   "decryptedLeads": [
+    "Acme renewal",
+    "Globex pilot"
+   ],
+   "failedAttemptsInCopy": 0
+  },
+  "nodeRate": {
+   "600000": {
+    "iterations": 600000,
+    "threads": 18,
+    "cpu": "Apple M5 Pro",
+    "singleThreadGuessesPerSecond": 23,
+    "allThreadsGuessesPerSecond": 225,
+    "openssl": "3.6.3"
+   },
+   "1200000": {
+    "iterations": 1200000,
+    "threads": 18,
+    "cpu": "Apple M5 Pro",
+    "singleThreadGuessesPerSecond": 11.6,
+    "allThreadsGuessesPerSecond": 107,
+    "openssl": "3.6.3"
+   }
+  }
+ },
+ "browser": "Chrome/156.0.8078.80"
+}

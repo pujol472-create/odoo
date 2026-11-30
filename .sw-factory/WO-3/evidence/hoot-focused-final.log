@@ -30,7 +30,7 @@
 2026-11-25 21:26:40,329 51073 INFO wo3_test odoo.tests.suite: Auto retry disabled for test_unit_desktop (odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop)
 2026-11-25 21:26:40,330 51073 INFO wo3_test odoo.addons.web.tests.test_js: Starting WebSuite.test_unit_desktop ...
 2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome pid: 51078
-2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmpuup_y_2i_chrome_odoo
+2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome headless temporary user profile dir: <tmp>
 2026-11-25 21:26:40,573 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Issuing json command http://127.0.0.1:61851/json/version
 2026-11-25 21:26:40,575 51073 INFO wo3_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:61851', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
 2026-11-25 21:26:40,678 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Browser version: Chrome/156.0.8078.80
@@ -290,8 +290,8 @@
 2026-11-25 21:26:44,129 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing chrome headless with pid 51078
 2026-11-25 21:26:44,129 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Closing websocket connection
 2026-11-25 21:26:44,130 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Terminating chrome headless with pid 51078
-2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: /var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/odoo_tests/wo3_test/chrome_logs/chrome_log_20261125_212644_179925_test_unit_desktop.txt
-2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "/var/folders/hn/4jdpk3mj15n0tcwtsfnq8xph0000gn/T/tmpuup_y_2i_chrome_odoo"
+2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Chrome Log in: <tmp>
+2026-11-25 21:26:44,180 51073 INFO wo3_test odoo.addons.web.tests.test_js.WebSuite.test_unit_desktop: Removing chrome user profile "<tmp>"
 2026-11-25 21:26:44,204 51073 INFO wo3_test odoo.addons.base.models.ir_attachment: filestore gc 12 checked, 6 removed
 2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.service.server: 1 post-tests in 7.93s, 372 queries
 2026-11-25 21:26:44,217 51073 INFO wo3_test odoo.tests.stats: web: 3 tests 3.89s 60 queries

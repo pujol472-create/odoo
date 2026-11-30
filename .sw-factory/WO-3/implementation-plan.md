@@ -77,3 +77,38 @@ Not changed here:
 3. `ProtectedStore` with tests.
 4. `CrmOfflineStore` with tests.
 5. Regression runs, review, record.
+
+## Round 2 fixes (2026-11-30)
+
+This section covers the review findings in `review-log.md` Round 2.
+
+**Blocking**
+- **R2-B1, logout and snapshot race.**
+  - `ProtectedStore` gets a per-owner session generation in an internal plaintext state table. The table holds only `{ generation, clearPending }`, which is not secret.
+  - `logout()` works in this order:
+    1. lock this tab;
+    2. under an owner-scoped exclusive lock, bump the generation with `clearPending`;
+    3. clear each replaceable table with one key-range delete;
+    4. clear the flag.
+  - Writes run under the same lock and re-check the generation. Reads check it too. A store in any tab that unlocked before a logout then rejects with `StoreLockedError`, even if the broadcast never reached that tab.
+  - `unlock()` finishes an interrupted clear before any read or write.
+- **R2-B2, per-enrollment sequence.**
+  - The counter becomes `__queue__/<enrollmentKeyId>` in the `commands` table, so it is still committed in the same transaction as the command.
+  - `addCommand` requires an enrollment.
+  - `destroy()` keeps the counters.
+  - `list()` gets an id filter, so counters (possibly sealed under an old key) are never decrypted.
+
+**Advisories**
+- R2-A1: `addCommand` rejects only with `StoreLockedError` or `LocalSaveError`. Other causes, such as an unreadable counter, are wrapped in `LocalSaveError`.
+- R2-A2: `enrollment_key_id`, `companies`, `dependencies` and `created_at` are frozen.
+- R2-A3: blueprint suggestion to add `discarded` to the `CrmOfflineCommand` statuses.
+- R2-A4: `encryptWithDek`/`decryptWithDek` are kept, because the WO-1 harness and the keyring tests use them. They are documented as such.
+- R2-A5: `Crypto` takes the key path only for objects; anything else keeps the original hex path and its early failure.
+- R2-A6: the IndexedDB doc states that migration steps must be idempotent, and that `delete` accepts an `IDBKeyRange`. The mock supports ranges.
+- R2-A7: the keyring enforces the Standard policy by default; `checkSecret: null` opts out. Recovery secrets must be at least 32 bytes of hex.
+- R2-A8: personal-info matching changes:
+  - tokens come from the login's local part, the name and the database;
+  - the login's local part is matched as a substring;
+  - other tokens are matched against whole words, after stripping trailing digits.
+
+**Tests added:** the logout race (same tab and other tab), an interrupted logout finished at unlock, per-enrollment sequences, `destroy()` keeping counters, error wrapping, frozen fields, the default policy, and the personal-info cases.
