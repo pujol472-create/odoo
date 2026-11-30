@@ -1,0 +1,9 @@
+WO-6 full JS run, 2026-11-30, Odoo 20.0, headless Chrome 156, DB wo5_test
+command: odoo-bin ... --test-tags '/web:WebSuite.test_unit_desktop[@web,@crm]'
+[HOOT] Test "@web/core/code_editor/initial value cannot be undone" failed:
+[HOOT] Test "@web/core/utils/sortable/Sorting in groups with distinct per-axis scrolling" failed:
+[HOOT] Test "@web/views/fields/daterange_field/list daterange: start date input width matches its span counterpart" failed:
+[HOOT] Test "@web/webclient/barcode/barcode_scanner/Barcode scanner crop overlay" failed:
+[HOOT] "@web" ended (passed: 6605 / failed: 4 / time: 535481 ms)
+[HOOT] "@crm" ended (passed: 55 / time: 2595 ms)
+The 4 failures are the pre-existing UI/layout failures (also on upstream code; see WO-3 evidence).
