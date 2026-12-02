@@ -5,6 +5,7 @@ import { ORM } from "@web/core/orm_plugin";
 import { services } from "@web/core/services";
 import { user } from "@web/core/user";
 import { session } from "@web/session";
+import { crmOfflineLeads } from "./crm_offline_leads";
 import { crmOfflineReads } from "./crm_offline_reads";
 import { CrmOfflineSnapshots } from "./crm_offline_snapshots";
 import { CrmOfflineSyncCoordinator } from "./crm_offline_sync";
@@ -56,7 +57,13 @@ export class CrmOfflineSyncPlugin extends Plugin {
         });
         this.snapshots = snapshots;
         crmOfflineReads.snapshots = snapshots;
-        coordinator.bus.addEventListener("STATUS", ({ detail }) => this.status.set(detail));
+        crmOfflineLeads.refreshPending(store);
+        coordinator.bus.addEventListener("STATUS", ({ detail }) => {
+            this.status.set(detail);
+            if (detail.state !== "syncing") {
+                crmOfflineLeads.refreshPending(store);
+            }
+        });
         this.coordinator = coordinator;
         if (!this.offline.isOffline()) {
             this.reconnect();
