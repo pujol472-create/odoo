@@ -43,7 +43,7 @@ export class CrmOfflineSyncCoordinator {
      *  is the store's owner
      * @param {(command: Object, reply: Object) => any} [params.onResult]
      *  refresh projections from an applied or partly applied command
-     * @param {(target: Object) => any} [params.onRefresh] reload a record
+     * @param {(target: Object, command: Object) => any} [params.onRefresh] reload a record
      *  whose result is no longer known
      * @param {(target: Object) => string[]} [params.snapshotKeys]
      * @param {(target: Object) => any} [params.onDenied] stop showing the
@@ -167,7 +167,7 @@ export class CrmOfflineSyncCoordinator {
         if (outcome === "expired") {
             // Already processed; its result is no longer known (AC-OFF-004.12).
             await this.store.removeCommand(command.command_id);
-            await this.onRefresh(command.target);
+            await this.onRefresh(command.target, command);
             this._setStatus({
                 notices: [
                     ...this.status.notices,

@@ -46,11 +46,14 @@ export const crmOfflineLeads = {
             return;
         }
         const commands = await store.listCommands().catch(() => []);
+        // lead commands, and activity commands on a lead (`target.lead_id`)
+        const leadOf = (target) =>
+            target?.model === "crm.lead" ? target.id : target?.lead_id || null;
         this.pending.set(
             new Set(
                 commands
-                    .filter((c) => c.target?.model === "crm.lead" && c.status !== "discarded")
-                    .map((c) => c.target.id)
+                    .filter((c) => leadOf(c.target) && c.status !== "discarded")
+                    .map((c) => leadOf(c.target))
             )
         );
     },

@@ -153,6 +153,23 @@ export class CrmOfflineSnapshots {
         return (await this.store.readSnapshot(leadKey(leadId)))?.data?.chatter || null;
     }
 
+    /**
+     * The lead's activities as loaded in the chatter (mail store data).
+     *
+     * @param {number} leadId
+     * @param {{data: Object, activityIds: number[]}} activities
+     */
+    async saveActivities(leadId, { data, activityIds }) {
+        const bundle = await this._bundle(leadId);
+        bundle.activities = { data, activityIds, savedAt: Date.now() };
+        await this.store.saveSnapshot(leadKey(leadId), bundle);
+    }
+
+    /** @returns {Promise<{data: Object, activityIds: number[], savedAt: number}|null>} */
+    async readActivities(leadId) {
+        return (await this.store.readSnapshot(leadKey(leadId)))?.data?.activities || null;
+    }
+
     // -------------------------------------------------------------------------
     // Optimistic values (written by the action adapters)
     // -------------------------------------------------------------------------

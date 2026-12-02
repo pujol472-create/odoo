@@ -6,6 +6,7 @@ import { services } from "@web/core/services";
 import { user } from "@web/core/user";
 import { session } from "@web/session";
 import { crmOfflineLeads } from "./crm_offline_leads";
+import { crmOfflineMail } from "./crm_offline_mail";
 import { crmOfflineReads } from "./crm_offline_reads";
 import { CrmOfflineSnapshots } from "./crm_offline_snapshots";
 import { CrmOfflineSyncCoordinator } from "./crm_offline_sync";
@@ -51,8 +52,16 @@ export class CrmOfflineSyncPlugin extends Plugin {
             store,
             send: (route, params) => rpc(route, params, { silent: true }),
             isCurrentOwner: () => store.owner.db === session.db && store.owner.uid === user.userId,
-            onDenied: (target) =>
-                target?.model === "crm.lead" && target.id && snapshots.forgetLead(target.id),
+            onDenied: (target) => {
+                const leadId = target?.model === "crm.lead" ? target.id : target?.lead_id;
+                return leadId && snapshots.forgetLead(leadId);
+            },
+            // notes and activities: reload the lead's chatter from the server
+            onResult: (command, reply) =>
+                crmOfflineMail.onResult(command, reply, crmOfflineMail.mailStore),
+            onRefresh: (target, command) =>
+                command &&
+                crmOfflineMail.onResult(command, { outcome: "expired" }, crmOfflineMail.mailStore),
             ...hooks,
         });
         this.snapshots = snapshots;
