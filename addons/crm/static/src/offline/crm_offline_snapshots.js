@@ -184,6 +184,21 @@ export class CrmOfflineSnapshots {
         await this.store.saveSnapshot(LOCAL_CHANGES, changes);
     }
 
+    /** Stop showing these fields' pending values (change reviewed or dropped). */
+    async unsetLocalChanges(leadId, fields) {
+        const changes = await this._localChanges();
+        if (!changes[leadId]) {
+            return;
+        }
+        for (const name of fields) {
+            delete changes[leadId][name];
+        }
+        if (!Object.keys(changes[leadId]).length) {
+            delete changes[leadId];
+        }
+        await this.store.saveSnapshot(LOCAL_CHANGES, changes);
+    }
+
     // -------------------------------------------------------------------------
     // Access
     // -------------------------------------------------------------------------

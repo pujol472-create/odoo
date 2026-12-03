@@ -105,9 +105,14 @@ export const crmOfflineMail = {
             if (!store || store.locked) {
                 throw new StoreLockedError();
             }
-            const command = await store.addCommand(values);
             const leadId =
                 values.target.model === "crm.lead" ? values.target.id : values.target.lead_id;
+            const lead = this.mailStore?.["mail.thread"].get({ model: "crm.lead", id: leadId });
+            // the name the rep saw, for the review
+            const command = await store.addCommand({
+                ...values,
+                local: { label: lead?.display_name || "" },
+            });
             if (leadId) {
                 crmOfflineLeads.pending.set(new Set([...crmOfflineLeads.pending(), leadId]));
             }
@@ -441,7 +446,10 @@ export const crmOfflineMail = {
         return activity?.exists?.() ? activity : null;
     },
 
-    /** After sync (applied or expired): drop what was shown locally, reload the lead's chatter. */
+    /**
+     * After sync (applied or expired) or the rep's review: drop what was shown
+     * locally, reload the lead's chatter.
+     */
     onResult(command, reply, mailStore) {
         // a conflict stays shown as pending until it is reviewed
         if (!MAIL_OPERATIONS.has(command.operation) || reply?.outcome === "conflict") {
@@ -541,6 +549,7 @@ patch(Activity.prototype, {
                 }
             }
         }
+        crmOfflineMail.mailStore = this.store;
         return crmOfflineMail.completeActivity(this, attachmentIds);
     },
 
@@ -548,6 +557,7 @@ patch(Activity.prototype, {
         if (!this._crmOffline()) {
             return super.edit(...arguments);
         }
+        crmOfflineMail.mailStore = this.store;
         return crmOfflineMail.openActivityDialog(this.store, { activity: this });
     },
 });

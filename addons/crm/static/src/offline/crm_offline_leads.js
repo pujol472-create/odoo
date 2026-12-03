@@ -33,6 +33,8 @@ export const OFFLINE_LEAD_FIELDS = new Set([
 export const crmOfflineLeads = {
     /** ids of the leads with changes not yet synced */
     pending: signal(new Set()),
+    /** ids of the leads with a change held for the rep's review (conflict, failed) */
+    review: signal(new Set()),
 
     /** The attached owner store, locked or not. */
     get store() {
@@ -43,16 +45,17 @@ export const crmOfflineLeads = {
     async refreshPending(store = this.store) {
         if (!store || store.locked) {
             this.pending.set(new Set());
+            this.review.set(new Set());
             return;
         }
-        const commands = await store.listCommands().catch(() => []);
-        // lead commands, and activity commands on a lead (`target.lead_id`)
-        const leadOf = (target) =>
-            target?.model === "crm.lead" ? target.id : target?.lead_id || null;
-        this.pending.set(
+        const commands = (await store.listCommands().catch(() => [])).filter(
+            (c) => leadOf(c.target) && c.status !== "discarded"
+        );
+        this.pending.set(new Set(commands.map((c) => leadOf(c.target))));
+        this.review.set(
             new Set(
                 commands
-                    .filter((c) => leadOf(c.target) && c.status !== "discarded")
+                    .filter((c) => c.status === "conflict" || c.status === "failed")
                     .map((c) => leadOf(c.target))
             )
         );
@@ -60,6 +63,10 @@ export const crmOfflineLeads = {
 
     isPending(leadId) {
         return this.pending().has(leadId);
+    },
+
+    needsReview(leadId) {
+        return this.review().has(leadId);
     },
 
     /**
@@ -120,6 +127,8 @@ export const crmOfflineLeads = {
                 baseline: pick(baseline, fields),
                 dependencies: previous ? [previous.command_id] : [],
                 companies: record.context.allowed_company_ids || [],
+                // the name the rep saw, for the review
+                local: { label: record._values.display_name || record._values.name || "" },
             });
         } catch (error) {
             if (!(error instanceof LocalSaveError || error instanceof StoreLockedError)) {
@@ -141,6 +150,11 @@ export const crmOfflineLeads = {
         return Boolean(command);
     },
 };
+
+/** The lead a command is about: its target, or the lead of an activity. */
+export function leadOf(target) {
+    return target?.model === "crm.lead" ? target.id : target?.lead_id || null;
+}
 
 function pick(object, keys) {
     return Object.fromEntries(keys.filter((key) => key in object).map((key) => [key, object[key]]));
@@ -210,7 +224,11 @@ patch(DynamicList.prototype, {
 patch(FormController.prototype, {
     get crmOfflinePendingSync() {
         const root = this.model.root;
-        return root?.resModel === "crm.lead" && crmOfflineLeads.isPending(root.resId);
+        return (
+            root?.resModel === "crm.lead" &&
+            crmOfflineLeads.isPending(root.resId) &&
+            !crmOfflineLeads.needsReview(root.resId)
+        );
     },
 });
 
@@ -226,8 +244,11 @@ patch(KanbanRecord.prototype, {
     getCardClasses() {
         const classes = super.getCardClasses(...arguments);
         const { record } = this.props;
-        return record?.resModel === "crm.lead" && crmOfflineLeads.isPending(record.resId)
-            ? `${classes} o_crm_offline_pending`
-            : classes;
+        if (record?.resModel !== "crm.lead" || !crmOfflineLeads.isPending(record.resId)) {
+            return classes;
+        }
+        return crmOfflineLeads.needsReview(record.resId)
+            ? `${classes} o_crm_offline_pending o_crm_offline_needs_review`
+            : `${classes} o_crm_offline_pending`;
     },
 });

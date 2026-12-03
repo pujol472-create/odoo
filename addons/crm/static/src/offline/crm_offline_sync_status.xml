@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.OfflineSyncStatus">
+        <div t-if="this.mode" class="o_nav_entry px-1 o_crm_offline_sync_status" t-att-data-mode="this.mode">
+            <button type="button" class="btn btn-sm py-0" data-available-offline=""
+                t-att-class="{
+                    'btn-warning': this.mode === 'sign_in' or this.mode === 'review',
+                    'btn-danger': this.mode === 'revoked',
+                    'btn-link text-muted': this.mode === 'syncing',
+                }"
+                t-on-click="() => this.onClick()">
+                <i t-if="this.mode === 'syncing'" class="fa fa-refresh fa-spin me-1" role="img" aria-hidden="true"/>
+                <t t-out="this.label"/>
+            </button>
+        </div>
+    </t>
+</templates>

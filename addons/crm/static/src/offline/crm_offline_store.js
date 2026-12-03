@@ -28,6 +28,7 @@ const FROZEN_FIELDS = [
     "baseline",
     "dependencies",
     "companies",
+    "local",
     "created_at",
 ];
 
@@ -119,6 +120,9 @@ export class CrmOfflineStore {
      * StoreLockedError (locked, or logged out in another tab) or LocalSaveError
      * (any other cause, e.g. storage full, no enrollment, or a counter sealed
      * under a replaced data key: enroll again to start a new queue).
+     *
+     * `local` is metadata for this device only (e.g. the lead's name shown in
+     * the review), stored with the command but never sent.
      */
     async addCommand({
         operation,
@@ -127,6 +131,7 @@ export class CrmOfflineStore {
         baseline = {},
         dependencies = [],
         companies = [],
+        local = {},
     }) {
         if (!this.enrollmentKeyId) {
             throw new LocalSaveError(new Error("This device has no offline recovery enrollment"));
@@ -150,6 +155,7 @@ export class CrmOfflineStore {
                 baseline,
                 dependencies,
                 companies,
+                local,
                 status: "pending",
                 created_at: new Date().toISOString(),
             };

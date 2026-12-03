@@ -3,6 +3,11 @@ import { withExclusiveLock } from "@web/core/offline/offline_keyring";
 import { ConnectionLostError } from "@web/core/network/rpc";
 
 export const REPLAY_ROUTE = "/crm/offline/replay";
+
+/** The lock one owner's sync runs under; review changes take it too. */
+export function syncLockName(store) {
+    return `crm-offline-sync:${store.store.ownerKey}`;
+}
 export const DISCARD_ROUTE = "/crm/offline/discard";
 
 // Server outcomes (WO-5) that end a command but need the rep's review.
@@ -32,7 +37,8 @@ export function defaultSnapshotKeys(target) {
  * - One tab syncs an owner at a time.
  *
  * Events on `bus`: "STATUS" (the status), "RESULT" ({command, reply}),
- * "SAVED" (everything synced).
+ * "SAVED" (everything synced; `synced` counts the commands this run
+ * finished, 0 when there was nothing to send).
  */
 export class CrmOfflineSyncCoordinator {
     /**
@@ -82,14 +88,25 @@ export class CrmOfflineSyncCoordinator {
      * @returns {Promise<Object>} the status at the end of the run
      */
     sync() {
-        return withExclusiveLock(`crm-offline-sync:${this.store.store.ownerKey}`, () =>
-            this._run()
-        );
+        return withExclusiveLock(syncLockName(this.store), () => this._run());
     }
 
     /** Clear the notices once shown to the rep. */
     clearNotices() {
         this._setStatus({ notices: [] });
+    }
+
+    /** Clear one notice (the rep read it in the review). */
+    dismissNotice(commandId) {
+        this._setStatus({
+            notices: this.status.notices.filter((notice) => notice.command_id !== commandId),
+        });
+    }
+
+    /** Recount the queue after a review, without syncing. */
+    async refreshCounts() {
+        this._setStatus({ counts: await this._counts() });
+        return this.status;
     }
 
     // -------------------------------------------------------------------------
@@ -105,6 +122,7 @@ export class CrmOfflineSyncCoordinator {
             return this._setStatus({ state: "paused_auth" });
         }
         this._setStatus({ state: "syncing" });
+        this._synced = 0; // commands this run brought to a final answer
         const waiting = new Set(); // commands not applied: their dependents wait
         for (const command of await this.store.listCommands()) {
             if (HELD.has(command.status)) {
@@ -134,6 +152,9 @@ export class CrmOfflineSyncCoordinator {
                 continue;
             }
             const outcome = await this._handle(command, reply);
+            if (!["pause_auth", "pause_enrollment", "dependency_blocked"].includes(outcome)) {
+                this._synced++;
+            }
             if (outcome === "pause_auth") {
                 return this._finish("paused_auth");
             }
@@ -171,7 +192,7 @@ export class CrmOfflineSyncCoordinator {
             this._setStatus({
                 notices: [
                     ...this.status.notices,
-                    { command_id: command.command_id, type: "expired" },
+                    { command_id: command.command_id, type: "expired", command },
                 ],
             });
             return "applied";
@@ -227,9 +248,9 @@ export class CrmOfflineSyncCoordinator {
         return dependencies;
     }
 
-    /** The command as sent: without the local review state. */
+    /** The command as sent: without the local review state and metadata. */
     _wire(command) {
-        const { status, result, error, ...wire } = command;
+        const { status, result, error, local, ...wire } = command;
         return wire;
     }
 
@@ -249,13 +270,18 @@ export class CrmOfflineSyncCoordinator {
         }
     }
 
-    async _finish(state) {
+    async _counts() {
         const counts = { pending: 0, blocked: 0, conflict: 0, failed: 0 };
         for (const command of await this.store.listCommands()) {
             const status = command.status === "discarded" ? "pending" : command.status;
             counts[status in counts ? status : "pending"]++;
         }
-        const status = this._setStatus({ state, counts });
+        return counts;
+    }
+
+    async _finish(state) {
+        const counts = await this._counts();
+        const status = this._setStatus({ state, counts, synced: this._synced || 0 });
         if (state === "idle" && Object.values(counts).every((count) => count === 0)) {
             this.bus.trigger("SAVED", status);
         }

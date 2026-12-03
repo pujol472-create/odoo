@@ -272,7 +272,8 @@ test("an expired change is dropped, refreshed and reported", async () => {
     const status = await sync.sync();
     expect(await store.listCommands()).toEqual([]);
     expect(refreshed).toEqual([5]);
-    expect(status.notices).toEqual([{ command_id: command.command_id, type: "expired" }]);
+    // the notice carries the change, so the review can say which one it was
+    expect(status.notices).toEqual([{ command_id: command.command_id, type: "expired", command }]);
     sync.clearNotices();
     expect(sync.status.notices).toEqual([]);
 });

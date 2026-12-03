@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.OfflineReviewDialog">
+        <Dialog size="'lg'" title="this.title">
+            <div class="o_crm_offline_review">
+                <p t-if="!this.state.items.length" class="o_crm_offline_review_empty text-muted">
+                    Nothing to review: your offline changes are saved or still waiting to sync.
+                </p>
+                <div t-foreach="this.state.items" t-as="item" t-key="item.command.command_id + item.kind"
+                    class="o_crm_offline_review_item card mb-3" t-att-data-kind="item.kind">
+                    <div class="card-body">
+                        <div class="d-flex align-items-baseline gap-2">
+                            <h6 class="o_crm_offline_review_title mb-1" t-out="item.title"/>
+                            <span t-if="item.kind === 'conflict'" class="badge text-bg-warning">Conflict</span>
+                            <span t-elif="item.kind === 'failed'" class="badge text-bg-danger">Not saved</span>
+                            <span t-elif="item.kind === 'expired'" class="badge text-bg-info">Already processed</span>
+                            <span t-else="" class="badge text-bg-secondary">Waiting</span>
+                        </div>
+                        <p class="o_crm_offline_review_reason mb-2" t-out="item.reason"/>
+                        <p t-if="item.applied.length" class="o_crm_offline_review_applied small text-success mb-2">
+                            Saved on the server: <t t-out="item.applied.join(', ')"/>
+                        </p>
+
+                        <!-- conflict: original / server / yours, one decision per field -->
+                        <table t-if="item.kind === 'conflict' and item.fields.length" class="table table-sm o_crm_offline_conflict_table">
+                            <thead>
+                                <tr><th>Field</th><th>When you viewed it</th><th>On the server now</th><th>Yours</th><th>Keep</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="item.fields" t-as="entry" t-key="entry.name" t-att-data-field="entry.name">
+                                    <td t-out="entry.field.label"/>
+                                    <td class="o_crm_offline_baseline" t-out="this.format(entry, entry.baseline)"/>
+                                    <td class="o_crm_offline_server" t-out="this.format(entry, entry.server)"/>
+                                    <td class="o_crm_offline_proposed" t-out="this.format(entry, entry.proposed)"/>
+                                    <td>
+                                        <t t-set="decision" t-value="this.decision(item, entry)"/>
+                                        <div class="btn-group btn-group-sm mb-1">
+                                            <button class="btn o_crm_offline_keep_server" data-available-offline=""
+                                                t-att-class="decision.choice === 'server' ? 'btn-primary' : 'btn-outline-secondary'"
+                                                t-on-click="() => this.choose(item, entry, 'server')">Server value</button>
+                                            <button class="btn o_crm_offline_reapply" data-available-offline=""
+                                                t-att-class="decision.choice === 'mine' ? 'btn-primary' : 'btn-outline-secondary'"
+                                                t-on-click="() => this.choose(item, entry, 'mine')">Mine</button>
+                                            <button class="btn o_crm_offline_replace" data-available-offline=""
+                                                t-att-class="decision.choice === 'replace' ? 'btn-primary' : 'btn-outline-secondary'"
+                                                t-on-click="() => this.choose(item, entry, 'replace')">New value</button>
+                                        </div>
+                                        <t t-if="decision.choice === 'replace'">
+                                            <select t-if="this.choices(entry).length" class="form-select form-select-sm o_crm_offline_replacement"
+                                                t-on-change="(ev) => this.setReplacement(item, entry, ev.target.value)">
+                                                <option value="" t-att-selected="!decision.value"/>
+                                                <option t-foreach="this.choices(entry)" t-as="choice" t-key="choice[0]"
+                                                    t-att-value="choice[0]" t-att-selected="decision.value === choice[0]" t-out="choice[1]"/>
+                                            </select>
+                                            <input t-else="" class="form-control form-control-sm o_crm_offline_replacement"
+                                                t-att-type="this.inputType(entry)" t-att-value="decision.value or ''"
+                                                t-on-input="(ev) => this.setReplacement(item, entry, ev.target.value)"/>
+                                        </t>
+                                        <div t-if="this.state.errors[item.command.command_id]?.[entry.name]"
+                                            class="text-danger small o_crm_offline_review_error"
+                                            t-out="this.state.errors[item.command.command_id][entry.name]"/>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <!-- the rep's own input of a change that was not saved -->
+                        <ul t-if="item.kind !== 'conflict' and item.fields.length" class="o_crm_offline_review_values small mb-2">
+                            <li t-foreach="item.fields" t-as="entry" t-key="entry.name">
+                                <t t-out="entry.field.label"/>: <t t-out="this.format(entry, entry.proposed)"/>
+                            </li>
+                        </ul>
+                        <blockquote t-if="item.text" class="o_crm_offline_review_text small border-start ps-2 mb-2" t-out="item.text"/>
+
+                        <div class="d-flex gap-2">
+                            <button t-if="item.kind === 'conflict' and item.fields.length" class="btn btn-sm btn-primary o_crm_offline_resolve"
+                                data-available-offline="" t-att-disabled="this.state.busy or !this.isDecided(item)"
+                                t-on-click="() => this.resolve(item)">Apply</button>
+                            <button t-if="item.kind === 'failed' or item.kind === 'expired' or (item.kind === 'conflict' and !item.fields.length)"
+                                class="btn btn-sm btn-secondary o_crm_offline_dismiss"
+                                data-available-offline="" t-att-disabled="this.state.busy"
+                                t-on-click="() => this.dismiss(item)">Dismiss</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <t t-set-slot="footer">
+                <button t-if="this.canSync" class="btn btn-primary o_crm_offline_sync_now" t-att-disabled="this.state.busy"
+                    t-on-click="() => this.syncNow()">Sync now</button>
+                <button class="btn btn-secondary" data-available-offline="" t-on-click="() => this.props.close()">Close</button>
+            </t>
+        </Dialog>
+    </t>
+
+    <t t-name="crm.FormView.OfflineReview" t-inherit="web.FormView" t-inherit-mode="extension">
+        <xpath expr="//FormStatusIndicator" position="after">
+            <button t-if="this.crmOfflineNeedsReview" type="button"
+                class="o_crm_offline_needs_review btn btn-sm btn-danger align-self-center ms-2 py-0"
+                data-available-offline=""
+                data-tooltip="An offline change to this lead was not saved on the server. Review it."
+                t-on-click="() => this.openCrmOfflineReview()">Needs review</button>
+        </xpath>
+    </t>
+</templates>
