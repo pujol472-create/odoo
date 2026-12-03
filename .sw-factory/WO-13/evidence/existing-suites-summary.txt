@@ -1,0 +1,33 @@
+WO-13: existing backend suites run unchanged, 2026-12-03, Odoo 20.0, fresh database
+command: odoo-bin -d <fresh> -i crm,base_automation --test-enable --stop-after-init
+         --test-tags '/crm,/base_automation,/mail,/web:TestOfflineKeyring,-/web:WebSuite,-/mail:WebSuite'
+         (at_install and post_install tests of crm, base_automation and mail, plus the WO-15 keyring tests)
+
+701 tests, 9 failed, 0 errors
+  crm              183 run (all offline suites included: receipt, replay, verification)   0 failed
+  base_automation   10 run                                                                0 failed
+  web               18 run (TestOfflineKeyring 16, JS suites)                             1 failed
+  mail             253 run                                                                8 failed
+
+Failures, all pre-existing:
+  mail  TestMailPublicPage (8 tours: discuss channel and mail group public pages, as admin, guest,
+        internal and portal user). The same 8 fail on unmodified origin/20.0 (4b3ae5a7) in a fresh
+        database with only `mail` installed: "8 failed, 0 error(s) of 17 tests" (Element not
+        visible: attachment unlink; command palette input not found). Not related to CRM Offline Mode.
+  web   MobileWebSuite.test_unit_mobile: its hoot run failed only on the two @mail tests already in
+        the desktop baseline since WO-7 ("@mail/discuss/call/call_integration/Can join a call in p2p",
+        "@mail/inline/html_mail_field/HtmlMail add icon and save inline html"); @crm mobile 13/13 and
+        desktop 106/106 passed in the same run.
+
+Offline backend suites on the working database (wo5_test):
+  TestCrmOfflineReceipt 14, TestCrmOfflineReceiptTransactions 5, TestCrmOfflineReplay 16,
+  TestCrmOfflineParity 8, TestCrmOfflineDelivery 2, TestOfflineKeyring 16: 61 tests, 0 failed
+  (offline-backend-tests.log)
+
+Not verifiable in these tests (unverified external delivery limits, ADR-006):
+  - real HTTP delivery of webhooks (requests.post is mocked; the call count and timing are verified);
+  - outgoing email delivery (mail.mail is queued as online; sending by the mail cron is unchanged and
+    not exercised);
+  - external calls made inline by custom automation code (they repeat on every attempt by design;
+    no such automation exists in this database);
+  - device-level behaviour (WO-14).
