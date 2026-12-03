@@ -147,8 +147,9 @@ test("fields outside the offline list and new leads need a connection", async ()
     const setOffline = mockOffline();
     const store = attachStore();
     await mountView(FORM);
-    await setOffline(true);
+    // typed while online; offline the field is read-only (WO-12), the input kept
     await contains(".o_field_widget[name=email_from] input").edit("ceo@acme.example");
+    await setOffline(true);
     await contains(".o_form_button_save").click();
     await settle();
     expect(await store.listCommands()).toEqual([]);
