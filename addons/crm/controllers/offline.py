@@ -20,6 +20,20 @@ class CrmOffline(Controller):
         self._check_request(command, extra)
         return request.env['crm.offline.replay']._replay(command)
 
+    @route('/crm/offline/launch', type='http', auth='user', methods=['GET'], readonly=True)
+    def launch(self):
+        """ The page that unlocks the CRM offline after a restart (WO-11). The
+        service worker precaches it while online and serves it offline; it
+        holds no user data, only the unlock form in the user's language. """
+        return request.render('crm.offline_launch_page')
+
+    @route('/crm/offline/config', type='jsonrpc', auth='user', methods=['POST'], readonly=True)
+    def config(self):
+        """ The rules for the offline PIN or passphrase (`OfflineUnlockPolicy`). """
+        # sudo: ir.config_parameter - the policy name is not sensitive and every user needs it
+        policy = request.env['ir.config_parameter'].sudo().get_str('web.offline_unlock_policy')
+        return {'unlock_policy': 'high' if policy == 'high' else 'standard'}
+
     @route('/crm/offline/discard', type='jsonrpc', auth='user', methods=['POST'])
     def discard(self, command, **extra):
         """ The rep dropped this command: record it as discarded, never run. """

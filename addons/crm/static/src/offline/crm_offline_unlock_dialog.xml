@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.OfflineUnlockDialog">
+        <Dialog size="'md'" title="this.title">
+            <form class="o_crm_offline_unlock" t-on-submit.prevent="() => this.submit()">
+                <p t-if="this.props.mode === 'setup'" class="text-muted">
+                    Choose a PIN or passphrase for this device. You will need it to open the CRM without a connection, for example after restarting your phone. Your offline changes are kept encrypted until they sync.
+                </p>
+                <p t-elif="this.props.mode === 'recover'" class="text-muted">
+                    You logged out on this device, so its offline PIN was removed. Choose a new one: your offline changes that have not synced yet are kept.
+                </p>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_pin">PIN or passphrase</label>
+                    <input id="crm_offline_pin" type="password" autocomplete="off"
+                        class="form-control o_crm_offline_pin" t-model.proxy="this.state.pin"/>
+                </div>
+                <div t-if="this.choosing" class="mb-2">
+                    <label class="form-label" for="crm_offline_pin_confirm">Confirm</label>
+                    <input id="crm_offline_pin_confirm" type="password" autocomplete="off"
+                        class="form-control o_crm_offline_pin_confirm" t-model.proxy="this.state.confirm"/>
+                </div>
+                <div t-foreach="this.state.errors" t-as="error" t-key="error_index"
+                    class="text-danger small o_crm_offline_unlock_error" t-out="error"/>
+                <div t-foreach="this.state.warnings" t-as="warning" t-key="warning_index"
+                    class="text-warning small" t-out="warning"/>
+            </form>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary o_crm_offline_unlock_submit" data-available-offline=""
+                    t-att-disabled="this.state.busy or !this.state.pin" t-on-click="() => this.submit()">
+                    <t t-if="this.props.mode === 'unlock'">Unlock</t>
+                    <t t-else="">Save</t>
+                </button>
+                <button class="btn btn-secondary" data-available-offline="" t-on-click="() => this.props.close()">Cancel</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

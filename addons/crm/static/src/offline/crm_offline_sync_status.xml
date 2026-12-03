@@ -6,10 +6,12 @@
                 t-att-class="{
                     'btn-warning': this.mode === 'sign_in' or this.mode === 'review',
                     'btn-danger': this.mode === 'revoked',
-                    'btn-link text-muted': this.mode === 'syncing',
+                    'btn-link text-muted': this.mode === 'syncing' or this.mode === 'setup',
+                    'btn-outline-secondary': this.mode === 'unlock' or this.mode === 'recover',
                 }"
                 t-on-click="() => this.onClick()">
                 <i t-if="this.mode === 'syncing'" class="fa fa-refresh fa-spin me-1" role="img" aria-hidden="true"/>
+                <i t-elif="this.mode === 'setup' or this.mode === 'unlock' or this.mode === 'recover'" class="fa fa-lock me-1" role="img" aria-hidden="true"/>
                 <t t-out="this.label"/>
             </button>
         </div>

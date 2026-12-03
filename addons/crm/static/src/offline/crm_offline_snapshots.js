@@ -1,6 +1,8 @@
 import { hashCode } from "@web/core/utils/strings";
 
 const PIPELINE = "pipeline/";
+const BOOT = "boot/";
+const BOOT_SESSION = "boot-session";
 const LOCAL_CHANGES = "local-changes";
 // Commands still in flight or held for review keep their optimistic values.
 const SETTLED = new Set(["discarded"]);
@@ -61,6 +63,34 @@ export class CrmOfflineSnapshots {
     /** @param {import("./crm_offline_store").CrmOfflineStore} store */
     constructor(store) {
         this.store = store;
+    }
+
+    // -------------------------------------------------------------------------
+    // Launch (WO-11): what the web client needs to start offline after a restart
+    // -------------------------------------------------------------------------
+
+    /** The session info, without any secret, sealed for the owner. */
+    saveBootSession(sessionInfo) {
+        return this.store.saveSnapshot(BOOT_SESSION, sessionInfo);
+    }
+
+    async readBootSession() {
+        return (await this.store.readSnapshot(BOOT_SESSION))?.data || null;
+    }
+
+    /** A boot request's response, keyed as Odoo's RPC cache keys it. */
+    saveBootResponse(table, key, value) {
+        return this.store.saveSnapshot(`${BOOT}${hashCode(`${table}\n${key}`)}`, {
+            table,
+            key,
+            value,
+        });
+    }
+
+    async readBootResponse(table, key) {
+        const entry = (await this.store.readSnapshot(`${BOOT}${hashCode(`${table}\n${key}`)}`))
+            ?.data;
+        return entry && entry.table === table && entry.key === key ? entry.value : undefined;
     }
 
     // -------------------------------------------------------------------------

@@ -69,6 +69,162 @@ const readDataOnCache = async (url) => {
     });
 };
 
+// -----------------------------------------------------------------------------
+// Offline launch (CRM Offline Mode, ADR-005)
+//
+// An app that keeps its data encrypted for an owner (database and user) can be
+// reopened offline after a restart: the worker precaches its assets and an
+// unlock page, and keeps a **non-secret** owner descriptor. The unlock page
+// releases the owner's data key locally (PIN or passkey) and hands this worker
+// the owner's session info (never containing a secret) and key, which are
+// kept in memory only, as the session info already is.
+// -----------------------------------------------------------------------------
+
+const launchCacheName = "odoo-offline-launch";
+const launchOwnersURL = "/web/offline/launch/owners.json";
+const SESSION_SECRETS = ["browser_cache_secret"];
+
+/** ownerKey -> the owner's data key (CryptoKey), while this worker lives */
+const launchKeys = new Map();
+
+const readLaunchOwners = async () => {
+    const cache = await caches.open(launchCacheName);
+    const response = await cache.match(launchOwnersURL);
+    return response ? response.json() : {};
+};
+
+const writeLaunchOwners = async (owners) => {
+    const cache = await caches.open(launchCacheName);
+    await cache.put(
+        launchOwnersURL,
+        new Response(JSON.stringify(owners), { headers: { "Content-Type": "application/json" } })
+    );
+    // keep only what a prepared owner still uses
+    const used = new Set([new URL(launchOwnersURL, self.location.origin).href]);
+    for (const owner of Object.values(owners)) {
+        for (const url of [...owner.assets, ...owner.pages]) {
+            used.add(new URL(url, self.location.origin).href);
+        }
+    }
+    for (const request of await cache.keys()) {
+        if (!used.has(request.url)) {
+            await cache.delete(request);
+        }
+    }
+};
+
+/**
+ * Precache an owner's assets and pages, then record its descriptor: an owner
+ * is offered offline only once everything it needs is stored.
+ */
+const prepareLaunch = async ({ descriptor, assets = [], pages = [] }) => {
+    const cache = await caches.open(launchCacheName);
+    const fetchOk = async (url) => {
+        const response = await fetch(url, { credentials: "same-origin" });
+        if (!response.ok) {
+            throw new Error(`Offline launch: ${url} answered ${response.status}`);
+        }
+        return response;
+    };
+    assets = [...assets];
+    for (const url of pages) {
+        const response = await fetchOk(url);
+        // the assets a page loads are needed with it
+        const html = await response.clone().text();
+        for (const [, asset] of html.matchAll(/(?:src|href)="(\/web\/assets\/[^"]+)"/g)) {
+            assets.push(asset);
+        }
+        await cache.put(url, response);
+    }
+    assets = [...new Set(assets)];
+    for (const url of assets) {
+        await cache.put(url, await fetchOk(url));
+    }
+    const owners = await readLaunchOwners();
+    owners[descriptor.ownerKey] = { ...descriptor, assets, pages };
+    await writeLaunchOwners(owners);
+};
+
+const forgetLaunch = async (ownerKey) => {
+    launchKeys.delete(ownerKey);
+    const owners = await readLaunchOwners();
+    if (ownerKey in owners) {
+        delete owners[ownerKey];
+        await writeLaunchOwners(owners);
+    }
+};
+
+/** The session info this worker holds, without any secret. */
+const launchSessionInfo = async () => {
+    if (!sessionInfo) {
+        const response = await fetch(homepageURL, { credentials: "same-origin" });
+        if (response.ok) {
+            await storeDataOnCache(homepageURL, response);
+        }
+    }
+    if (!sessionInfo) {
+        return null;
+    }
+    const info = JSON.parse(sessionInfo);
+    for (const name of SESSION_SECRETS) {
+        delete info[name];
+    }
+    return info;
+};
+
+/** The unlock page to serve offline when no session is in memory. */
+const launchPage = async () => {
+    const owners = Object.values(await readLaunchOwners());
+    const page = owners.find((owner) => owner.ready)?.launchPage;
+    return page && (await caches.open(launchCacheName)).match(page);
+};
+
+const onLaunchMessage = async (data, reply) => {
+    switch (data.type) {
+        case "offline_launch_prepare":
+            await prepareLaunch(data);
+            return reply({ ok: true });
+        case "offline_launch_forget":
+            await forgetLaunch(data.ownerKey);
+            return reply({ ok: true });
+        case "offline_launch_session":
+            return reply({ sessionInfo: await launchSessionInfo() });
+        case "offline_launch_owners": {
+            const owners = Object.values(await readLaunchOwners())
+                .filter((owner) => owner.ready)
+                .map(({ ownerKey, db, uid, name, actions }) => ({
+                    ownerKey,
+                    db,
+                    uid,
+                    name,
+                    actions,
+                }));
+            return reply({ owners });
+        }
+        case "offline_launch_unlocked":
+            launchKeys.set(data.ownerKey, data.dataKey);
+            if (data.sessionInfo) {
+                // reopened offline: served to the app like a session from the server
+                sessionInfo = JSON.stringify(data.sessionInfo);
+            }
+            return reply({ ok: true });
+        case "offline_launch_key":
+            return reply({ dataKey: launchKeys.get(data.ownerKey) || null });
+    }
+};
+
+self.addEventListener("message", (event) => {
+    const { data } = event;
+    if (typeof data?.type !== "string" || !data.type.startsWith("offline_launch_")) {
+        return;
+    }
+    const port = event.ports?.[0];
+    const reply = (value) => port?.postMessage(value);
+    event.waitUntil(
+        onLaunchMessage(data, reply).catch((error) => reply({ error: String(error?.message) }))
+    );
+});
+
 const fetchErrorMessages = [
     "Failed to fetch", // Chromium
     "Load failed", // WebKit
@@ -93,6 +249,13 @@ const navigateOrDisplayOfflinePage = async (request) => {
                 const cachedResponse = await readDataOnCache(request.url);
                 if (cachedResponse) {
                     return cachedResponse;
+                }
+            }
+            if (!sessionInfo?.length) {
+                // reopened offline after a restart: unlock first, if an owner is prepared
+                const unlockPage = await launchPage();
+                if (unlockPage) {
+                    return unlockPage;
                 }
             }
             const offlinePage = await readDataOnCache(offLineURL);
@@ -134,6 +297,18 @@ self.addEventListener("fetch", (event) => {
         event.request.headers.get("accept").includes("text/html")
     ) {
         event.respondWith(navigateOrDisplayOfflinePage(event.request));
+        return;
+    }
+    if (
+        event.request.method === "GET" &&
+        new URL(event.request.url).pathname.startsWith("/web/assets/")
+    ) {
+        // assets precached for an offline launch (their URLs are versioned)
+        event.respondWith(
+            caches
+                .match(event.request, { cacheName: launchCacheName })
+                .then((cached) => cached || fetch(event.request))
+        );
     }
 });
 
@@ -230,5 +405,6 @@ self.addEventListener("message", (event) => {
     }
     if (event.data === "user_logout") {
         sessionInfo = null;
+        launchKeys.clear();
     }
 });
