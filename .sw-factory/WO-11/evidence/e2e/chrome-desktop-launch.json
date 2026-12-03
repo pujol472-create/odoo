@@ -1,0 +1,109 @@
+{
+ "browser": "Chrome/156.0.8078.80",
+ "steps": {
+  "online": {
+   "controlled": true,
+   "launchState": "setup",
+   "systray": "Use offline"
+  },
+  "setup": {
+   "state": "unlocked",
+   "notice": "CRM is available offline on this device. Keep your PIN: it opens the CRM offline."
+  },
+  "prepared": {
+   "owners": [
+    {
+     "name": "Administrator",
+     "actions": [
+      "218",
+      "crm",
+      "crm.crm_lead_action_pipeline"
+     ]
+    }
+   ],
+   "actions": [
+    "218",
+    "crm",
+    "crm.crm_lead_action_pipeline"
+   ]
+  },
+  "coldLaunchPage": {
+   "title": "Open the CRM offline",
+   "noAppData": true,
+   "pageScript": {
+    "loader": true,
+    "page": true,
+    "failed": [],
+    "missing": [],
+    "jobs": [],
+    "options": 1,
+    "error": ""
+   }
+  },
+  "coldStorageScanBeforeUnlock": {
+   "bytesScanned": 632580,
+   "secretsFound": [],
+   "chanceMatchesInHex": []
+  },
+  "wrongPin": "Wrong PIN. Attempts left before offline access is erased: 9",
+  "coldPipeline": {
+   "path": "/odoo/crm",
+   "cards": [
+    "Smoke test lead",
+    "Globex pilot",
+    "Acme renewal",
+    "Initech expansion"
+   ],
+   "sessionHasCacheSecret": false,
+   "cold": true
+  },
+  "coldEdit": {
+   "commands": [
+    [
+     "lead_write",
+     {
+      "expected_revenue": 55000
+     }
+    ]
+   ],
+   "badge": "Pending sync"
+  },
+  "coldStorageScanAfterUnlock": {
+   "bytesScanned": 635539,
+   "secretsFound": [],
+   "chanceMatchesInHex": []
+  },
+  "reconnect": {
+   "signInAgain": true,
+   "stateAfterRestart": "locked",
+   "serverValue": [
+    {
+     "id": 5518,
+     "name": "Smoke test lead",
+     "expected_revenue": 55000
+    }
+   ],
+   "syncState": "idle",
+   "pendingAfterSync": 0
+  },
+  "afterLogoutOffline": {
+   "unlockPage": false,
+   "body": [
+    "You are offline",
+    "Check your network connection and come back here. Odoo will load as soon as you're back online.",
+    "To use the CRM without a connection, open it once online on this device and choose \"Use offline\" in its top bar.",
+    "Check again"
+   ]
+  },
+  "afterLogoutStorageScan": {
+   "bytesScanned": 246369,
+   "secretsFound": [],
+   "chanceMatchesInHex": []
+  }
+ },
+ "markersScanned": [
+  "pin",
+  "browser_cache_secret",
+  "recovery_secret_2"
+ ]
+}

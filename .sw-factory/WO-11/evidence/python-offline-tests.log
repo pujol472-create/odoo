@@ -1,0 +1,190 @@
+2026-12-03 21:03:12,828 81736 INFO ? odoo: Odoo version 20.0
+2026-12-03 21:03:12,828 81736 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-12-03 21:03:12,828 81736 INFO ? odoo: database: odoo@localhost:5433
+2026-12-03 21:03:13,067 81736 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-12-03 21:03:13,071 81736 INFO wo5_test odoo.tests.common: Importing test framework
+2026-12-03 21:03:13,080 81736 INFO wo5_test odoo.modules.loading: loading 1 modules...
+2026-12-03 21:03:13,092 81736 INFO wo5_test odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-12-03 21:03:13,097 81736 INFO wo5_test odoo.modules.loading: loading 51 modules...
+2026-12-03 21:03:13,238 81736 INFO wo5_test odoo.modules.loading: 51 modules loaded in 0.14s, 0 queries (+0 extra)
+2026-12-03 21:03:13,271 81736 INFO wo5_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-12-03 21:03:13,272 81736 INFO wo5_test odoo.modules.loading: Modules loaded.
+2026-12-03 21:03:13,285 81736 INFO wo5_test odoo.registry: Registry loaded in 0.217s
+2026-12-03 21:03:13,286 81736 INFO wo5_test odoo.service.server: Starting post tests
+2026-12-03 21:03:13,294 81736 INFO wo5_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-12-03 21:03:13,809 81736 INFO wo5_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 0.356550931930542 seconds
+2026-12-03 21:03:13,810 81736 INFO wo5_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.00032210350036621094 seconds
+2026-12-03 21:03:14,057 81736 INFO wo5_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.2477729320526123 seconds
+2026-12-03 21:03:14,126 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_launch_rep> to <o.o@example.com>
+2026-12-03 21:03:14,132 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_launch: Starting TestCrmOfflineLaunch.test_offline_page_explains_first_use ...
+2026-12-03 21:03:14,141 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,151 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/XjWOB6TM - [03/Dec/2026 21:03:14] "GET /odoo/offline HTTP/1.1" 200 14456 11 0.001 0.01 ro
+2026-12-03 21:03:14,151 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_launch: Starting TestCrmOfflineLaunch.test_unlock_page_holds_no_user_data ...
+2026-12-03 21:03:14,153 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_launch_rep from n/a
+2026-12-03 21:03:14,155 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,164 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/VsfAp9m_ - [03/Dec/2026 21:03:14] "GET /crm/offline/launch HTTP/1.1" 200 3744 9 0.001 0.008 ro
+2026-12-03 21:03:14,167 81736 INFO wo5_test odoo.http: user is not connected
+2026-12-03 21:03:14,167 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/8P8Ryq07 - [03/Dec/2026 21:03:14] "GET /crm/offline/launch HTTP/1.1" 303 283 0 0 0.0 ro
+2026-12-03 21:03:14,194 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/8P8Ryq07 - [03/Dec/2026 21:03:14] "GET /web/login?redirect=%2Fcrm%2Foffline%2Flaunch%3F HTTP/1.1" 200 6968 24 0.004 0.023 rw
+2026-12-03 21:03:14,195 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_launch: Starting TestCrmOfflineLaunch.test_unlock_policy ...
+2026-12-03 21:03:14,196 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_launch_rep from n/a
+2026-12-03 21:03:14,198 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,205 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/v5UP5rCd - [03/Dec/2026 21:03:14] "POST /crm/offline/config HTTP/1.1" 200 68 5 0.0 0.006 ro
+2026-12-03 21:03:14,208 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/v5UP5rCd - [03/Dec/2026 21:03:14] "POST /crm/offline/config HTTP/1.1" 200 64 7 0.001 0.001 ro
+2026-12-03 21:03:14,215 81736 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 1 checked, 1 removed
+2026-12-03 21:03:14,261 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_rep> to <rep@example.com>
+2026-12-03 21:03:14,294 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_colleague> to <o.o@example.com>
+2026-12-03 21:03:14,321 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_manager> to <o.o@example.com>
+2026-12-03 21:03:14,348 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_replay_portal> to <o.o@example.com>
+2026-12-03 21:03:14,384 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_activity_choices_are_revalidated ...
+2026-12-03 21:03:14,386 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,389 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,404 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/nXM1Pf80 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 136 25 0.003 0.012 rw
+2026-12-03 21:03:14,413 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/nXM1Pf80 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 139 25 0.003 0.006 rw
+2026-12-03 21:03:14,419 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/nXM1Pf80 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 136 19 0.002 0.002 rw
+2026-12-03 21:03:14,424 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/nXM1Pf80 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 119 19 0.002 0.002 rw
+2026-12-03 21:03:14,452 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/nXM1Pf80 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 81 63 0.01 0.018 rw
+2026-12-03 21:03:14,453 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_activity_schedule_then_complete_through_local_reference ...
+2026-12-03 21:03:14,454 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,456 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,465 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 157 12 0.001 0.008 rw
+2026-12-03 21:03:14,476 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 81 27 0.003 0.007 rw
+2026-12-03 21:03:14,482 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 187 18 0.002 0.003 rw
+2026-12-03 21:03:14,496 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 81 35 0.004 0.008 rw
+2026-12-03 21:03:14,500 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 99 8 0.001 0.002 rw
+2026-12-03 21:03:14,504 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/wu3VO4aP - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 108 14 0.001 0.002 rw
+2026-12-03 21:03:14,504 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_altered_resubmission_and_discard ...
+2026-12-03 21:03:14,506 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,508 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,524 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/MCiActL7 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 168 29 0.004 0.013 rw
+2026-12-03 21:03:14,527 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/MCiActL7 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 80 8 0.001 0.002 rw
+2026-12-03 21:03:14,530 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/MCiActL7 - [03/Dec/2026 21:03:14] "POST /crm/offline/discard HTTP/1.1" 200 81 9 0.001 0.001 rw
+2026-12-03 21:03:14,533 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/MCiActL7 - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 99 8 0.001 0.002 rw
+2026-12-03 21:03:14,534 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_automations_run_as_online_except_ui_change ...
+2026-12-03 21:03:14,535 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,564 81736 INFO wo5_test odoo.tests.common: Simulating signal changes during tests
+2026-12-03 21:03:14,566 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,594 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/bnSHxY-z - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 187 62 0.008 0.021 rw
+2026-12-03 21:03:14,616 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_client_context_is_never_applied ...
+2026-12-03 21:03:14,621 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,625 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,655 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_conflicting_field_is_held_and_others_apply ...
+2026-12-03 21:03:14,657 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,669 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,680 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/e4WXHU9g - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 271 23 0.002 0.009 rw
+2026-12-03 21:03:14,685 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/e4WXHU9g - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 166 10 0.001 0.002 rw
+2026-12-03 21:03:14,685 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_description_compared_as_text ...
+2026-12-03 21:03:14,687 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,692 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,708 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/cIKpGJLO - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 211 25 0.003 0.013 rw
+2026-12-03 21:03:14,708 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_equal_value_is_not_a_conflict ...
+2026-12-03 21:03:14,710 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,720 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,730 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/aZflm-3h - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 158 20 0.002 0.009 rw
+2026-12-03 21:03:14,731 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_execution_companies ...
+2026-12-03 21:03:14,732 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,749 81736 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-12-03 21:03:14,783 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_failed_dependency_blocks_dependent ...
+2026-12-03 21:03:14,784 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,786 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,807 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y4eVPsrU - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 141 31 0.004 0.017 rw
+2026-12-03 21:03:14,811 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/Y4eVPsrU - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 156 12 0.001 0.002 rw
+2026-12-03 21:03:14,812 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_lead_write_applied_once ...
+2026-12-03 21:03:14,813 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,816 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,864 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/lZg1IX3R - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 243 48 0.007 0.041 rw
+2026-12-03 21:03:14,869 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/lZg1IX3R - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 180 10 0.001 0.002 rw
+2026-12-03 21:03:14,870 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_note_needs_write_access ...
+2026-12-03 21:03:14,871 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,873 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,889 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/sBoi_xFe - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 141 26 0.003 0.013 rw
+2026-12-03 21:03:14,889 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_note_post_as_in_chatter ...
+2026-12-03 21:03:14,891 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,902 81736 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-12-03 21:03:14,941 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,965 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/eTrCiSTu - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 84 62 0.007 0.018 rw
+2026-12-03 21:03:14,970 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/eTrCiSTu - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 102 8 0.001 0.002 rw
+2026-12-03 21:03:14,971 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_owner_and_enrollment ...
+2026-12-03 21:03:14,972 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,974 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:14,980 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/NtYQH_oa - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 113 4 0.0 0.006 rw
+2026-12-03 21:03:14,982 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_colleague from n/a
+2026-12-03 21:03:14,985 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/vH3jk5IR - [03/Dec/2026 21:03:14] "POST /crm/offline/replay HTTP/1.1" 200 110 4 0.0 0.002 rw
+2026-12-03 21:03:14,986 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_rejected_changes_are_final_and_kept ...
+2026-12-03 21:03:14,988 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:14,990 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,002 81736 INFO wo5_test odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [5638], uid: 314, model: crm.lead
+2026-12-03 21:03:15,004 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 141 25 0.003 0.012 rw
+2026-12-03 21:03:15,009 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 96 11 0.001 0.002 rw
+2026-12-03 21:03:15,029 81736 INFO wo5_test odoo.models.unlink: User #1 deleted mail.message records with IDs: [11447, 11446]
+2026-12-03 21:03:15,033 81736 INFO wo5_test odoo.models.unlink: User #1 deleted crm.lead records with IDs: [5639]
+2026-12-03 21:03:15,035 81736 INFO wo5_test odoo.models.unlink: User #1 deleted mail.followers records with IDs: [1881]
+2026-12-03 21:03:15,040 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 79 12 0.001 0.002 rw
+2026-12-03 21:03:15,045 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 152 15 0.001 0.002 rw
+2026-12-03 21:03:15,049 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 128 15 0.001 0.002 rw
+2026-12-03 21:03:15,053 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 136 15 0.001 0.002 rw
+2026-12-03 21:03:15,058 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 145 16 0.002 0.002 rw
+2026-12-03 21:03:15,063 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/1HCoovWf - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 131 15 0.001 0.002 rw
+2026-12-03 21:03:15,064 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_replay: Starting TestCrmOfflineReplay.test_request_checks ...
+2026-12-03 21:03:15,066 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_rep from n/a
+2026-12-03 21:03:15,068 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,093 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_replay_portal from n/a
+2026-12-03 21:03:15,102 81736 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 7 checked, 3 removed
+2026-12-03 21:03:15,148 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_parity_rep> to <rep@parity.example>
+2026-12-03 21:03:15,180 81736 INFO wo5_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_parity_colleague> to <colleague@parity.example>
+2026-12-03 21:03:15,183 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_activity_done_matches_online ...
+2026-12-03 21:03:15,185 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,220 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,237 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/ZaS_ppm5 - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 81 37 0.005 0.013 rw
+2026-12-03 21:03:15,248 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/ZaS_ppm5 - [03/Dec/2026 21:03:15] "POST /web/dataset/call_kw/mail.activity/action_feedback#mail.activity.action_feedback HTTP/1.1" 200 44 19 0.003 0.008 rw
+2026-12-03 21:03:15,253 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_activity_schedule_matches_online ...
+2026-12-03 21:03:15,255 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,282 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,307 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/D2OJrn5F - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 81 59 0.007 0.018 rw
+2026-12-03 21:03:15,313 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/D2OJrn5F - [03/Dec/2026 21:03:15] "POST /web/dataset/call_kw/mail.activity.schedule/create#mail.activity.schedule.create HTTP/1.1" 200 42 9 0.003 0.003 rw
+2026-12-03 21:03:15,326 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/D2OJrn5F - [03/Dec/2026 21:03:15] "POST /web/dataset/call_kw/mail.activity.schedule/action_schedule_activities#mail.activity.schedule.action_schedule_activities HTTP/1.1" 200 43 32 0.004 0.008 rw
+2026-12-03 21:03:15,331 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_automations_match_online ...
+2026-12-03 21:03:15,333 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,386 81736 INFO wo5_test odoo.tests.common: Simulating signal changes during tests
+2026-12-03 21:03:15,387 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,420 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/dn6qgMmN - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 166 90 0.011 0.023 rw
+2026-12-03 21:03:15,420 81736 INFO wo5_test odoo.tests.common: Simulating signal changes during tests
+2026-12-03 21:03:15,422 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,453 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/dn6qgMmN - [03/Dec/2026 21:03:15] "POST /web/dataset/call_kw/crm.lead/web_save#crm.lead.web_save HTTP/1.1" 200 53 76 0.01 0.022 rw
+2026-12-03 21:03:15,479 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_company_access_is_rechecked ...
+2026-12-03 21:03:15,484 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,531 81736 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-12-03 21:03:15,558 81736 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 318 who belonged to [19] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-12-03 21:03:15,579 81736 INFO wo5_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 318 who belonged to [19, 6] with changes [(<Command.UNLINK: 3>, 6, 0)]
+2026-12-03 21:03:15,592 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,605 81736 INFO wo5_test odoo.addons.base.models.ir_access: Access Denied for operation: write on record ids: [5648], uid: 318, model: crm.lead
+2026-12-03 21:03:15,608 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/GVjMvtR4 - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 141 28 0.003 0.013 rw
+2026-12-03 21:03:15,621 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/GVjMvtR4 - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 168 31 0.004 0.008 rw
+2026-12-03 21:03:15,622 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_deleted_activity_is_missing ...
+2026-12-03 21:03:15,623 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,658 81736 INFO wo5_test odoo.models.unlink: User #318 deleted mail.activity records with IDs: [94]
+2026-12-03 21:03:15,661 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,670 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/irn5-2Zu - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 79 17 0.002 0.008 rw
+2026-12-03 21:03:15,673 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/irn5-2Zu - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 79 12 0.001 0.002 rw
+2026-12-03 21:03:15,674 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_expired_login_applies_nothing_until_signed_in ...
+2026-12-03 21:03:15,675 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,704 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,712 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,730 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_lead_edit_matches_online ...
+2026-12-03 21:03:15,732 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,759 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,806 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/vJGpk2-7 - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 243 48 0.006 0.041 rw
+2026-12-03 21:03:15,814 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/vJGpk2-7 - [03/Dec/2026 21:03:15] "POST /web/dataset/call_kw/crm.lead/web_save#crm.lead.web_save HTTP/1.1" 200 53 21 0.003 0.005 rw
+2026-12-03 21:03:15,819 81736 INFO wo5_test odoo.addons.crm.tests.test_crm_offline_verification: Starting TestCrmOfflineParity.test_note_matches_online ...
+2026-12-03 21:03:15,820 81736 INFO wo5_test odoo.addons.base.models.res_users: Login successful for login:offline_parity_rep from n/a
+2026-12-03 21:03:15,847 81736 INFO wo5_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-12-03 21:03:15,868 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/a_vIW6L4 - [03/Dec/2026 21:03:15] "POST /crm/offline/replay HTTP/1.1" 200 84 50 0.006 0.016 rw
+2026-12-03 21:03:15,880 81736 INFO wo5_test odoo.http.server: 127.0.0.1 S/a_vIW6L4 - [03/Dec/2026 21:03:15] "POST /mail/message/post HTTP/1.1" 200 2257 32 0.004 0.007 rw
+2026-12-03 21:03:15,890 81736 INFO wo5_test odoo.addons.base.models.ir_attachment: filestore gc 6 checked, 2 removed
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.service.server: 27 post-tests in 2.62s, 4632 queries
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.tests.stats: crm: 33 tests 1.84s 4354 queries
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.tests.result: 0 failed, 0 error(s) of 27 tests when loading database 'wo5_test'
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-12-03 21:03:15,902 81736 INFO wo5_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-12-03 21:03:16,024 81736 INFO wo5_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections 
