@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, test } from "@odoo/hoot";
 import { animationFrame, queryAllTexts } from "@odoo/hoot-dom";
 import { Thread } from "@mail/core/common/thread_model";
+import { IS_RECORD_SYM } from "@mail/model/misc";
 import { defineMailModels } from "@mail/../tests/mail_test_helpers";
 import { CrmOfflineIndicator } from "@crm/offline/crm_offline_indicator";
 import {
@@ -316,6 +317,50 @@ test("loaded chatter history is shown offline; older pages need a connection", a
     ).toEqual({ messages: [] });
 });
 
+test("a lead's form, chatter and activities saved together are all kept", async () => {
+    const snapshots = new CrmOfflineSnapshots(openStore());
+    // they load at the same time when the lead opens
+    await Promise.all([
+        snapshots.saveRead("web_read", [[1]], SPEC, [{ id: 1, name: "Acme" }]),
+        snapshots.saveChatter(1, { data: { "mail.message": [{ id: 12 }] }, messageIds: [12] }),
+        snapshots.saveActivities(1, { data: { "mail.activity": [{ id: 5 }] }, activityIds: [5] }),
+    ]);
+    expect((await snapshots.readRead("web_read", [[1]], SPEC)).data[0].name).toBe("Acme");
+    expect((await snapshots.readChatter(1)).messageIds).toEqual([12]);
+    expect((await snapshots.readActivities(1)).activityIds).toEqual([5]);
+});
+
+test("chatter history is kept even when mail records carry live data", async () => {
+    crmOfflineReads.snapshots = new CrmOfflineSnapshots(openStore());
+    // `toData` also copies a record's cached non-field properties: here a
+    // list of live records leading back to the app (circular), a promise and
+    // a callback, as a lead's thread has after its first load
+    const live = { _: { [IS_RECORD_SYM]: true }, id: 12 };
+    live._.scope = { app: { records: [live] } };
+    const created = {
+        id: 12,
+        toData: () => ({
+            "mail.message": [{ id: 12, body: ["markup", "<p>Lead created</p>"] }],
+            "mail.thread": [
+                {
+                    id: 1,
+                    model: "crm.lead",
+                    canPostMessage: true,
+                    newestPersistentAllMessages: [live],
+                    isLoadedPromise: Promise.resolve(),
+                    _resolveIsLoaded: () => {},
+                },
+            ],
+        }),
+    };
+    const online = fakeThread(null, async () => ({ messages: [created] }));
+    await Thread.prototype.fetchMessagesData.call(online.thread, { fetchParams: { limit: 2 } });
+    await settle();
+    const saved = await crmOfflineReads.snapshots.readChatter(1);
+    expect(saved.messageIds).toEqual([12]);
+    expect(saved.data["mail.thread"]).toEqual([{ id: 1, model: "crm.lead", canPostMessage: true }]);
+});
+
 test("history never loaded is unavailable offline", async () => {
     crmOfflineReads.snapshots = new CrmOfflineSnapshots(openStore());
     const { thread } = fakeThread(null, () =>
@@ -336,11 +381,17 @@ test("unavailable data is reported, not shown as empty", async () => {
     const env = {
         services: { notification: { add: (text, options) => notifications.push([text, options]) } },
     };
-    const error = new CrmOfflineUnavailableError("lead");
-    expect(crmOfflineUnavailableHandler(env, error, error)).toBe(true);
+    // as Odoo's error service calls handlers: the deepest cause, here the lost
+    // connection, comes as `originalError`
+    const lost = new ConnectionLostError("/web/dataset/call_kw/crm.lead/web_read");
+    const uncaught = new Error("uncaught", {
+        cause: new CrmOfflineUnavailableError("lead", { cause: lost }),
+    });
+    expect(crmOfflineUnavailableHandler(env, uncaught, lost)).toBe(true);
     expect(String(notifications[0][0])).toInclude("isn't available offline");
     expect(notifications[0][1]).toEqual({ type: "warning" });
     expect(crmOfflineUnavailableHandler(env, new Error("x"), new Error("x"))).toBe(false);
+    expect(crmOfflineUnavailableHandler(env, new Error("y", { cause: lost }), lost)).toBe(false);
 });
 
 test("the indicator tells that offline data may be out of date", async () => {

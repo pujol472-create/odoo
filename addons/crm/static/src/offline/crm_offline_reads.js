@@ -1,5 +1,6 @@
 import { signal } from "@odoo/owl";
 import { Thread } from "@mail/core/common/thread_model";
+import { isRecord } from "@mail/model/misc";
 import { _t } from "@web/core/l10n/translation";
 import { ConnectionLostError } from "@web/core/network/rpc";
 import { ORM } from "@web/core/orm_plugin";
@@ -46,6 +47,25 @@ export const crmOfflineReads = {
 
 // thread local id -> whether older history exists, when served offline
 const offlineHasOlder = new Map();
+
+/**
+ * Mail store data as JSON. `Record.toData` also copies a record's own
+ * non-field properties (cached lists of live records, promises, callbacks),
+ * which can't be stored and may even be circular: keep the field values only.
+ */
+export function plainStoreData(data) {
+    return JSON.parse(
+        JSON.stringify(data, (key, value) => {
+            if (typeof value === "function" || value instanceof Promise || isRecord(value)) {
+                return undefined;
+            }
+            if (Array.isArray(value) && value.some(isRecord)) {
+                return undefined;
+            }
+            return value;
+        })
+    );
+}
 
 function mergeStoreData(target, data) {
     for (const [model, records] of Object.entries(data || {})) {
@@ -106,7 +126,7 @@ patch(Thread.prototype, {
         const messages = result.messages || [];
         const data = {};
         for (const message of messages) {
-            mergeStoreData(data, message.toData({ depth: true }));
+            mergeStoreData(data, plainStoreData(message.toData({ depth: true })));
         }
         snapshots
             .saveChatter(this.id, {
@@ -162,10 +182,19 @@ const UNAVAILABLE_MESSAGES = {
 };
 
 export function crmOfflineUnavailableHandler(env, error, originalError) {
-    if (!(originalError instanceof CrmOfflineUnavailableError)) {
+    // Odoo passes the deepest cause as `originalError`, here the lost
+    // connection: look for the CRM error along the chain.
+    let unavailable = error;
+    for (let depth = 0; depth < 10 && unavailable?.cause; depth++) {
+        if (unavailable instanceof CrmOfflineUnavailableError) {
+            break;
+        }
+        unavailable = unavailable.cause;
+    }
+    if (!(unavailable instanceof CrmOfflineUnavailableError)) {
         return false;
     }
-    env.services.notification.add(UNAVAILABLE_MESSAGES[originalError.kind], { type: "warning" });
+    env.services.notification.add(UNAVAILABLE_MESSAGES[unavailable.kind], { type: "warning" });
     return true;
 }
 

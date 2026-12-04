@@ -1,3 +1,4 @@
+import { withExclusiveLock } from "@web/core/offline/offline_keyring";
 import { hashCode } from "@web/core/utils/strings";
 
 const PIPELINE = "pipeline/";
@@ -57,7 +58,10 @@ function pipelineRecords(data) {
  * - optimistic field values of pending changes, overlaid on every offline
  *   read and kept by online refreshes until the changes are synced.
  *
- * Only what was loaded online is kept; nothing is prefetched.
+ * Only what was loaded online is kept; nothing is prefetched. A lead's form,
+ * chatter and activities load at the same time: every read-modify-write of a
+ * bundle or of the optimistic values runs alone (`_locked`), or the last
+ * writer would drop what the others saved.
  */
 export class CrmOfflineSnapshots {
     /** @param {import("./crm_offline_store").CrmOfflineStore} store */
@@ -108,9 +112,11 @@ export class CrmOfflineSnapshots {
                 // not readable anymore (deleted or access lost)
                 return this.forgetLead(ids[0]);
             }
-            const bundle = await this._bundle(ids[0]);
-            bundle.reads[hashCode(request)] = { request, data: result, savedAt: Date.now() };
-            await this.store.saveSnapshot(leadKey(ids[0]), bundle);
+            await this._locked(async () => {
+                const bundle = await this._bundle(ids[0]);
+                bundle.reads[hashCode(request)] = { request, data: result, savedAt: Date.now() };
+                await this.store.saveSnapshot(leadKey(ids[0]), bundle);
+            });
         } else {
             await this.store.saveSnapshot(`${PIPELINE}${hashCode(request)}`, {
                 request,
@@ -157,25 +163,29 @@ export class CrmOfflineSnapshots {
      * @param {number[]} params.messageIds
      * @param {boolean} [params.hasOlder] whether older messages exist on the server
      */
-    async saveChatter(leadId, { data, messageIds, hasOlder }) {
-        const bundle = await this._bundle(leadId);
-        const chatter = bundle.chatter || { data: {}, messageIds: [], hasOlder: true };
-        for (const [model, records] of Object.entries(data)) {
-            const byId = new Map((chatter.data[model] || []).map((record) => [record.id, record]));
-            for (const record of [].concat(records)) {
-                byId.set(record.id, record);
+    saveChatter(leadId, { data, messageIds, hasOlder }) {
+        return this._locked(async () => {
+            const bundle = await this._bundle(leadId);
+            const chatter = bundle.chatter || { data: {}, messageIds: [], hasOlder: true };
+            for (const [model, records] of Object.entries(data)) {
+                const byId = new Map(
+                    (chatter.data[model] || []).map((record) => [record.id, record])
+                );
+                for (const record of [].concat(records)) {
+                    byId.set(record.id, record);
+                }
+                chatter.data[model] = [...byId.values()];
             }
-            chatter.data[model] = [...byId.values()];
-        }
-        chatter.messageIds = [...new Set([...chatter.messageIds, ...messageIds])].sort(
-            (a, b) => b - a
-        );
-        if (hasOlder !== undefined) {
-            chatter.hasOlder = hasOlder;
-        }
-        chatter.savedAt = Date.now();
-        bundle.chatter = chatter;
-        await this.store.saveSnapshot(leadKey(leadId), bundle);
+            chatter.messageIds = [...new Set([...chatter.messageIds, ...messageIds])].sort(
+                (a, b) => b - a
+            );
+            if (hasOlder !== undefined) {
+                chatter.hasOlder = hasOlder;
+            }
+            chatter.savedAt = Date.now();
+            bundle.chatter = chatter;
+            await this.store.saveSnapshot(leadKey(leadId), bundle);
+        });
     }
 
     /** @returns {Promise<{data: Object, messageIds: number[], hasOlder: boolean, savedAt: number}|null>} */
@@ -189,10 +199,12 @@ export class CrmOfflineSnapshots {
      * @param {number} leadId
      * @param {{data: Object, activityIds: number[]}} activities
      */
-    async saveActivities(leadId, { data, activityIds }) {
-        const bundle = await this._bundle(leadId);
-        bundle.activities = { data, activityIds, savedAt: Date.now() };
-        await this.store.saveSnapshot(leadKey(leadId), bundle);
+    saveActivities(leadId, { data, activityIds }) {
+        return this._locked(async () => {
+            const bundle = await this._bundle(leadId);
+            bundle.activities = { data, activityIds, savedAt: Date.now() };
+            await this.store.saveSnapshot(leadKey(leadId), bundle);
+        });
     }
 
     /** @returns {Promise<{data: Object, activityIds: number[], savedAt: number}|null>} */
@@ -208,25 +220,29 @@ export class CrmOfflineSnapshots {
      * Field values of a pending local change, in the format the views read
      * (e.g. many2one as `{id, display_name}`).
      */
-    async setLocalChanges(leadId, values) {
-        const changes = await this._localChanges();
-        changes[leadId] = { ...changes[leadId], ...values };
-        await this.store.saveSnapshot(LOCAL_CHANGES, changes);
+    setLocalChanges(leadId, values) {
+        return this._locked(async () => {
+            const changes = await this._localChanges();
+            changes[leadId] = { ...changes[leadId], ...values };
+            await this.store.saveSnapshot(LOCAL_CHANGES, changes);
+        });
     }
 
     /** Stop showing these fields' pending values (change reviewed or dropped). */
-    async unsetLocalChanges(leadId, fields) {
-        const changes = await this._localChanges();
-        if (!changes[leadId]) {
-            return;
-        }
-        for (const name of fields) {
-            delete changes[leadId][name];
-        }
-        if (!Object.keys(changes[leadId]).length) {
-            delete changes[leadId];
-        }
-        await this.store.saveSnapshot(LOCAL_CHANGES, changes);
+    unsetLocalChanges(leadId, fields) {
+        return this._locked(async () => {
+            const changes = await this._localChanges();
+            if (!changes[leadId]) {
+                return;
+            }
+            for (const name of fields) {
+                delete changes[leadId][name];
+            }
+            if (!Object.keys(changes[leadId]).length) {
+                delete changes[leadId];
+            }
+            await this.store.saveSnapshot(LOCAL_CHANGES, changes);
+        });
     }
 
     // -------------------------------------------------------------------------
@@ -234,7 +250,11 @@ export class CrmOfflineSnapshots {
     // -------------------------------------------------------------------------
 
     /** Stop showing a lead offline: its bundle and its pipeline cards. */
-    async forgetLead(leadId) {
+    forgetLead(leadId) {
+        return this._locked(() => this._forgetLead(leadId));
+    }
+
+    async _forgetLead(leadId) {
         await this.store.deleteSnapshot(leadKey(leadId));
         for (const { id, value } of await this._pipelineSnapshots()) {
             const data = value.data.data;
@@ -301,6 +321,11 @@ export class CrmOfflineSnapshots {
     // Helpers
     // -------------------------------------------------------------------------
 
+    /** Run a read-modify-write of this owner's snapshots alone, across tabs too. */
+    _locked(callback) {
+        return withExclusiveLock(`crm-offline-snapshots:${this.store.store.ownerKey}`, callback);
+    }
+
     async _bundle(leadId) {
         const bundle = (await this.store.readSnapshot(leadKey(leadId)))?.data || {};
         bundle.reads ||= {};
@@ -325,7 +350,11 @@ export class CrmOfflineSnapshots {
     }
 
     /** Drop optimistic values once no unsynced change of the lead remains. */
-    async _dropSettledLocalChanges() {
+    _dropSettledLocalChanges() {
+        return this._locked(() => this._dropSettled());
+    }
+
+    async _dropSettled() {
         const changes = await this._localChanges();
         if (!Object.keys(changes).length) {
             return;
