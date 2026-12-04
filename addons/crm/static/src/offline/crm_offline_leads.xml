@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.FormView.OfflinePending" t-inherit="web.FormView" t-inherit-mode="extension">
+        <xpath expr="//FormStatusIndicator" position="after">
+            <span t-if="this.crmOfflinePendingSync"
+                class="o_crm_offline_pending_sync badge text-bg-warning align-self-center ms-2"
+                data-available-offline=""
+                data-tooltip="Saved on this device. It will be checked by the server when you are back online.">Pending sync</span>
+        </xpath>
+    </t>
+
+    <t t-name="crm.StatusBarField.OfflineStage" t-inherit="web.StatusBarField" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('o_arrow_button')][@role='radio']" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineStageAvailable and '1'</attribute>
+        </xpath>
+    </t>
+</templates>

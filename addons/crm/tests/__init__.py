@@ -6,6 +6,10 @@ from . import test_crm_lead
 from . import test_crm_lead_assignment
 from . import test_crm_lead_duration_mixin
 from . import test_crm_lead_notification
+from . import test_crm_offline_receipt
+from . import test_crm_offline_replay
+from . import test_crm_offline_verification
+from . import test_crm_offline_launch
 from . import test_crm_lead_convert
 from . import test_crm_lead_convert_mass
 from . import test_crm_lead_duplicates

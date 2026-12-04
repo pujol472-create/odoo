@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Offline, never prepared on this device: say what's needed (AC-OFF-001.3). -->
+    <template id="webclient_offline_crm" inherit_id="web.webclient_offline">
+        <xpath expr="//button" position="before">
+            <p class="o_crm_offline_first_use">To use the CRM without a connection, open it once online on this device and choose "Use offline" in its top bar.</p>
+        </xpath>
+    </template>
+
+    <!-- Reopened offline after a restart: unlock first (ADR-005). No user data
+         here: the prepared owners come from the service worker. -->
+    <template id="offline_launch_page">
+        <t t-set="head">
+            <meta name="viewport" content="width=device-width, initial-scale=1"/>
+            <t t-call-assets="crm.assets_offline_launch" t-css="false"/>
+            <style>
+                body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Ubuntu, "Noto Sans", Arial, sans-serif;
+                       margin: 0; display: flex; align-items: center; justify-content: center; min-height: 100vh; background: #f8f9fa; color: #111827; }
+                .o_crm_offline_launch { width: min(26rem, 90vw); background: #fff; border-radius: .5rem; padding: 1.5rem; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+                .o_crm_offline_launch h1 { font-size: 1.3rem; margin-top: 0; }
+                .o_crm_offline_launch label { display: block; margin: .75rem 0 .25rem; }
+                .o_crm_offline_launch input, .o_crm_offline_launch select { width: 100%; box-sizing: border-box; padding: .5rem; font-size: 1rem; }
+                .o_crm_offline_launch button { margin-top: 1rem; width: 100%; padding: .6rem; font-size: 1.05rem; background: #714B67; color: #fff; border: 0; border-radius: .25rem; }
+                .o_crm_offline_launch button[disabled] { opacity: .6; }
+                .o_crm_offline_launch_error { color: #b91c1c; margin-top: .75rem; }
+                .o_crm_offline_launch [hidden], .o_crm_offline_launch_texts { display: none; }
+            </style>
+        </t>
+        <t t-call="web.layout" title.translate="CRM offline" head="head">
+            <form class="o_crm_offline_launch" autocomplete="off">
+                <h1>Open the CRM offline</h1>
+                <p class="o_crm_offline_launch_intro">You are offline. Enter the PIN or passphrase you chose for this device.</p>
+                <label class="o_crm_offline_launch_owner_label" for="o_crm_offline_launch_owner" hidden="">Account</label>
+                <select id="o_crm_offline_launch_owner" class="o_crm_offline_launch_owner" hidden=""/>
+                <label for="o_crm_offline_launch_pin">PIN or passphrase</label>
+                <input id="o_crm_offline_launch_pin" class="o_crm_offline_launch_pin" type="password" autocomplete="off"/>
+                <button type="submit" class="o_crm_offline_launch_submit">Unlock</button>
+                <div class="o_crm_offline_launch_error" role="alert"/>
+                <!-- messages, translated with the page -->
+                <div class="o_crm_offline_launch_texts">
+                    <span data-text="unprepared">This device has no CRM prepared for offline use. Connect to the internet, open the CRM and choose "Use offline".</span>
+                    <span data-text="wrong_pin">Wrong PIN. Attempts left before offline access is erased: </span>
+                    <span data-text="erased">Offline access was erased after too many wrong attempts. Connect to the internet and sign in to restore it; your unsynced changes are kept.</span>
+                    <span data-text="no_unlock">Offline access was removed when you logged out. Connect to the internet and sign in to restore it.</span>
+                    <span data-text="failed">The CRM could not be opened offline on this device.</span>
+                </div>
+            </form>
+        </t>
+    </template>
+</odoo>

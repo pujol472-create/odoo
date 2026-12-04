@@ -54,6 +54,39 @@ class TestNotifySecurityUpdate(MailCommon):
             subject='Security Update: Password Changed',
         )
 
+    @users('employee')
+    def test_security_update_offline_keyring(self):
+        """ Enrolling or revoking offline recovery alerts the user """
+        with self.mock_mail_gateway():
+            enrollment = self.env['res.users.offline.keyring']._enroll()
+
+        self.assertSentEmail(
+            '"YourTestCompany" <your.company@example.com>',
+            [self.env.user.email_formatted],
+            subject='Security Update: Offline Access Enabled',
+        )
+
+        with self.mock_mail_gateway():
+            enrollment.with_env(self.env)._revoke()
+
+        self.assertSentEmail(
+            '"YourTestCompany" <your.company@example.com>',
+            [self.env.user.email_formatted],
+            subject='Security Update: Offline Access Revoked',
+        )
+
+        # an enrollment without a device label still alerts
+        unnamed = self.env['res.users.offline.keyring'].sudo().create({
+            'user_id': self.env.uid, 'key_id': 'e' * 32,
+        })
+        with self.mock_mail_gateway():
+            unnamed.with_env(self.env)._revoke()
+        self.assertSentEmail(
+            '"YourTestCompany" <your.company@example.com>',
+            [self.env.user.email_formatted],
+            subject='Security Update: Offline Access Revoked',
+        )
+
     @users('admin')
     def test_security_update_recipient_lang(self):
         self.env['res.lang']._activate_lang('fr_BE')

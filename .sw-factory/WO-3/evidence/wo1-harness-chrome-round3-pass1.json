@@ -1,0 +1,517 @@
+{
+ "at": "2026-11-30T16:04:15.773Z",
+ "host": "Darwin 27.2.0",
+ "steps": {
+  "probeLifecycle": {
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+   "stages": {
+    "probe": "done",
+    "lifecycle": "done"
+   },
+   "results": [
+    {
+     "id": "P1",
+     "name": "Secure context",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "origin": "http://localhost:8765"
+     }
+    },
+    {
+     "id": "P2",
+     "name": "Required APIs present",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "subtle": true,
+      "indexedDB": true,
+      "webLocks": true,
+      "broadcastChannel": true,
+      "serviceWorker": true,
+      "storagePersist": true,
+      "webauthn": true
+     }
+    },
+    {
+     "id": "P3",
+     "name": "PBKDF2-SHA256 cost at the chosen iteration count",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "iterations": 600000,
+      "ms": 38
+     }
+    },
+    {
+     "id": "P4",
+     "name": "Non-extractable key refuses export",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "exportError": 15
+     }
+    },
+    {
+     "id": "P5",
+     "name": "Non-extractable CryptoKey stored in IndexedDB is usable after read-back",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "type": "CryptoKey"
+     }
+    },
+    {
+     "id": "P6",
+     "name": "Non-extractable CryptoKey crosses BroadcastChannel (structured clone)",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "P7",
+     "name": "Storage persistence and quota",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "persistedBefore": false,
+      "persistGranted": false,
+      "quotaMB": 10240,
+      "usageKB": 2
+     }
+    },
+    {
+     "id": "P8",
+     "name": "WebAuthn / PRF capability",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "webauthn": true,
+      "platformAuthenticator": true,
+      "clientCapabilities": {
+       "conditionalCreate": true,
+       "conditionalGet": true,
+       "extension:appid": true,
+       "extension:appidExclude": true,
+       "extension:cmtgKey": false,
+       "extension:credBlob": true,
+       "extension:credProps": true,
+       "extension:credentialProtectionPolicy": true,
+       "extension:crossDeviceFallbackUrl": false,
+       "extension:enforceCredentialProtectionPolicy": true,
+       "extension:getCredBlob": true,
+       "extension:hmacCreateSecret": true,
+       "extension:largeBlob": true,
+       "extension:minPinLength": true,
+       "extension:payment": true,
+       "extension:prf": true,
+       "hybridTransport": true,
+       "immediateGet": true,
+       "passkeyPlatformAuthenticator": true,
+       "relatedOrigins": true,
+       "signalAllAcceptedCredentials": true,
+       "signalCurrentUserDetails": true,
+       "signalUnknownCredential": true,
+       "userVerifyingPlatformAuthenticator": true
+      }
+     }
+    },
+    {
+     "id": "P9",
+     "name": "Display mode",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "standalone": false
+     }
+    },
+    {
+     "id": "P10",
+     "name": "IndexedDB accepts strict durability",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "durability": "strict"
+     }
+    },
+    {
+     "id": "L1",
+     "name": "Provision owner key (PIN + recovery wraps); DEK non-extractable",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": true,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      }
+     }
+    },
+    {
+     "id": "L2",
+     "name": "Correct PIN unlocks; data sealed under the DEK decrypts",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "L3",
+     "name": "Wrong PIN rejected and counted; correct PIN resets the counter",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "wrong_pin",
+      "after": 1,
+      "reset": 0
+     }
+    },
+    {
+     "id": "L4",
+     "name": "Owner binding: alice's wraps copied to bob's slot cannot be opened",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "pinCode": "wrong_pin",
+      "recAlice": "unwrap_failed",
+      "recBob": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L5",
+     "name": "Data binding: alice's sealed data cannot be opened as bob's",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L6",
+     "name": "Logout removes local unlock, keeps recovery wrap and sealed pending work",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": false,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      },
+      "code": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L7",
+     "name": "A different signed-in user cannot recover alice's key",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "unwrap_failed"
+     }
+    },
+    {
+     "id": "L8",
+     "name": "Same user after online sign-in recovers the key and pending work",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "L9",
+     "name": "Local unlock re-established after recovery (new PIN)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "oldPin": "wrong_pin"
+     }
+    },
+    {
+     "id": "L10",
+     "name": "Password change rotates browser_cache_secret but not the recovery secret",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "browserCacheSecretChanged": true
+     }
+    },
+    {
+     "id": "L11",
+     "name": "Recovery-epoch rotation (admin revoke) blocks server recovery; local PIN still opens offline",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "recoverCode": "unwrap_failed",
+      "pinStillWorks": true,
+      "note": "revocation needs a server-delivered signal to also drop local wraps"
+     }
+    },
+    {
+     "id": "L12",
+     "name": "PIN lockout after 10 failures erases local unlock; recovery still works",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "last": "local_unlock_erased",
+      "afterCode": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L13",
+     "name": "Concurrent wrong-PIN attempts are all counted (Web Locks serialization)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "attempts": 3
+     }
+    },
+    {
+     "id": "L14",
+     "name": "Cross-tab: logout in one context locks a peer that had unlocked",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "latencyMs": 0,
+      "relockCode": "no_local_unlock"
+     }
+    },
+    {
+     "id": "L15",
+     "name": "Schema upgrade keeps keys and wraps (no registry-hash style deletion)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": true,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      }
+     }
+    }
+   ],
+   "done": true
+  },
+  "coldprep": {
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+   "stages": {
+    "coldprep": "done"
+   },
+   "results": [
+    {
+     "id": "C1",
+     "name": "App-shell service worker installed and controlling",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "cached": [
+       "/",
+       "/harness.js",
+       "/repo/offline_keyring.js",
+       "/repo/offline_unlock_webauthn.js",
+       "/repo/offline_unlock_policy.js"
+      ]
+     }
+    },
+    {
+     "id": "C2",
+     "name": "Owner provisioned and snapshot sealed while online",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "status": {
+       "provisioned": true,
+       "pin": true,
+       "prf": false,
+       "recovery": true,
+       "recoveryKeyId": null,
+       "failedAttempts": 0
+      }
+     }
+    }
+   ],
+   "done": true
+  },
+  "prf": {
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+   "stages": {
+    "prf": "done"
+   },
+   "results": [
+    {
+     "id": "R1",
+     "name": "WebAuthn / PRF capability",
+     "pass": null,
+     "detail": {
+      "pass": null,
+      "webauthn": true,
+      "platformAuthenticator": true,
+      "clientCapabilities": {
+       "conditionalCreate": true,
+       "conditionalGet": true,
+       "extension:appid": true,
+       "extension:appidExclude": true,
+       "extension:cmtgKey": false,
+       "extension:credBlob": true,
+       "extension:credProps": true,
+       "extension:credentialProtectionPolicy": true,
+       "extension:crossDeviceFallbackUrl": false,
+       "extension:enforceCredentialProtectionPolicy": true,
+       "extension:getCredBlob": true,
+       "extension:hmacCreateSecret": true,
+       "extension:largeBlob": true,
+       "extension:minPinLength": true,
+       "extension:payment": true,
+       "extension:prf": true,
+       "hybridTransport": true,
+       "immediateGet": true,
+       "passkeyPlatformAuthenticator": true,
+       "relatedOrigins": true,
+       "signalAllAcceptedCredentials": true,
+       "signalCurrentUserDetails": true,
+       "signalUnknownCredential": true,
+       "userVerifyingPlatformAuthenticator": true
+      }
+     }
+    },
+    {
+     "id": "R2",
+     "name": "Register passkey with PRF and user verification",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "prfEnabled": true,
+      "prfAtCreate": true
+     }
+    },
+    {
+     "id": "R3",
+     "name": "PRF output is deterministic for the same credential and salt",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "length": 32,
+      "matchesCreate": true
+     }
+    },
+    {
+     "id": "R4",
+     "name": "A different salt (owner) yields a different PRF output",
+     "pass": true,
+     "detail": {
+      "pass": true
+     }
+    },
+    {
+     "id": "R5",
+     "name": "PRF unlock opens the keyring; logout removes it",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "afterLogout": "no_prf_unlock"
+     }
+    }
+   ],
+   "done": true,
+   "authenticator": "CDP virtual authenticator (ctap2.1, internal, UV, PRF)"
+  },
+  "baselineOnline": {
+   "registered": "ready",
+   "controlled": true,
+   "hasSecretInPage": true
+  },
+  "prfOffline": {
+   "serverReachable": false,
+   "sameOutput": true
+  },
+  "baselineWarmOffline": {
+   "body": "APP-SHELL",
+   "secretReinjected": true
+  },
+  "baselineColdOffline": {
+   "navigationError": null,
+   "body": "OFFLINE-PAGE",
+   "secretAvailable": false,
+   "storageScan": {
+    "bytesScanned": 476,
+    "secretsFound": []
+   }
+  },
+  "coldcheck": {
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+   "stages": {
+    "coldcheck": "done"
+   },
+   "results": [
+    {
+     "id": "C3",
+     "name": "Server unreachable (offline)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "reachable": false
+     }
+    },
+    {
+     "id": "C4",
+     "name": "Shell served by the service worker after restart",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "controller": "http://localhost:8765/sw.js"
+     }
+    },
+    {
+     "id": "C5",
+     "name": "Owner descriptor available without any session secret",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "owner": {
+       "db": "crm-test",
+       "uid": 12,
+       "name": "user-12",
+       "preparedAt": 1796054657695
+      }
+     }
+    },
+    {
+     "id": "C6",
+     "name": "Locked until the configured PIN is entered (wrong PIN rejected)",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "code": "wrong_pin"
+     }
+    },
+    {
+     "id": "C7",
+     "name": "Correct PIN unlocks offline and the cached pipeline decrypts",
+     "pass": true,
+     "detail": {
+      "pass": true,
+      "leads": [
+       "Acme renewal",
+       "Globex pilot"
+      ]
+     }
+    }
+   ],
+   "done": true
+  },
+  "coldStorageScan": {
+   "bytesScanned": 86754,
+   "secretsFound": []
+  }
+ },
+ "browser": "Chrome/156.0.8078.80"
+}

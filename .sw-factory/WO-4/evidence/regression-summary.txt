@@ -1,0 +1,6 @@
+WO-4 regression, 2026-11-30, Odoo 20.0, DB wo4_test (crm, mail, web + WO-15)
+Full /crm suite (run before the final enrollment share-lock + flush change, which only touches _acquire):
+odoo.tests.result: 0 failed, 0 error(s) of 156 tests when loading database 'wo4_test'
+
+Final WO-4 suites (TestCrmOfflineReceipt, TestCrmOfflineReceiptTransactions):
+odoo.tests.result: 0 failed, 0 error(s) of 19 tests when loading database 'wo4_test'

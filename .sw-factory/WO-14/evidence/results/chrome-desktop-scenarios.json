@@ -1,0 +1,1011 @@
+{
+ "target": "desktop Chrome, macOS (headless, DevTools protocol)",
+ "db": "wo14_e2e",
+ "checks": [
+  {
+   "journey": "J1",
+   "id": "install-criteria",
+   "acs": [
+    "AC-OFF-001.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "manifest": "http://127.0.0.1:8075/web/manifest.webmanifest",
+    "installabilityErrors": [],
+    "note": "Chrome's own install check; adding to a phone home screen is a device run"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "first-use-offer",
+   "acs": [
+    "AC-OFF-001.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "mode": "setup",
+    "label": "Use offline"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "offline-first-use-page",
+   "acs": [
+    "AC-OFF-001.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "body": [
+     "You are offline",
+     "Check your network connection and come back here. Odoo will load as soon as you're back online.",
+     "To use the CRM without a connection, open it once online on this device and choose \"Use offline\" in its top bar.",
+     "Check again"
+    ],
+    "unlockPage": 0
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "setup",
+   "acs": [
+    "AC-OFF-001.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "notices": [
+     "CRM is available offline on this device. Keep your PIN: it opens the CRM offline."
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "prepared",
+   "acs": [
+    "AC-OFF-001.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "owners": [
+     "Rita Rep"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "unlock-before-data",
+   "acs": [
+    "AC-OFF-001.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "title": "Open the CRM offline",
+    "owners": [
+     "Rita Rep (wo14_e2e)"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "storage-scan-locked",
+   "acs": [
+    "ADR-005"
+   ],
+   "result": "pass",
+   "evidence": {
+    "bytesScanned": 983303,
+    "secretsFound": []
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "wrong-pin",
+   "acs": [
+    "AC-OFF-001.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "message": "Wrong PIN. Attempts left before offline access is erased: 9"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "offline-pipeline",
+   "acs": [
+    "AC-OFF-001.2",
+    "AC-OFF-002.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "online": [
+     {
+      "stage": "New",
+      "cards": 80,
+      "loadMore": true
+     },
+     {
+      "stage": "Qualified",
+      "cards": 5,
+      "loadMore": false
+     },
+     {
+      "stage": "Proposition",
+      "cards": 0,
+      "loadMore": false
+     },
+     {
+      "stage": "Won",
+      "cards": 0,
+      "loadMore": false
+     }
+    ],
+    "offline": [
+     {
+      "stage": "New",
+      "cards": 80,
+      "loadMore": true
+     },
+     {
+      "stage": "Qualified",
+      "cards": 5,
+      "loadMore": false
+     },
+     {
+      "stage": "Proposition",
+      "cards": 0,
+      "loadMore": false
+     },
+     {
+      "stage": "Won",
+      "cards": 0,
+      "loadMore": false
+     }
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "stale-indicator",
+   "acs": [
+    "AC-OFF-002.4",
+    "AC-OFF-002.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "text": "CRM offline copy, saved 5 seconds ago\n· reconnect for more",
+    "tooltip": "This may not reflect the latest changes on the server. More records or older history need a connection."
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "pipeline-more-needs-connection",
+   "acs": [
+    "AC-OFF-002.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "loadMore": {
+     "text": "Load more... (10 remaining)",
+     "disabled": true,
+     "unavailable": true
+    },
+    "indicator": "CRM offline copy, saved 5 seconds ago\n· reconnect for more"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "unseen-lead",
+   "acs": [
+    "AC-OFF-002.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "notice": "This lead hasn't been opened on this device, so it isn't available offline.",
+    "stillOnPipeline": true,
+    "errorDialog": 0
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "viewed-lead",
+   "acs": [
+    "AC-OFF-002.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "revenue": "10,000.00",
+    "stage": "Qualified\n1m",
+    "description": "Met the buyer at the fair.",
+    "notes": [
+     "Asked for a demo next month.",
+     "Sent the brochure.",
+     "First call: interested in 50 seats.",
+     "Earlier note 39",
+     "Earlier note 38"
+    ],
+    "messages": 30,
+    "activities": [
+     "Due in 16 days:Call back about the demofor Rita Rep"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "history-more-needs-connection",
+   "acs": [
+    "AC-OFF-002.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "loadOlder": {
+     "disabled": true,
+     "unavailable": true
+    },
+    "indicator": "CRM offline copy, saved 23 seconds ago\n· reconnect for more"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "server-only-unavailable",
+   "acs": [
+    "AC-OFF-006.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "create": true,
+    "limited": "Offline: limited editing",
+    "won": true,
+    "emailTooltip": "Changing this needs a connection.",
+    "unavailableMenu": [
+     "Edit Properties",
+     "Duplicate",
+     "Archive",
+     "Mark Lost",
+     "Send email",
+     "Send SMS",
+     "Enrich"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "server-only-explained",
+   "acs": [
+    "AC-OFF-006.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "readOnlyFieldTooltip": "Changing this needs a connection.",
+    "disabledWonButtonHint": null
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "edit-pending",
+   "acs": [
+    "AC-OFF-003.1",
+    "AC-OFF-003.3",
+    "AC-OFF-003.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "badge": "Pending sync",
+    "saveIndicator": ""
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "stage-pending",
+   "acs": [
+    "AC-OFF-003.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "current": "Proposition"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "note-pending",
+   "acs": [
+    "AC-OFF-003.1",
+    "AC-OFF-003.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "badge": "Pending sync"
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "local-validation",
+   "acs": [
+    "AC-OFF-003.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "error": "Enter a valid due date."
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "activity-schedule-edit-complete",
+   "acs": [
+    "AC-OFF-003.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "activities": 0,
+    "messages": [
+     "Rita Rep Pending sync Call done",
+     "Rita Rep Pending sync Call done",
+     "Rita Rep Pending sync WO14 offline note after the meeting",
+     "Rita Rep 1:45 PM Asked for a demo next month."
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "pending-survive-kill",
+   "acs": [
+    "AC-OFF-003.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "before": 12,
+    "after": 12,
+    "operations": [
+     "lead_write",
+     "note_post",
+     "lead_write",
+     "activity_schedule",
+     "activity_write",
+     "activity_done",
+     "activity_done",
+     "lead_write",
+     "lead_write",
+     "activity_schedule",
+     "activity_write",
+     "lead_write"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "storage-scan-unlocked",
+   "acs": [
+    "ADR-005"
+   ],
+   "result": "pass",
+   "evidence": {
+    "bytesScanned": 998678,
+    "secretsFound": []
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "synced-automatically",
+   "acs": [
+    "AC-OFF-004.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "lead": {
+     "id": 2209,
+     "expected_revenue": 12000,
+     "stage_id": [
+      3,
+      "Proposition"
+     ],
+     "activity_ids": []
+    },
+    "status": {
+     "state": "idle",
+     "counts": {
+      "pending": 0,
+      "blocked": 1,
+      "conflict": 1,
+      "failed": 3
+     },
+     "notices": [],
+     "synced": 11
+    }
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "applied-in-order",
+   "acs": [
+    "AC-OFF-004.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "receipts": [
+     "1:applied",
+     "2:applied",
+     "3:applied",
+     "4:applied",
+     "5:applied",
+     "6:applied",
+     "7:applied",
+     "8:conflict",
+     "9:missing",
+     "10:missing",
+     "12:denied"
+    ],
+    "notSentWhileBlocked": 1
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "notes-and-activities-on-server",
+   "acs": [
+    "AC-OFF-004.2",
+    "AC-OFF-004.6"
+   ],
+   "result": "pass",
+   "evidence": {
+    "recent": [
+     "Call back about the demo",
+     "WO14 send the revised quote",
+     "Qualified →  Proposition   (Stage)",
+     "WO14 offline note after the meeting",
+     "$&nbsp;10,000.00 →  $&nbsp;12,000.00   (Expected Revenue)",
+     "Asked for a demo next month."
+    ],
+    "openActivities": []
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "conflict-not-overwritten",
+   "acs": [
+    "AC-OFF-008.1",
+    "AC-OFF-008.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "id": 2211,
+    "expected_revenue": 33000
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "denied-not-applied",
+   "acs": [
+    "AC-OFF-005.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "id": 2213,
+    "expected_revenue": 50000,
+    "user_id": [
+     6,
+     "Ray Rep"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "dependent-of-blocked-waits",
+   "acs": [
+    "AC-OFF-004.6"
+   ],
+   "result": "pass",
+   "evidence": {
+    "umbrellaChain": [
+     "activity_schedule failed",
+     "activity_write blocked"
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "review-notified",
+   "acs": [
+    "AC-OFF-005.1",
+    "AC-OFF-005.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "notice": "Offline changes need your review: 4.\nReview",
+    "systray": {
+     "mode": "review",
+     "label": "4 to review"
+    }
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "conflict-review-values",
+   "acs": [
+    "AC-OFF-008.2",
+    "AC-OFF-008.6"
+   ],
+   "result": "pass",
+   "evidence": {
+    "kind": "conflict",
+    "title": "Edit of “WO14 Initech conflict”",
+    "reason": "Someone changed this on the server after you viewed it.",
+    "values": [
+     {
+      "field": "expected_revenue",
+      "viewed": "30,000.00",
+      "server": "33,000.00",
+      "yours": "31,000.00"
+     }
+    ]
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "failures-kept-with-reason",
+   "acs": [
+    "AC-OFF-005.1",
+    "AC-OFF-005.2",
+    "AC-OFF-005.4",
+    "AC-OFF-005.5"
+   ],
+   "result": "pass",
+   "evidence": [
+    {
+     "kind": "failed",
+     "title": "Edit of “WO14 Umbrella deleted”",
+     "reason": "The lead was deleted on the server.",
+     "values": []
+    },
+    {
+     "kind": "failed",
+     "title": "Activity scheduled on “WO14 Umbrella deleted”",
+     "reason": "The lead was deleted on the server.",
+     "values": []
+    },
+    {
+     "kind": "failed",
+     "title": "Edit of a lead",
+     "reason": "You no longer have access to this lead.",
+     "values": []
+    }
+   ]
+  },
+  {
+   "journey": "J1",
+   "id": "lost-access-copy-removed",
+   "acs": [
+    "AC-OFF-007.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "reassignedCached": false,
+    "deletedCached": false,
+    "viewedCached": true,
+    "cachedCount": 83
+   }
+  },
+  {
+   "journey": "J1",
+   "id": "server-only-back",
+   "acs": [
+    "AC-OFF-006.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "newEnabled": true,
+    "indicator": 0
+   }
+  },
+  {
+   "journey": "J2",
+   "id": "login-expired-asks-sign-in",
+   "acs": [
+    "AC-OFF-005.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "status": "paused_auth",
+    "systray": {
+     "mode": "sign_in",
+     "label": "Sign in to sync"
+    },
+    "notice": "Your session has expired. Sign in to sync your pending offline changes.\nSign in"
+   }
+  },
+  {
+   "journey": "J2",
+   "id": "resumed-after-sign-in",
+   "acs": [
+    "AC-OFF-005.3"
+   ],
+   "result": "pass",
+   "evidence": {
+    "status": {
+     "state": "idle",
+     "counts": {
+      "pending": 0,
+      "blocked": 0,
+      "conflict": 1,
+      "failed": 0
+     },
+     "notices": [],
+     "synced": 1
+    },
+    "landedOn": "/odoo/crm/2209"
+   }
+  },
+  {
+   "journey": "J2",
+   "id": "lost-reply-applied-once",
+   "acs": [
+    "AC-OFF-004.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "replayRequests": 2,
+    "notesOnServer": 1,
+    "status": {
+     "state": "idle",
+     "counts": {
+      "pending": 0,
+      "blocked": 0,
+      "conflict": 1,
+      "failed": 0
+     },
+     "notices": [],
+     "synced": 1
+    }
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "cross-tab-logout",
+   "acs": [
+    "AC-OFF-007.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "otherTabBefore": "unlocked",
+    "otherTabAfter": "recover",
+    "storeLocked": true,
+    "sync": "detached",
+    "systray": "1 to review"
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "switch-user-sees-nothing",
+   "acs": [
+    "AC-OFF-007.1",
+    "AC-OFF-007.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "state": "setup",
+    "cards": [
+     "WO14 Wayne of rep2",
+     "WO14 Stark reassigned"
+    ],
+    "rep1Visible": false
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "other-user-pending-unreadable",
+   "acs": [
+    "AC-OFF-007.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "rep2Commands": []
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "switch-user-offline",
+   "acs": [
+    "AC-OFF-007.2"
+   ],
+   "result": "pass",
+   "evidence": {
+    "preparedOwners": [
+     "Ray Rep"
+    ],
+    "unlockPageOwners": [
+     "Ray Rep (wo14_e2e)"
+    ],
+    "cards": [
+     "WO14 Wayne of rep2",
+     "WO14 Stark reassigned"
+    ],
+    "rep1Visible": false
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "storage-scan-rep2",
+   "acs": [
+    "ADR-005"
+   ],
+   "result": "pass",
+   "evidence": {
+    "bytesScanned": 953555,
+    "secretsFound": []
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "same-user-recovers-work",
+   "acs": [
+    "AC-OFF-007.6"
+   ],
+   "result": "pass",
+   "evidence": {
+    "systray": {
+     "mode": "recover",
+     "label": "Restore offline"
+    },
+    "status": {
+     "state": "idle",
+     "counts": {
+      "pending": 0,
+      "blocked": 0,
+      "conflict": 1,
+      "failed": 0
+     },
+     "notices": [],
+     "synced": 0
+    }
+   }
+  },
+  {
+   "journey": "J3",
+   "id": "conflict-replaced-all-saved",
+   "acs": [
+    "AC-OFF-008.6",
+    "AC-OFF-004.5"
+   ],
+   "result": "pass",
+   "evidence": {
+    "lead": {
+     "id": 2211,
+     "expected_revenue": 32000
+    },
+    "notice": "All your offline changes are saved."
+   }
+  },
+  {
+   "journey": "J4",
+   "id": "pending-survives-upgrade",
+   "acs": [
+    "AC-OFF-003.4",
+    "AC-OFF-004.1"
+   ],
+   "result": "pass",
+   "evidence": {
+    "askedToSignIn": true,
+    "systray": {
+     "mode": "unlock",
+     "label": "Unlock offline"
+    },
+    "status": {
+     "state": "idle",
+     "counts": {
+      "pending": 0,
+      "blocked": 0,
+      "conflict": 0,
+      "failed": 0
+     },
+     "notices": [],
+     "synced": 1
+    },
+    "registryHashChanged": true
+   }
+  },
+  {
+   "journey": "J4",
+   "id": "offline-launch-after-upgrade",
+   "acs": [
+    "AC-OFF-001.2",
+    "AC-OFF-001.4"
+   ],
+   "result": "pass",
+   "evidence": {
+    "owners": [
+     "Rita Rep"
+    ],
+    "reopened": true
+   }
+  },
+  {
+   "journey": "J5",
+   "id": "quota-failure-identified",
+   "acs": [
+    "AC-OFF-003.8"
+   ],
+   "result": "not run",
+   "evidence": {
+    "reason": "the DevTools quota override has no effect in this Chrome; covered by the LocalSaveError tests of WO-3, WO-8 and WO-9",
+    "reportedQuotaAfterOverride": 10752338763
+   }
+  },
+  {
+   "journey": "J5",
+   "id": "site-data-deletion-limit",
+   "acs": [
+    "documented limit"
+   ],
+   "result": "pass",
+   "evidence": {
+    "note": "deleting site data drops unsynced changes and the offline unlock; nothing is recoverable from this device",
+    "offlineAfterClear": {
+     "url": "chrome-error://chromewebdata/",
+     "unlockPage": false,
+     "text": [
+      "This site can’t be reached",
+      "127.0.0.1 refused to connect.",
+      "Try:",
+      "Checking the connection"
+     ]
+    },
+    "systrayAfterSignIn": {
+     "mode": "setup",
+     "label": "Use offline"
+    },
+    "serverRevenue": 12000,
+    "enrollments": [
+     {
+      "id": 24,
+      "name": "Chrome on Macos",
+      "state": "active"
+     }
+    ]
+   }
+  }
+ ],
+ "observations": {
+  "J1": {
+   "install": {
+    "manifestUrl": "http://127.0.0.1:8075/web/manifest.webmanifest",
+    "manifestErrors": [],
+    "installabilityErrors": []
+   },
+   "onlinePipeline": [
+    {
+     "stage": "New",
+     "cards": 80,
+     "loadMore": true
+    },
+    {
+     "stage": "Qualified",
+     "cards": 5,
+     "loadMore": false
+    },
+    {
+     "stage": "Proposition",
+     "cards": 0,
+     "loadMore": false
+    },
+    {
+     "stage": "Won",
+     "cards": 0,
+     "loadMore": false
+    }
+   ],
+   "emptyColumnOffline": {
+    "stage": "Proposition",
+    "cards": 0,
+    "loadMore": false
+   },
+   "pendingOffline": [
+    "lead_write pending",
+    "note_post pending",
+    "lead_write pending",
+    "activity_schedule pending",
+    "activity_write pending",
+    "activity_done pending",
+    "activity_done pending",
+    "lead_write pending",
+    "lead_write pending",
+    "activity_schedule pending",
+    "activity_write pending",
+    "lead_write pending"
+   ],
+   "statusAfterReconnect": {
+    "state": "idle",
+    "counts": {
+     "pending": 0,
+     "blocked": 1,
+     "conflict": 1,
+     "failed": 3
+    },
+    "notices": [],
+    "synced": 11
+   },
+   "reviewItems": [
+    "conflict: Edit of “WO14 Initech conflict” — Someone changed this on the server after you viewed it.",
+    "failed: Edit of “WO14 Umbrella deleted” — The lead was deleted on the server.",
+    "failed: Activity scheduled on “WO14 Umbrella deleted” — The lead was deleted on the server.",
+    "blocked: Activity edited on “WO14 Umbrella deleted” — Waiting until “Activity scheduled on “WO14 Umbrella deleted”” is reviewed.",
+    "failed: Edit of a lead — You no longer have access to this lead."
+   ],
+   "afterDismiss": {
+    "items": [
+     "conflict: Edit of “WO14 Initech conflict”"
+    ],
+    "commands": [
+     "lead_write conflict"
+    ]
+   },
+   "afterReconnectSystray": {
+    "mode": "review",
+    "label": "1 to review"
+   }
+  },
+  "J5": {
+   "pendingBeforeClear": [
+    "lead_write pending {\"expected_revenue\":12600}"
+   ],
+   "siteDataDeleted": {
+    "offlineAfterClear": {
+     "url": "chrome-error://chromewebdata/",
+     "unlockPage": false,
+     "text": [
+      "This site can’t be reached",
+      "127.0.0.1 refused to connect.",
+      "Try:",
+      "Checking the connection"
+     ]
+    },
+    "systrayAfterSignIn": {
+     "mode": "setup",
+     "label": "Use offline"
+    },
+    "serverRevenue": 12000,
+    "enrollments": [
+     {
+      "id": 24,
+      "name": "Chrome on Macos",
+      "state": "active"
+     }
+    ]
+   }
+  }
+ },
+ "fixtures": {
+  "rep1": 5,
+  "rep2": 6,
+  "stages": [
+   1,
+   2,
+   3
+  ],
+  "stage_names": [
+   "New",
+   "Qualified",
+   "Proposition"
+  ],
+  "call": 2,
+  "todo": 4,
+  "viewed": 2209,
+  "unseen": 2210,
+  "conflict": 2211,
+  "deleted": 2212,
+  "reassigned": 2213,
+  "bulk": 90,
+  "rep2_lead": 2304
+ },
+ "browserVersion": "Chrome/156.0.8078.80",
+ "startedAt": "2026-12-04T18:46:00.631Z",
+ "finishedAt": "2026-12-04T18:48:35.568Z",
+ "markersScanned": [
+  "pin1",
+  "pin1_new",
+  "pin2",
+  "browser_cache_secret_rep1",
+  "recovery_secret_4",
+  "browser_cache_secret_rep2"
+ ],
+ "summary": {
+  "pass": 47,
+  "fail": 0,
+  "not run": 1
+ }
+}

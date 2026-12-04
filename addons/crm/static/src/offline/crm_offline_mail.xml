@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!-- Lead chatter controls that work offline; "Send message", attachments and the
+         complete-and-schedule-next wizard stay disabled. -->
+    <t t-name="crm.Chatter.Offline" t-inherit="mail.Chatter" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('o-mail-Chatter-logNote')]" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+        <xpath expr="//button[hasclass('o-mail-Chatter-activity')]" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+    </t>
+
+    <t t-name="crm.Composer.sendButton.Offline" t-inherit="mail.Composer.sendButton" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('o-mail-Composer-send')]" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+    </t>
+
+    <t t-name="crm.Activity.Offline" t-inherit="mail.Activity" t-inherit-mode="extension">
+        <xpath expr="//button[hasclass('o-mail-Activity-markDone')]" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+        <xpath expr="//button[hasclass('o-mail-Activity-edit')]" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+    </t>
+
+    <t t-name="crm.ActivityMarkAsDone.Offline" t-inherit="mail.ActivityMarkAsDone" t-inherit-mode="extension">
+        <xpath expr="//button[@aria-label='Done']" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+        <xpath expr="//button[@t-on-click='this.close']" position="attributes">
+            <attribute name="t-att-data-available-offline">this.crmOfflineAvailable and '1'</attribute>
+        </xpath>
+    </t>
+
+    <t t-name="crm.Message.pendingStatus.Offline" t-inherit="mail.Message.pendingStatus" t-inherit-mode="extension">
+        <xpath expr="//span[hasclass('o-mail-Message-pendingProgress')]" position="attributes">
+            <attribute name="t-else"/>
+            <attribute name="t-elif">!this.crmOfflinePendingSync</attribute>
+        </xpath>
+        <xpath expr="//span[hasclass('o-mail-Message-pendingProgress')]" position="after">
+            <span t-else="" class="o_crm_offline_pending_sync badge text-bg-warning ms-1"
+                data-tooltip="Saved on this device. It will be checked by the server when you are back online.">Pending sync</span>
+        </xpath>
+    </t>
+
+    <t t-name="crm.Activity.OfflinePending" t-inherit="mail.Activity" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o-mail-Activity-info')]" position="inside">
+            <span t-if="this.crmOfflinePendingSync" class="o_crm_offline_pending_sync badge text-bg-warning ms-1"
+                data-tooltip="Saved on this device. It will be checked by the server when you are back online.">Pending sync</span>
+        </xpath>
+    </t>
+</templates>

@@ -59,6 +59,7 @@
         'views/crm_menu_views.xml',
         'views/crm_helper_templates.xml',
         'views/crm_lead_templates.xml',
+        'views/crm_offline_templates.xml',
         'security/ir.access.csv',
     ],
     'demo': [
@@ -79,8 +80,24 @@
         "portal.assets_chatter_helpers": [
             "crm/static/src/core/common/**/*",
         ],
+        # the page that unlocks the CRM offline after a restart (WO-11)
+        'crm.assets_offline_launch': [
+            'web/static/src/module_loader.js',
+            'web/static/src/core/utils/concurrency.js',
+            'web/static/src/core/utils/objects.js',
+            'web/static/src/core/utils/strings.js',
+            'web/static/src/core/utils/indexed_db.js',
+            'web/static/src/core/crypto.js',
+            'web/static/src/core/offline/offline_unlock_policy.js',
+            'web/static/src/core/offline/offline_keyring.js',
+            'web/static/src/core/offline/protected_store.js',
+            'crm/static/src/offline/crm_offline_store.js',
+            'crm/static/src/offline/crm_offline_snapshots.js',
+            'crm/static/src/offline/launch_page/**/*',
+        ],
         'web.assets_backend': [
             'crm/static/src/**',
+            ('remove', 'crm/static/src/offline/launch_page/**'),
             ('remove', 'crm/static/src/views/crm_activity/**'),
             ('remove', 'crm/static/src/views/crm_graph/**'),
             ('remove', 'crm/static/src/views/crm_pivot/**'),
@@ -101,7 +118,8 @@
             'crm/static/tests/mock_server/**/*',
             'crm/static/tests/crm_test_helpers.js',
             'crm/static/tests/**/*.test.js',
-            'crm/static/tests/crm_mock_server.js'
+            'crm/static/tests/crm_mock_server.js',
+            'crm/static/src/offline/launch_page/crm_offline_launch_page.js',
         ],
     },
     'author': 'Odoo S.A.',

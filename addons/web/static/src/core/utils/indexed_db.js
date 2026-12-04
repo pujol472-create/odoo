@@ -17,9 +17,27 @@ function formatStorageSize(size) {
 }
 
 export class IndexedDB {
-    constructor(name, version) {
+    /**
+     * @param {string} name
+     * @param {string|number} version by default, a version change deletes the
+     *  whole database (cache semantics)
+     * @param {Object} [options]
+     * @param {boolean} [options.strict=false] durable-data semantics: writes use
+     *  strict durability (acknowledged once flushed) and failures to open the
+     *  database reject instead of being ignored
+     * @param {Object<number, (helpers: Object) => Promise<void>>} [options.migrations]
+     *  migration steps keyed by integer version; when given, a version upgrade
+     *  runs the steps after the stored version instead of deleting the
+     *  database. A stored version newer than `version` is left untouched.
+     *  Steps run in their own transactions and the version is recorded last,
+     *  so a step interrupted by a closed tab runs again: steps must be
+     *  idempotent.
+     */
+    constructor(name, version, { strict = false, migrations = null } = {}) {
         this.name = name;
         this._tables = new Set([VERSION_TABLE]);
+        this._strict = strict;
+        this._migrations = migrations;
         this.mutex = new Mutex();
         this.mutex.exec(() => this._checkVersion(version));
     }
@@ -127,7 +145,8 @@ export class IndexedDB {
      * Delete data from the given table
      *
      * @param {string} table
-     * @param {string} key
+     * @param {string|IDBKeyRange} key a key, or a range of keys deleted in one
+     *  transaction
      * @returns {Promise}
      */
     async delete(table, key) {
@@ -185,7 +204,61 @@ export class IndexedDB {
         });
     }
 
+    get _durability() {
+        // Relaxed durability improves the write performances of caches; durable
+        // data must only be acknowledged once flushed.
+        // https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction/durability
+        return this._strict ? "strict" : "relaxed";
+    }
+
+    /**
+     * Read/write helpers given to migration steps. They run inside the version
+     * check, i.e. before any queued public call.
+     */
+    _migrationHelpers() {
+        const run = (table, fn) => {
+            this._tables.add(table);
+            return this._execute((db) => db && fn(db));
+        };
+        return {
+            getAllEntries: (table) => run(table, (db) => this._getAllEntries(db, table)),
+            write: (table, items) => run(table, (db) => this._write(db, table, items)),
+            delete: (table, key) => run(table, (db) => this._delete(db, table, key)),
+        };
+    }
+
+    async _migrate(currentVersion, version) {
+        if (currentVersion > version) {
+            console.warn(
+                `IndexedDB "${this.name}": stored schema ${currentVersion} > ${version}, data kept.`
+            );
+            return;
+        }
+        const helpers = this._migrationHelpers();
+        for (let step = currentVersion + 1; step <= version; step++) {
+            await this._migrations[step]?.(helpers);
+        }
+        await this._execute(
+            (db) => db && this._write(db, VERSION_TABLE, [{ key: VERSION_KEY, value: version }])
+        );
+    }
+
     async _checkVersion(version) {
+        if (this._migrations) {
+            const currentVersion = await this._execute(
+                (db) => db && this._read(db, VERSION_TABLE, [VERSION_KEY]).then((r) => r?.[0].value)
+            );
+            if (!currentVersion) {
+                return this._execute(
+                    (db) =>
+                        db && this._write(db, VERSION_TABLE, [{ key: VERSION_KEY, value: version }])
+                );
+            }
+            if (currentVersion !== version) {
+                return this._migrate(currentVersion, version);
+            }
+            return;
+        }
         return new Promise((resolve) => {
             this._execute(async (db) => {
                 if (db) {
@@ -256,6 +329,9 @@ export class IndexedDB {
             };
             request.onerror = (event) => {
                 console.error(`IndexedDB error: ${event.target.error?.message}`);
+                if (this._strict) {
+                    return reject(event.target.error || new Error("IndexedDB open failed"));
+                }
                 Promise.resolve(callback()).then(resolve);
             };
         });
@@ -267,7 +343,9 @@ export class IndexedDB {
             // Relaxed durability improves the write performances
             // https://nolanlawson.com/2021/08/22/speeding-up-indexeddb-reads-and-writes/
             // https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction/durability
-            const transaction = db.transaction(table, "readwrite", { durability: "relaxed" });
+            const transaction = db.transaction(table, "readwrite", {
+                durability: this._durability,
+            });
             const store = transaction.objectStore(table);
 
             for (const item of items) {
@@ -286,7 +364,11 @@ export class IndexedDB {
 
     async _delete(db, table, key) {
         return new Promise((resolve, reject) => {
-            const transaction = db.transaction(table, "readwrite");
+            const transaction = db.transaction(
+                table,
+                "readwrite",
+                this._strict ? { durability: "strict" } : undefined
+            );
             transaction.objectStore(table).delete(key);
             transaction.onerror = (ev) => reject(ev.target.error);
             transaction.onabort = (ev) => reject(ev.target.error);
@@ -325,7 +407,7 @@ export class IndexedDB {
             // https://nolanlawson.com/2021/08/22/speeding-up-indexeddb-reads-and-writes/
             // https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction/durability
             const transaction = db.transaction(tablesToInvalidate, "readwrite", {
-                durability: "relaxed",
+                durability: this._durability,
             });
             const proms = tablesToInvalidate.map(
                 (table) =>

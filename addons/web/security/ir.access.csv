@@ -2,3 +2,5 @@ id,name,model_id,group_id/id,operation,domain
 access_base_document_layout,access.base.document.layout,base.document.layout,base.group_system,cru,
 res_users_settings_embedded_action_rule_user,res.users.settings.embedded.action: access their own entries,res.users.settings.embedded.action,base.group_user,crud,"[('user_setting_id.user_id', '=', user.id)]"
 res_users_settings_embedded_action_rule_admin,Administrators can access all User Settings embedded actions,res.users.settings.embedded.action,base.group_system,crud,
+res_users_offline_keyring_user,Users can read their own offline recovery enrollments,res.users.offline.keyring,base.group_user,r,"[('user_id', '=', user.id)]"
+res_users_offline_keyring_admin,Administrators can read offline recovery enrollments to revoke them,res.users.offline.keyring,base.group_system,r,

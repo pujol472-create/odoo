@@ -1,0 +1,756 @@
+2026-11-30 16:28:51,991 39549 INFO ? odoo: Odoo version 20.0
+2026-11-30 16:28:51,991 39549 INFO ? odoo: addons paths: _NamespacePath(['~/dev/odoo/odoo/addons', '~/Library/Application Support/Odoo/addons/20.0', '~/dev/odoo/addons'])
+2026-11-30 16:28:51,991 39549 INFO ? odoo: database: odoo@localhost:5433
+2026-11-30 16:28:52,351 39549 INFO ? odoo.service.server: HTTP service running on 127.0.0.1:8069
+2026-11-30 16:28:52,358 39549 INFO wo15_test odoo.tests.common: Importing test framework
+2026-11-30 16:28:52,368 39549 INFO wo15_test odoo.modules.loading: loading 1 modules...
+2026-11-30 16:28:52,369 39549 INFO wo15_test odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-30 16:28:52,379 39549 INFO wo15_test odoo.tools.version_tag_reset: Detected tp_versions_used at offset 410, reset enabled
+2026-11-30 16:28:52,379 39549 INFO wo15_test odoo.modules.loading: updating modules list
+2026-11-30 16:28:52,380 39549 INFO wo15_test odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a
+2026-11-30 16:28:52,628 39549 INFO wo15_test odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Discuss', 'Web'] to user __system__ #1 via n/a
+2026-11-30 16:28:52,629 39549 INFO wo15_test odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Discuss', 'Web'] to user __system__ #1 via n/a
+2026-11-30 16:28:52,749 39549 INFO wo15_test odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a
+2026-11-30 16:28:52,799 39549 INFO wo15_test odoo.modules.loading: loading 50 modules...
+2026-11-30 16:28:52,804 39549 INFO wo15_test odoo.modules.loading: Loading module web (4/50)
+2026-11-30 16:28:52,815 39549 INFO wo15_test odoo.registry: module web: creating or updating database tables
+2026-11-30 16:28:52,966 39549 INFO wo15_test odoo.modules.loading: loading web/views/webclient_templates.xml
+2026-11-30 16:28:52,998 39549 INFO wo15_test odoo.modules.loading: loading web/views/report_templates.xml
+2026-11-30 16:28:53,049 39549 INFO wo15_test odoo.modules.loading: loading web/views/base_document_layout_views.xml
+2026-11-30 16:28:53,058 39549 INFO wo15_test odoo.modules.loading: loading web/views/partner_view.xml
+2026-11-30 16:28:53,062 39549 INFO wo15_test odoo.modules.loading: loading web/views/speedscope_template.xml
+2026-11-30 16:28:53,064 39549 INFO wo15_test odoo.modules.loading: loading web/views/memory_template.xml
+2026-11-30 16:28:53,066 39549 INFO wo15_test odoo.modules.loading: loading web/views/speedscope_config_wizard.xml
+2026-11-30 16:28:53,069 39549 INFO wo15_test odoo.modules.loading: loading web/views/neutralize_views.xml
+2026-11-30 16:28:53,074 39549 INFO wo15_test odoo.modules.loading: loading web/views/ir_ui_view_views.xml
+2026-11-30 16:28:53,078 39549 INFO wo15_test odoo.modules.loading: loading web/views/res_users_views.xml
+2026-11-30 16:28:53,094 39549 INFO wo15_test odoo.modules.loading: loading web/data/ir_attachment.xml
+2026-11-30 16:28:53,095 39549 INFO wo15_test odoo.modules.loading: loading web/data/report_layout.xml
+2026-11-30 16:28:53,108 39549 INFO wo15_test odoo.modules.loading: loading web/security/ir.access.csv
+2026-11-30 16:28:53,146 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,173 39549 INFO wo15_test odoo.modules.loading: Module web loaded in 0.37s, 1700 queries (+1700 other)
+2026-11-30 16:28:53,173 39549 INFO wo15_test odoo.modules.loading: Loading module api_doc (5/50)
+2026-11-30 16:28:53,177 39549 INFO wo15_test odoo.registry: module api_doc: creating or updating database tables
+2026-11-30 16:28:53,184 39549 INFO wo15_test odoo.modules.loading: loading api_doc/security/res_groups.xml
+2026-11-30 16:28:53,199 39549 INFO wo15_test odoo.modules.loading: loading api_doc/views/docclient.xml
+2026-11-30 16:28:53,204 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,206 39549 INFO wo15_test odoo.modules.loading: Module api_doc loaded in 0.03s, 103 queries (+103 other)
+2026-11-30 16:28:53,206 39549 INFO wo15_test odoo.modules.loading: Loading module auth_totp (6/50)
+2026-11-30 16:28:53,218 39549 INFO wo15_test odoo.registry: module auth_totp: creating or updating database tables
+2026-11-30 16:28:53,230 39549 INFO wo15_test odoo.modules.loading: loading auth_totp/data/ir_action_data.xml
+2026-11-30 16:28:53,234 39549 INFO wo15_test odoo.modules.loading: loading auth_totp/views/res_users_views.xml
+2026-11-30 16:28:53,255 39549 INFO wo15_test odoo.modules.loading: loading auth_totp/views/templates.xml
+2026-11-30 16:28:53,258 39549 INFO wo15_test odoo.modules.loading: loading auth_totp/wizard/auth_totp_wizard_views.xml
+2026-11-30 16:28:53,261 39549 INFO wo15_test odoo.modules.loading: loading auth_totp/security/ir.access.csv
+2026-11-30 16:28:53,274 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,277 39549 INFO wo15_test odoo.modules.loading: Module auth_totp loaded in 0.07s, 228 queries (+228 other)
+2026-11-30 16:28:53,277 39549 INFO wo15_test odoo.modules.loading: Loading module base_address_extended (7/50)
+2026-11-30 16:28:53,282 39549 INFO wo15_test odoo.registry: module base_address_extended: creating or updating database tables
+2026-11-30 16:28:53,300 39549 INFO wo15_test odoo.modules.loading: loading base_address_extended/views/res_city_view.xml
+2026-11-30 16:28:53,312 39549 INFO wo15_test odoo.modules.loading: loading base_address_extended/views/res_country_view.xml
+2026-11-30 16:28:53,317 39549 INFO wo15_test odoo.modules.loading: loading base_address_extended/views/res_partner_views.xml
+2026-11-30 16:28:53,325 39549 INFO wo15_test odoo.modules.loading: loading base_address_extended/security/ir.access.csv
+2026-11-30 16:28:53,335 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,336 39549 INFO wo15_test odoo.modules.loading: Module base_address_extended loaded in 0.06s, 196 queries (+196 other)
+2026-11-30 16:28:53,336 39549 INFO wo15_test odoo.modules.loading: Loading module base_import (8/50)
+2026-11-30 16:28:53,349 39549 INFO wo15_test odoo.registry: module base_import: creating or updating database tables
+2026-11-30 16:28:53,481 39549 INFO wo15_test odoo.modules.loading: loading base_import/security/ir.access.csv
+2026-11-30 16:28:53,517 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,517 39549 INFO wo15_test odoo.modules.loading: Module base_import loaded in 0.18s, 1123 queries (+1123 other)
+2026-11-30 16:28:53,517 39549 INFO wo15_test odoo.modules.loading: Loading module base_import_module (9/50)
+2026-11-30 16:28:53,522 39549 INFO wo15_test odoo.registry: module base_import_module: creating or updating database tables
+2026-11-30 16:28:53,532 39549 INFO wo15_test odoo.modules.loading: loading base_import_module/views/base_import_module_view.xml
+2026-11-30 16:28:53,542 39549 INFO wo15_test odoo.modules.loading: loading base_import_module/views/ir_module_views.xml
+2026-11-30 16:28:53,560 39549 INFO wo15_test odoo.modules.loading: loading base_import_module/security/ir.access.csv
+2026-11-30 16:28:53,569 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,570 39549 INFO wo15_test odoo.modules.loading: Module base_import_module loaded in 0.05s, 189 queries (+189 other)
+2026-11-30 16:28:53,570 39549 INFO wo15_test odoo.modules.loading: Loading module base_setup (10/50)
+2026-11-30 16:28:53,575 39549 INFO wo15_test odoo.registry: module base_setup: creating or updating database tables
+2026-11-30 16:28:53,587 39549 INFO wo15_test odoo.modules.loading: loading base_setup/data/base_setup_data.xml
+2026-11-30 16:28:53,588 39549 INFO wo15_test odoo.modules.loading: loading base_setup/views/res_config_settings_views.xml
+2026-11-30 16:28:53,605 39549 INFO wo15_test odoo.modules.loading: loading base_setup/views/res_partner_views.xml
+2026-11-30 16:28:53,613 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,615 39549 INFO wo15_test odoo.modules.loading: Module base_setup loaded in 0.04s, 146 queries (+146 other)
+2026-11-30 16:28:53,615 39549 INFO wo15_test odoo.modules.loading: Loading module bus (11/50)
+2026-11-30 16:28:53,625 39549 INFO wo15_test odoo.registry: module bus: creating or updating database tables
+2026-11-30 16:28:53,650 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,654 39549 INFO wo15_test odoo.modules.loading: Module bus loaded in 0.04s, 115 queries (+115 other)
+2026-11-30 16:28:53,654 39549 INFO wo15_test odoo.modules.loading: Loading module http_routing (12/50)
+2026-11-30 16:28:53,656 39549 INFO wo15_test odoo.registry: module http_routing: creating or updating database tables
+2026-11-30 16:28:53,664 39549 INFO wo15_test odoo.modules.loading: loading http_routing/views/http_routing_template.xml
+2026-11-30 16:28:53,700 39549 INFO wo15_test odoo.modules.loading: loading http_routing/views/res_lang_views.xml
+2026-11-30 16:28:53,716 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,716 39549 INFO wo15_test odoo.modules.loading: Module http_routing loaded in 0.06s, 265 queries (+265 other)
+2026-11-30 16:28:53,717 39549 INFO wo15_test odoo.modules.loading: Loading module mysubscription (13/50)
+2026-11-30 16:28:53,719 39549 INFO wo15_test odoo.registry: module mysubscription: creating or updating database tables
+2026-11-30 16:28:53,723 39549 INFO wo15_test odoo.modules.loading: loading mysubscription/data/ir_config_parameter_data.xml
+2026-11-30 16:28:53,724 39549 INFO wo15_test odoo.modules.loading: loading mysubscription/views/menus.xml
+2026-11-30 16:28:53,727 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,728 39549 INFO wo15_test odoo.modules.loading: Module mysubscription loaded in 0.01s, 31 queries (+31 other)
+2026-11-30 16:28:53,728 39549 INFO wo15_test odoo.modules.loading: Loading module resource (14/50)
+2026-11-30 16:28:53,735 39549 INFO wo15_test odoo.registry: module resource: creating or updating database tables
+2026-11-30 16:28:53,752 39549 INFO wo15_test odoo.modules.loading: loading resource/data/resource_data.xml
+2026-11-30 16:28:53,753 39549 INFO wo15_test odoo.modules.loading: loading resource/data/ir_cron.xml
+2026-11-30 16:28:53,758 39549 INFO wo15_test odoo.modules.loading: loading resource/views/resource_resource_views.xml
+2026-11-30 16:28:53,771 39549 INFO wo15_test odoo.modules.loading: loading resource/views/res_company_views.xml
+2026-11-30 16:28:53,776 39549 INFO wo15_test odoo.modules.loading: loading resource/views/resource_calendar_leaves_views.xml
+2026-11-30 16:28:53,787 39549 INFO wo15_test odoo.modules.loading: loading resource/views/resource_calendar_attendance_views.xml
+2026-11-30 16:28:53,796 39549 INFO wo15_test odoo.modules.loading: loading resource/views/resource_calendar_views.xml
+2026-11-30 16:28:53,803 39549 INFO wo15_test odoo.modules.loading: loading resource/views/menuitems.xml
+2026-11-30 16:28:53,807 39549 INFO wo15_test odoo.modules.loading: loading resource/security/ir.access.csv
+2026-11-30 16:28:53,828 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,831 39549 INFO wo15_test odoo.modules.loading: Module resource loaded in 0.10s, 402 queries (+402 other)
+2026-11-30 16:28:53,831 39549 INFO wo15_test odoo.modules.loading: Loading module utm (15/50)
+2026-11-30 16:28:53,835 39549 INFO wo15_test odoo.registry: module utm: creating or updating database tables
+2026-11-30 16:28:53,846 39549 INFO wo15_test odoo.modules.loading: loading utm/data/utm_medium_data.xml
+2026-11-30 16:28:53,848 39549 INFO wo15_test odoo.modules.loading: loading utm/data/utm_source_data.xml
+2026-11-30 16:28:53,852 39549 INFO wo15_test odoo.modules.loading: loading utm/data/utm_stage_data.xml
+2026-11-30 16:28:53,854 39549 INFO wo15_test odoo.modules.loading: loading utm/data/utm_tag_data.xml
+2026-11-30 16:28:53,855 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_campaign_views.xml
+2026-11-30 16:28:53,871 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_medium_views.xml
+2026-11-30 16:28:53,877 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_source_views.xml
+2026-11-30 16:28:53,882 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_stage_views.xml
+2026-11-30 16:28:53,889 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_tag_views.xml
+2026-11-30 16:28:53,892 39549 INFO wo15_test odoo.modules.loading: loading utm/views/utm_menus.xml
+2026-11-30 16:28:53,900 39549 INFO wo15_test odoo.modules.loading: loading utm/security/ir.access.csv
+2026-11-30 16:28:53,918 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:53,920 39549 INFO wo15_test odoo.modules.loading: Module utm loaded in 0.09s, 400 queries (+400 other)
+2026-11-30 16:28:53,920 39549 INFO wo15_test odoo.modules.loading: Loading module web_hierarchy (16/50)
+2026-11-30 16:28:53,934 39549 INFO wo15_test odoo.registry: module web_hierarchy: creating or updating database tables
+2026-11-30 16:28:54,081 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:54,084 39549 INFO wo15_test odoo.modules.loading: Module web_hierarchy loaded in 0.16s, 920 queries (+920 other)
+2026-11-30 16:28:54,084 39549 INFO wo15_test odoo.modules.loading: Loading module web_tour (17/50)
+2026-11-30 16:28:54,089 39549 INFO wo15_test odoo.registry: module web_tour: creating or updating database tables
+2026-11-30 16:28:54,100 39549 INFO wo15_test odoo.modules.loading: loading web_tour/views/tour_views.xml
+2026-11-30 16:28:54,116 39549 INFO wo15_test odoo.modules.loading: loading web_tour/security/ir.access.csv
+2026-11-30 16:28:54,129 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:54,131 39549 INFO wo15_test odoo.modules.loading: Module web_tour loaded in 0.05s, 180 queries (+180 other)
+2026-11-30 16:28:54,131 39549 INFO wo15_test odoo.modules.loading: Loading module auth_passkey (18/50)
+2026-11-30 16:28:54,153 39549 INFO wo15_test odoo.registry: module auth_passkey: creating or updating database tables
+2026-11-30 16:28:54,166 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey/views/auth_passkey_key_views.xml
+2026-11-30 16:28:54,177 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey/views/auth_passkey_login_templates.xml
+2026-11-30 16:28:54,185 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey/views/res_users_identitycheck_views.xml
+2026-11-30 16:28:54,189 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey/views/res_users_views.xml
+2026-11-30 16:28:54,202 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey/security/ir.access.csv
+2026-11-30 16:28:54,216 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:54,217 39549 INFO wo15_test odoo.modules.loading: Module auth_passkey loaded in 0.09s, 257 queries (+257 other)
+2026-11-30 16:28:54,217 39549 INFO wo15_test odoo.modules.loading: Loading module html_editor (19/50)
+2026-11-30 16:28:54,285 39549 INFO wo15_test odoo.registry: module html_editor: creating or updating database tables
+2026-11-30 16:28:54,432 39549 INFO wo15_test odoo.modules.loading: loading html_editor/security/ir.access.csv
+2026-11-30 16:28:54,470 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:54,472 39549 INFO wo15_test odoo.modules.loading: Module html_editor loaded in 0.26s, 1303 queries (+1303 other)
+2026-11-30 16:28:54,472 39549 INFO wo15_test odoo.modules.loading: Loading module iap (20/50)
+2026-11-30 16:28:54,475 39549 INFO wo15_test odoo.registry: module iap: creating or updating database tables
+2026-11-30 16:28:54,486 39549 INFO wo15_test odoo.modules.loading: loading iap/data/services.xml
+2026-11-30 16:28:54,488 39549 INFO wo15_test odoo.modules.loading: loading iap/views/iap_views.xml
+2026-11-30 16:28:54,502 39549 INFO wo15_test odoo.modules.loading: loading iap/views/res_config_settings.xml
+2026-11-30 16:28:54,511 39549 INFO wo15_test odoo.modules.loading: loading iap/views/res_users_views.xml
+2026-11-30 16:28:54,514 39549 INFO wo15_test odoo.modules.loading: loading iap/security/ir.access.csv
+2026-11-30 16:28:54,528 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:54,530 39549 INFO wo15_test odoo.modules.loading: Module iap loaded in 0.06s, 226 queries (+226 other)
+2026-11-30 16:28:54,530 39549 INFO wo15_test odoo.modules.loading: Loading module mail (21/50)
+2026-11-30 16:28:54,554 39549 INFO wo15_test odoo.registry: module mail: creating or updating database tables
+2026-11-30 16:28:54,785 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_groups.xml
+2026-11-30 16:28:54,787 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_activity_schedule_views.xml
+2026-11-30 16:28:54,796 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_blacklist_remove_views.xml
+2026-11-30 16:28:54,799 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_compose_message_views.xml
+2026-11-30 16:28:54,806 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_template_preview_views.xml
+2026-11-30 16:28:54,809 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_followers_edit_views.xml
+2026-11-30 16:28:54,816 39549 INFO wo15_test odoo.modules.loading: loading mail/wizard/mail_template_reset_views.xml
+2026-11-30 16:28:54,819 39549 INFO wo15_test odoo.modules.loading: loading mail/views/fetchmail_views.xml
+2026-11-30 16:28:54,827 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_access_views.xml
+2026-11-30 16:28:54,831 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_cron_views.xml
+2026-11-30 16:28:54,840 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_filters_views.xml
+2026-11-30 16:28:54,850 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_mail_server_views.xml
+2026-11-30 16:28:54,854 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_ui_view_views.xml
+2026-11-30 16:28:54,859 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_message_subtype_views.xml
+2026-11-30 16:28:54,866 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_notification_views.xml
+2026-11-30 16:28:54,871 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_message_views.xml
+2026-11-30 16:28:54,886 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_message_schedule_views.xml
+2026-11-30 16:28:54,892 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_mail_views.xml
+2026-11-30 16:28:54,901 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_followers_views.xml
+2026-11-30 16:28:54,905 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_ice_server_views.xml
+2026-11-30 16:28:54,913 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss_category_views.xml
+2026-11-30 16:28:54,921 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss_channel_member_views.xml
+2026-11-30 16:28:54,926 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss_channel_rtc_session_views.xml
+2026-11-30 16:28:54,932 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_link_preview_views.xml
+2026-11-30 16:28:54,938 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss/discuss_gif_favorite_views.xml
+2026-11-30 16:28:54,943 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss_channel_views.xml
+2026-11-30 16:28:54,958 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_canned_response_views.xml
+2026-11-30 16:28:54,969 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_role_views.xml
+2026-11-30 16:28:54,975 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_activity_views.xml
+2026-11-30 16:28:55,045 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_activity_plan_views.xml
+2026-11-30 16:28:55,062 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_activity_plan_template_views.xml
+2026-11-30 16:28:55,066 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_config_settings_views.xml
+2026-11-30 16:28:55,079 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_templates_chatter.xml
+2026-11-30 16:28:55,093 39549 INFO wo15_test odoo.modules.loading: loading mail/data/ir_config_parameter_data.xml
+2026-11-30 16:28:55,094 39549 INFO wo15_test odoo.modules.loading: loading mail/data/res_partner_data.xml
+2026-11-30 16:28:55,095 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_message_subtype_data.xml
+2026-11-30 16:28:55,096 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_templates_email_layouts.xml
+2026-11-30 16:28:55,106 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_templates_mailgateway.xml
+2026-11-30 16:28:55,116 39549 INFO wo15_test odoo.modules.loading: loading mail/data/discuss_channel_data.xml
+2026-11-30 16:28:55,120 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_activity_type_data.xml
+2026-11-30 16:28:55,121 39549 INFO wo15_test odoo.modules.loading: loading mail/data/security_notifications_templates.xml
+2026-11-30 16:28:55,124 39549 INFO wo15_test odoo.modules.loading: loading mail/data/ir_cron_data.xml
+2026-11-30 16:28:55,127 39549 INFO wo15_test odoo.modules.loading: loading mail/data/ir_actions_data.xml
+2026-11-30 16:28:55,129 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss_public_templates.xml
+2026-11-30 16:28:55,131 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_alias_domain_views.xml
+2026-11-30 16:28:55,138 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_alias_views.xml
+2026-11-30 16:28:55,145 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_attachment_views.xml
+2026-11-30 16:28:55,149 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_gateway_allowed_views.xml
+2026-11-30 16:28:55,153 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_guest_views.xml
+2026-11-30 16:28:55,158 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_message_reaction_views.xml
+2026-11-30 16:28:55,162 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_templates_public.xml
+2026-11-30 16:28:55,167 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_users_views.xml
+2026-11-30 16:28:55,182 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_users_settings_views.xml
+2026-11-30 16:28:55,187 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_template_views.xml
+2026-11-30 16:28:55,194 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_actions_server_views.xml
+2026-11-30 16:28:55,203 39549 INFO wo15_test odoo.modules.loading: loading mail/views/ir_model_views.xml
+2026-11-30 16:28:55,216 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_partner_views.xml
+2026-11-30 16:28:55,240 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_blacklist_views.xml
+2026-11-30 16:28:55,247 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_menus.xml
+2026-11-30 16:28:55,284 39549 INFO wo15_test odoo.modules.loading: loading mail/views/discuss/discuss_call_history_views.xml
+2026-11-30 16:28:55,290 39549 INFO wo15_test odoo.modules.loading: loading mail/views/res_company_views.xml
+2026-11-30 16:28:55,295 39549 INFO wo15_test odoo.modules.loading: loading mail/views/mail_scheduled_message_views.xml
+2026-11-30 16:28:55,297 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_canned_response_data.xml
+2026-11-30 16:28:55,298 39549 INFO wo15_test odoo.modules.loading: loading mail/data/mail_templates_invite.xml
+2026-11-30 16:28:55,304 39549 INFO wo15_test odoo.modules.loading: loading mail/data/web_tour_tour.xml
+2026-11-30 16:28:55,305 39549 INFO wo15_test odoo.modules.loading: loading mail/security/ir.access.csv
+2026-11-30 16:28:55,565 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:55,592 39549 INFO wo15_test odoo.modules.loading: Module mail loaded in 1.06s, 5074 queries (+5074 other)
+2026-11-30 16:28:55,592 39549 INFO wo15_test odoo.modules.loading: Loading module web_unsplash (22/50)
+2026-11-30 16:28:55,599 39549 INFO wo15_test odoo.registry: module web_unsplash: creating or updating database tables
+2026-11-30 16:28:55,613 39549 INFO wo15_test odoo.modules.loading: loading web_unsplash/views/res_config_settings_view.xml
+2026-11-30 16:28:55,632 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:55,634 39549 INFO wo15_test odoo.modules.loading: Module web_unsplash loaded in 0.04s, 132 queries (+132 other)
+2026-11-30 16:28:55,634 39549 INFO wo15_test odoo.modules.loading: Loading module auth_signup (23/50)
+2026-11-30 16:28:55,642 39549 INFO wo15_test odoo.registry: module auth_signup: creating or updating database tables
+2026-11-30 16:28:55,661 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/data/ir_config_parameter_data.xml
+2026-11-30 16:28:55,662 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/data/ir_cron_data.xml
+2026-11-30 16:28:55,674 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/data/mail_template_data.xml
+2026-11-30 16:28:55,676 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/views/res_config_settings_views.xml
+2026-11-30 16:28:55,693 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/views/res_users_views.xml
+2026-11-30 16:28:55,708 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/views/auth_signup_login_templates.xml
+2026-11-30 16:28:55,719 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/views/auth_signup_templates_email.xml
+2026-11-30 16:28:55,721 39549 INFO wo15_test odoo.modules.loading: loading auth_signup/views/webclient_templates.xml
+2026-11-30 16:28:55,729 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:55,731 39549 INFO wo15_test odoo.modules.loading: Module auth_signup loaded in 0.10s, 299 queries (+299 other)
+2026-11-30 16:28:55,731 39549 INFO wo15_test odoo.modules.loading: Loading module auth_totp_mail (24/50)
+2026-11-30 16:28:55,739 39549 INFO wo15_test odoo.registry: module auth_totp_mail: creating or updating database tables
+2026-11-30 16:28:55,753 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/data/ir_action_data.xml
+2026-11-30 16:28:55,763 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/data/mail_template_data.xml
+2026-11-30 16:28:55,764 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/data/security_notifications_template.xml
+2026-11-30 16:28:55,768 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/views/res_config_settings_views.xml
+2026-11-30 16:28:55,785 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/views/res_users_views.xml
+2026-11-30 16:28:55,797 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_mail/views/templates.xml
+2026-11-30 16:28:55,806 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:55,807 39549 INFO wo15_test odoo.modules.loading: Module auth_totp_mail loaded in 0.08s, 230 queries (+230 other)
+2026-11-30 16:28:55,807 39549 INFO wo15_test odoo.modules.loading: Loading module base_install_request (25/50)
+2026-11-30 16:28:55,812 39549 INFO wo15_test odoo.registry: module base_install_request: creating or updating database tables
+2026-11-30 16:28:55,823 39549 INFO wo15_test odoo.modules.loading: loading base_install_request/wizard/base_module_install_request_views.xml
+2026-11-30 16:28:55,833 39549 INFO wo15_test odoo.modules.loading: loading base_install_request/data/mail_templates.xml
+2026-11-30 16:28:55,837 39549 INFO wo15_test odoo.modules.loading: loading base_install_request/data/mail_templates_module_install.xml
+2026-11-30 16:28:55,839 39549 INFO wo15_test odoo.modules.loading: loading base_install_request/views/ir_module_module_views.xml
+2026-11-30 16:28:55,846 39549 INFO wo15_test odoo.modules.loading: loading base_install_request/security/ir.access.csv
+2026-11-30 16:28:55,872 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:55,873 39549 INFO wo15_test odoo.modules.loading: Module base_install_request loaded in 0.07s, 232 queries (+232 other)
+2026-11-30 16:28:55,873 39549 INFO wo15_test odoo.modules.loading: Loading module calendar (26/50)
+2026-11-30 16:28:55,889 39549 INFO wo15_test odoo.registry: module calendar: creating or updating database tables
+2026-11-30 16:28:55,937 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/calendar_cron.xml
+2026-11-30 16:28:55,940 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/mail_templates_chatter.xml
+2026-11-30 16:28:55,944 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/mail_template_data.xml
+2026-11-30 16:28:55,946 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/calendar_data.xml
+2026-11-30 16:28:55,949 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/mail_activity_type_data.xml
+2026-11-30 16:28:55,949 39549 INFO wo15_test odoo.modules.loading: loading calendar/data/mail_message_subtype_data.xml
+2026-11-30 16:28:55,950 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/mail_activity_views.xml
+2026-11-30 16:28:55,964 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/calendar_calendar_views.xml
+2026-11-30 16:28:55,970 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/calendar_templates.xml
+2026-11-30 16:28:55,972 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/calendar_user_views.xml
+2026-11-30 16:28:55,975 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/calendar_views.xml
+2026-11-30 16:28:56,027 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/res_config_settings_views.xml
+2026-11-30 16:28:56,037 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/res_partner_views.xml
+2026-11-30 16:28:56,047 39549 INFO wo15_test odoo.modules.loading: loading calendar/views/res_users_views.xml
+2026-11-30 16:28:56,061 39549 INFO wo15_test odoo.modules.loading: loading calendar/wizard/calendar_event_archive_or_unlink_wizard.xml
+2026-11-30 16:28:56,063 39549 INFO wo15_test odoo.modules.loading: loading calendar/wizard/calendar_event_multi_archive_or_unlink_wizard.xml
+2026-11-30 16:28:56,066 39549 INFO wo15_test odoo.modules.loading: loading calendar/wizard/mail_activity_schedule_views.xml
+2026-11-30 16:28:56,072 39549 INFO wo15_test odoo.modules.loading: loading calendar/security/ir.access.csv
+2026-11-30 16:28:56,140 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,147 39549 INFO wo15_test odoo.modules.loading: Module calendar loaded in 0.27s, 997 queries (+997 other)
+2026-11-30 16:28:56,147 39549 INFO wo15_test odoo.modules.loading: Loading module contacts (27/50)
+2026-11-30 16:28:56,154 39549 INFO wo15_test odoo.registry: module contacts: creating or updating database tables
+2026-11-30 16:28:56,172 39549 INFO wo15_test odoo.modules.loading: loading contacts/views/contact_views.xml
+2026-11-30 16:28:56,203 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,204 39549 INFO wo15_test odoo.modules.loading: Module contacts loaded in 0.06s, 201 queries (+201 other)
+2026-11-30 16:28:56,204 39549 INFO wo15_test odoo.modules.loading: Loading module google_gmail (28/50)
+2026-11-30 16:28:56,212 39549 INFO wo15_test odoo.registry: module google_gmail: creating or updating database tables
+2026-11-30 16:28:56,228 39549 INFO wo15_test odoo.modules.loading: loading google_gmail/views/fetchmail_server_views.xml
+2026-11-30 16:28:56,238 39549 INFO wo15_test odoo.modules.loading: loading google_gmail/views/ir_mail_server_views.xml
+2026-11-30 16:28:56,243 39549 INFO wo15_test odoo.modules.loading: loading google_gmail/views/res_config_settings_views.xml
+2026-11-30 16:28:56,255 39549 INFO wo15_test odoo.modules.loading: loading google_gmail/views/templates.xml
+2026-11-30 16:28:56,262 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,263 39549 INFO wo15_test odoo.modules.loading: Module google_gmail loaded in 0.06s, 178 queries (+178 other)
+2026-11-30 16:28:56,263 39549 INFO wo15_test odoo.modules.loading: Loading module iap_mail (29/50)
+2026-11-30 16:28:56,269 39549 INFO wo15_test odoo.registry: module iap_mail: creating or updating database tables
+2026-11-30 16:28:56,281 39549 INFO wo15_test odoo.modules.loading: loading iap_mail/data/mail_templates.xml
+2026-11-30 16:28:56,289 39549 INFO wo15_test odoo.modules.loading: loading iap_mail/views/iap_views.xml
+2026-11-30 16:28:56,302 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,302 39549 INFO wo15_test odoo.modules.loading: Module iap_mail loaded in 0.04s, 98 queries (+98 other)
+2026-11-30 16:28:56,302 39549 INFO wo15_test odoo.modules.loading: Loading module mail_bot (30/50)
+2026-11-30 16:28:56,310 39549 INFO wo15_test odoo.registry: module mail_bot: creating or updating database tables
+2026-11-30 16:28:56,325 39549 INFO wo15_test odoo.modules.loading: loading mail_bot/views/res_users_views.xml
+2026-11-30 16:28:56,341 39549 INFO wo15_test odoo.modules.loading: loading mail_bot/data/mailbot_data.xml
+2026-11-30 16:28:56,347 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,347 39549 INFO wo15_test odoo.modules.loading: Module mail_bot loaded in 0.04s, 119 queries (+119 other)
+2026-11-30 16:28:56,347 39549 INFO wo15_test odoo.modules.loading: Loading module microsoft_outlook (31/50)
+2026-11-30 16:28:56,356 39549 INFO wo15_test odoo.registry: module microsoft_outlook: creating or updating database tables
+2026-11-30 16:28:56,374 39549 INFO wo15_test odoo.modules.loading: loading microsoft_outlook/views/fetchmail_server_views.xml
+2026-11-30 16:28:56,388 39549 INFO wo15_test odoo.modules.loading: loading microsoft_outlook/views/ir_mail_server_views.xml
+2026-11-30 16:28:56,393 39549 INFO wo15_test odoo.modules.loading: loading microsoft_outlook/views/res_config_settings_views.xml
+2026-11-30 16:28:56,406 39549 INFO wo15_test odoo.modules.loading: loading microsoft_outlook/views/templates.xml
+2026-11-30 16:28:56,413 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,414 39549 INFO wo15_test odoo.modules.loading: Module microsoft_outlook loaded in 0.07s, 178 queries (+178 other)
+2026-11-30 16:28:56,414 39549 INFO wo15_test odoo.modules.loading: Loading module phone_validation (32/50)
+2026-11-30 16:28:56,460 39549 INFO wo15_test odoo.registry: module phone_validation: creating or updating database tables
+2026-11-30 16:28:56,711 39549 INFO wo15_test odoo.modules.loading: loading phone_validation/views/phone_blacklist_views.xml
+2026-11-30 16:28:56,727 39549 INFO wo15_test odoo.modules.loading: loading phone_validation/views/res_partner_views.xml
+2026-11-30 16:28:56,749 39549 INFO wo15_test odoo.modules.loading: loading phone_validation/wizard/mail_activity_schedule_views.xml
+2026-11-30 16:28:56,755 39549 INFO wo15_test odoo.modules.loading: loading phone_validation/wizard/phone_blacklist_remove_view.xml
+2026-11-30 16:28:56,757 39549 INFO wo15_test odoo.modules.loading: loading phone_validation/security/ir.access.csv
+2026-11-30 16:28:56,804 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,806 39549 INFO wo15_test odoo.modules.loading: Module phone_validation loaded in 0.39s, 2259 queries (+2259 other)
+2026-11-30 16:28:56,806 39549 INFO wo15_test odoo.modules.loading: Loading module privacy_lookup (33/50)
+2026-11-30 16:28:56,814 39549 INFO wo15_test odoo.registry: module privacy_lookup: creating or updating database tables
+2026-11-30 16:28:56,835 39549 INFO wo15_test odoo.modules.loading: loading privacy_lookup/wizard/privacy_lookup_wizard_views.xml
+2026-11-30 16:28:56,858 39549 INFO wo15_test odoo.modules.loading: loading privacy_lookup/views/privacy_log_views.xml
+2026-11-30 16:28:56,866 39549 INFO wo15_test odoo.modules.loading: loading privacy_lookup/data/ir_actions_server_data.xml
+2026-11-30 16:28:56,871 39549 INFO wo15_test odoo.modules.loading: loading privacy_lookup/security/ir.access.csv
+2026-11-30 16:28:56,886 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,887 39549 INFO wo15_test odoo.modules.loading: Module privacy_lookup loaded in 0.08s, 288 queries (+288 other)
+2026-11-30 16:28:56,887 39549 INFO wo15_test odoo.modules.loading: Loading module resource_mail (34/50)
+2026-11-30 16:28:56,892 39549 INFO wo15_test odoo.registry: module resource_mail: creating or updating database tables
+2026-11-30 16:28:56,905 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:56,906 39549 INFO wo15_test odoo.modules.loading: Module resource_mail loaded in 0.02s, 36 queries (+36 other)
+2026-11-30 16:28:56,906 39549 INFO wo15_test odoo.modules.loading: Loading module sales_team (35/50)
+2026-11-30 16:28:56,914 39549 INFO wo15_test odoo.registry: module sales_team: creating or updating database tables
+2026-11-30 16:28:56,931 39549 INFO wo15_test odoo.modules.loading: loading sales_team/security/sales_team_security.xml
+2026-11-30 16:28:56,970 39549 INFO wo15_test odoo.modules.loading: loading sales_team/data/crm_team_data.xml
+2026-11-30 16:28:56,971 39549 INFO wo15_test odoo.modules.loading: loading sales_team/views/crm_tag_views.xml
+2026-11-30 16:28:56,981 39549 INFO wo15_test odoo.modules.loading: loading sales_team/views/crm_team_views.xml
+2026-11-30 16:28:56,995 39549 INFO wo15_test odoo.modules.loading: loading sales_team/views/crm_team_member_views.xml
+2026-11-30 16:28:57,019 39549 INFO wo15_test odoo.modules.loading: loading sales_team/views/mail_activity_views.xml
+2026-11-30 16:28:57,020 39549 INFO wo15_test odoo.modules.loading: loading sales_team/security/ir.access.csv
+2026-11-30 16:28:57,051 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,053 39549 INFO wo15_test odoo.modules.loading: Module sales_team loaded in 0.15s, 494 queries (+494 other)
+2026-11-30 16:28:57,053 39549 INFO wo15_test odoo.modules.loading: Loading module partner_autocomplete (36/50)
+2026-11-30 16:28:57,063 39549 INFO wo15_test odoo.registry: module partner_autocomplete: creating or updating database tables
+2026-11-30 16:28:57,089 39549 INFO wo15_test odoo.modules.loading: loading partner_autocomplete/views/res_company_views.xml
+2026-11-30 16:28:57,100 39549 INFO wo15_test odoo.modules.loading: loading partner_autocomplete/views/res_config_settings_views.xml
+2026-11-30 16:28:57,113 39549 INFO wo15_test odoo.modules.loading: loading partner_autocomplete/views/res_partner_views.xml
+2026-11-30 16:28:57,127 39549 INFO wo15_test odoo.modules.loading: loading partner_autocomplete/data/iap_service_data.xml
+2026-11-30 16:28:57,133 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,135 39549 INFO wo15_test odoo.modules.loading: Module partner_autocomplete loaded in 0.08s, 215 queries (+215 other)
+2026-11-30 16:28:57,135 39549 INFO wo15_test odoo.modules.loading: Loading module portal (37/50)
+2026-11-30 16:28:57,155 39549 INFO wo15_test odoo.registry: module portal: creating or updating database tables
+2026-11-30 16:28:57,218 39549 INFO wo15_test odoo.modules.loading: loading portal/data/mail_templates.xml
+2026-11-30 16:28:57,221 39549 INFO wo15_test odoo.modules.loading: loading portal/data/portal_entry_data.xml
+2026-11-30 16:28:57,222 39549 INFO wo15_test odoo.modules.loading: loading portal/views/address_templates.xml
+2026-11-30 16:28:57,243 39549 INFO wo15_test odoo.modules.loading: loading portal/views/mail_templates_public.xml
+2026-11-30 16:28:57,247 39549 INFO wo15_test odoo.modules.loading: loading portal/views/portal_templates.xml
+2026-11-30 16:28:57,310 39549 INFO wo15_test odoo.modules.loading: loading portal/views/res_config_settings_views.xml
+2026-11-30 16:28:57,329 39549 INFO wo15_test odoo.modules.loading: loading portal/wizard/portal_share_views.xml
+2026-11-30 16:28:57,333 39549 INFO wo15_test odoo.modules.loading: loading portal/wizard/portal_wizard_views.xml
+2026-11-30 16:28:57,344 39549 INFO wo15_test odoo.modules.loading: loading portal/security/ir.access.csv
+2026-11-30 16:28:57,374 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,376 39549 INFO wo15_test odoo.modules.loading: Module portal loaded in 0.24s, 937 queries (+937 other)
+2026-11-30 16:28:57,376 39549 INFO wo15_test odoo.modules.loading: Loading module sms (38/50)
+2026-11-30 16:28:57,396 39549 INFO wo15_test odoo.registry: module sms: creating or updating database tables
+2026-11-30 16:28:57,463 39549 INFO wo15_test odoo.modules.loading: loading sms/data/iap_service_data.xml
+2026-11-30 16:28:57,467 39549 INFO wo15_test odoo.modules.loading: loading sms/data/ir_cron_data.xml
+2026-11-30 16:28:57,467 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_account_code_views.xml
+2026-11-30 16:28:57,475 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_account_phone_views.xml
+2026-11-30 16:28:57,477 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_account_sender_views.xml
+2026-11-30 16:28:57,479 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_composer_views.xml
+2026-11-30 16:28:57,485 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_template_preview_views.xml
+2026-11-30 16:28:57,489 39549 INFO wo15_test odoo.modules.loading: loading sms/wizard/sms_template_reset_views.xml
+2026-11-30 16:28:57,492 39549 INFO wo15_test odoo.modules.loading: loading sms/views/ir_actions_server_views.xml
+2026-11-30 16:28:57,501 39549 INFO wo15_test odoo.modules.loading: loading sms/views/mail_notification_views.xml
+2026-11-30 16:28:57,510 39549 INFO wo15_test odoo.modules.loading: loading sms/views/res_config_settings_views.xml
+2026-11-30 16:28:57,521 39549 INFO wo15_test odoo.modules.loading: loading sms/views/res_partner_views.xml
+2026-11-30 16:28:57,530 39549 INFO wo15_test odoo.modules.loading: loading sms/views/iap_account_views.xml
+2026-11-30 16:28:57,535 39549 INFO wo15_test odoo.modules.loading: loading sms/views/sms_sms_views.xml
+2026-11-30 16:28:57,550 39549 INFO wo15_test odoo.modules.loading: loading sms/views/sms_template_views.xml
+2026-11-30 16:28:57,558 39549 INFO wo15_test odoo.modules.loading: loading sms/security/ir.access.csv
+2026-11-30 16:28:57,603 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,605 39549 INFO wo15_test odoo.modules.loading: Module sms loaded in 0.23s, 856 queries (+856 other)
+2026-11-30 16:28:57,605 39549 INFO wo15_test odoo.modules.loading: Loading module auth_passkey_portal (39/50)
+2026-11-30 16:28:57,614 39549 INFO wo15_test odoo.modules.loading: loading auth_passkey_portal/views/templates.xml
+2026-11-30 16:28:57,621 39549 INFO wo15_test odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-30 16:28:57,623 39549 INFO wo15_test odoo.modules.loading: Module auth_passkey_portal loaded in 0.02s, 36 queries (+36 other)
+2026-11-30 16:28:57,623 39549 INFO wo15_test odoo.modules.loading: Loading module auth_totp_portal (40/50)
+2026-11-30 16:28:57,630 39549 INFO wo15_test odoo.registry: module auth_totp_portal: creating or updating database tables
+2026-11-30 16:28:57,642 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_portal/views/templates.xml
+2026-11-30 16:28:57,647 39549 INFO wo15_test odoo.modules.loading: loading auth_totp_portal/security/ir.access.csv
+2026-11-30 16:28:57,659 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,660 39549 INFO wo15_test odoo.modules.loading: Module auth_totp_portal loaded in 0.04s, 116 queries (+116 other)
+2026-11-30 16:28:57,660 39549 INFO wo15_test odoo.modules.loading: Loading module calendar_sms (41/50)
+2026-11-30 16:28:57,665 39549 INFO wo15_test odoo.registry: module calendar_sms: creating or updating database tables
+2026-11-30 16:28:57,678 39549 INFO wo15_test odoo.modules.loading: loading calendar_sms/data/sms_data.xml
+2026-11-30 16:28:57,679 39549 INFO wo15_test odoo.modules.loading: loading calendar_sms/views/calendar_alarm_views.xml
+2026-11-30 16:28:57,690 39549 INFO wo15_test odoo.modules.loading: loading calendar_sms/views/calendar_views.xml
+2026-11-30 16:28:57,708 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,709 39549 INFO wo15_test odoo.modules.loading: Module calendar_sms loaded in 0.05s, 131 queries (+131 other)
+2026-11-30 16:28:57,709 39549 INFO wo15_test odoo.modules.loading: Loading module digest (42/50)
+2026-11-30 16:28:57,717 39549 INFO wo15_test odoo.registry: module digest: creating or updating database tables
+2026-11-30 16:28:57,735 39549 INFO wo15_test odoo.modules.loading: loading digest/data/digest_data.xml
+2026-11-30 16:28:57,737 39549 INFO wo15_test odoo.modules.loading: loading digest/data/digest_tips_data.xml
+2026-11-30 16:28:57,743 39549 INFO wo15_test odoo.modules.loading: loading digest/data/ir_cron_data.xml
+2026-11-30 16:28:57,755 39549 INFO wo15_test odoo.modules.loading: loading digest/data/res_config_settings_data.xml
+2026-11-30 16:28:57,755 39549 INFO wo15_test odoo.modules.loading: loading digest/views/digest_views.xml
+2026-11-30 16:28:57,778 39549 INFO wo15_test odoo.modules.loading: loading digest/views/digest_templates.xml
+2026-11-30 16:28:57,780 39549 INFO wo15_test odoo.modules.loading: loading digest/views/res_config_settings_views.xml
+2026-11-30 16:28:57,794 39549 INFO wo15_test odoo.modules.loading: loading digest/wizard/digest_test_views.xml
+2026-11-30 16:28:57,797 39549 INFO wo15_test odoo.modules.loading: loading digest/security/ir.access.csv
+2026-11-30 16:28:57,823 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,825 39549 INFO wo15_test odoo.modules.loading: Module digest loaded in 0.12s, 414 queries (+414 other)
+2026-11-30 16:28:57,825 39549 INFO wo15_test odoo.modules.loading: Loading module portal_discuss (43/50)
+2026-11-30 16:28:57,830 39549 INFO wo15_test odoo.registry: module portal_discuss: creating or updating database tables
+2026-11-30 16:28:57,843 39549 INFO wo15_test odoo.modules.loading: loading portal_discuss/data/portal_entry_data.xml
+2026-11-30 16:28:57,844 39549 INFO wo15_test odoo.modules.loading: loading portal_discuss/views/portal_templates.xml
+2026-11-30 16:28:57,851 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:57,852 39549 INFO wo15_test odoo.modules.loading: Module portal_discuss loaded in 0.03s, 87 queries (+87 other)
+2026-11-30 16:28:57,852 39549 INFO wo15_test odoo.modules.loading: Loading module crm (44/50)
+2026-11-30 16:28:57,870 39549 INFO wo15_test odoo.registry: module crm: creating or updating database tables
+2026-11-30 16:28:57,930 39549 INFO wo15_test odoo.modules.loading: loading crm/security/crm_security.xml
+2026-11-30 16:28:57,949 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_lead_merge_template.xml
+2026-11-30 16:28:57,952 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_lead_prediction_data.xml
+2026-11-30 16:28:57,965 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_lost_reason_data.xml
+2026-11-30 16:28:57,966 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_stage_data.xml
+2026-11-30 16:28:57,967 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_team_data.xml
+2026-11-30 16:28:57,968 39549 INFO wo15_test odoo.modules.loading: loading crm/data/digest_data.xml
+2026-11-30 16:28:57,974 39549 INFO wo15_test odoo.modules.loading: loading crm/data/ir_cron_data.xml
+2026-11-30 16:28:57,975 39549 INFO wo15_test odoo.modules.loading: loading crm/data/mail_message_subtype_data.xml
+2026-11-30 16:28:57,977 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_recurring_plan_data.xml
+2026-11-30 16:28:57,978 39549 INFO wo15_test odoo.modules.loading: loading crm/data/mail_templates.xml
+2026-11-30 16:28:57,982 39549 INFO wo15_test odoo.modules.loading: loading crm/data/crm_tour.xml
+2026-11-30 16:28:57,983 39549 INFO wo15_test odoo.modules.loading: loading crm/wizard/crm_lead_lost_views.xml
+2026-11-30 16:28:57,990 39549 INFO wo15_test odoo.modules.loading: loading crm/wizard/crm_lead_to_opportunity_mass_views.xml
+2026-11-30 16:28:57,994 39549 INFO wo15_test odoo.modules.loading: loading crm/wizard/crm_merge_opportunities_views.xml
+2026-11-30 16:28:57,997 39549 INFO wo15_test odoo.modules.loading: loading crm/wizard/crm_lead_pls_update_views.xml
+2026-11-30 16:28:58,006 39549 INFO wo15_test odoo.modules.loading: loading crm/views/calendar_views.xml
+2026-11-30 16:28:58,010 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_recurring_plan_views.xml
+2026-11-30 16:28:58,015 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_lost_reason_views.xml
+2026-11-30 16:28:58,022 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_stage_views.xml
+2026-11-30 16:28:58,029 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_lead_views.xml
+2026-11-30 16:28:58,110 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_team_member_views.xml
+2026-11-30 16:28:58,129 39549 INFO wo15_test odoo.modules.loading: loading crm/views/digest_views.xml
+2026-11-30 16:28:58,133 39549 INFO wo15_test odoo.modules.loading: loading crm/views/mail_activity_plan_views.xml
+2026-11-30 16:28:58,135 39549 INFO wo15_test odoo.modules.loading: loading crm/views/mail_activity_views.xml
+2026-11-30 16:28:58,136 39549 INFO wo15_test odoo.modules.loading: loading crm/views/res_config_settings_views.xml
+2026-11-30 16:28:58,150 39549 INFO wo15_test odoo.modules.loading: loading crm/views/res_partner_views.xml
+2026-11-30 16:28:58,158 39549 INFO wo15_test odoo.modules.loading: loading crm/views/utm_campaign_views.xml
+2026-11-30 16:28:58,165 39549 INFO wo15_test odoo.modules.loading: loading crm/report/crm_activity_report_views.xml
+2026-11-30 16:28:58,176 39549 INFO wo15_test odoo.modules.loading: loading crm/report/crm_opportunity_report_views.xml
+2026-11-30 16:28:58,198 39549 INFO wo15_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [86, 87, 88]
+2026-11-30 16:28:58,202 39549 INFO wo15_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [89, 90, 91, 92]
+2026-11-30 16:28:58,203 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_team_views.xml
+2026-11-30 16:28:58,206 39549 INFO wo15_test odoo.models.unlink: User #1 deleted ir.actions.act_window.view records with IDs: [93, 94]
+2026-11-30 16:28:58,228 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_menu_views.xml
+2026-11-30 16:28:58,258 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_helper_templates.xml
+2026-11-30 16:28:58,261 39549 INFO wo15_test odoo.modules.loading: loading crm/views/crm_lead_templates.xml
+2026-11-30 16:28:58,263 39549 INFO wo15_test odoo.modules.loading: loading crm/security/ir.access.csv
+2026-11-30 16:28:58,360 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,367 39549 INFO wo15_test odoo.modules.loading: Module crm loaded in 0.52s, 2044 queries (+2044 other)
+2026-11-30 16:28:58,367 39549 INFO wo15_test odoo.modules.loading: Loading module mail_plugin (45/50)
+2026-11-30 16:28:58,373 39549 INFO wo15_test odoo.registry: module mail_plugin: creating or updating database tables
+2026-11-30 16:28:58,380 39549 INFO wo15_test odoo.modules.loading: loading mail_plugin/data/digest_tips.xml
+2026-11-30 16:28:58,382 39549 INFO wo15_test odoo.modules.loading: loading mail_plugin/views/mail_plugin_login.xml
+2026-11-30 16:28:58,390 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,393 39549 INFO wo15_test odoo.modules.loading: Module mail_plugin loaded in 0.03s, 53 queries (+53 other)
+2026-11-30 16:28:58,393 39549 INFO wo15_test odoo.modules.loading: Loading module crm_mail_plugin (46/50)
+2026-11-30 16:28:58,403 39549 INFO wo15_test odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable']
+2026-11-30 16:28:58,404 39549 INFO wo15_test odoo.modules.loading: Module crm_mail_plugin loaded in 0.01s, 13 queries (+13 other)
+2026-11-30 16:28:58,405 39549 INFO wo15_test odoo.modules.loading: Loading module crm_sms (47/50)
+2026-11-30 16:28:58,413 39549 INFO wo15_test odoo.modules.loading: loading crm_sms/views/crm_lead_views.xml
+2026-11-30 16:28:58,439 39549 INFO wo15_test odoo.modules.loading: loading crm_sms/security/ir.access.csv
+2026-11-30 16:28:58,454 39549 INFO wo15_test odoo.registry: Caches invalidated, signaling through the database: ['default', 'stable', 'templates']
+2026-11-30 16:28:58,455 39549 INFO wo15_test odoo.modules.loading: Module crm_sms loaded in 0.05s, 144 queries (+144 other)
+2026-11-30 16:28:58,455 39549 INFO wo15_test odoo.modules.loading: Loading module iap_crm (48/50)
+2026-11-30 16:28:58,460 39549 INFO wo15_test odoo.registry: module iap_crm: creating or updating database tables
+2026-11-30 16:28:58,476 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,477 39549 INFO wo15_test odoo.modules.loading: Module iap_crm loaded in 0.02s, 62 queries (+62 other)
+2026-11-30 16:28:58,477 39549 INFO wo15_test odoo.modules.loading: Loading module crm_iap_enrich (49/50)
+2026-11-30 16:28:58,483 39549 INFO wo15_test odoo.registry: module crm_iap_enrich: creating or updating database tables
+2026-11-30 16:28:58,498 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_enrich/data/ir_cron.xml
+2026-11-30 16:28:58,510 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_enrich/data/ir_action.xml
+2026-11-30 16:28:58,513 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_enrich/data/mail_templates.xml
+2026-11-30 16:28:58,514 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_enrich/views/crm_lead_views.xml
+2026-11-30 16:28:58,528 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_enrich/views/res_config_settings_view.xml
+2026-11-30 16:28:58,545 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,547 39549 INFO wo15_test odoo.modules.loading: Module crm_iap_enrich loaded in 0.07s, 198 queries (+198 other)
+2026-11-30 16:28:58,547 39549 INFO wo15_test odoo.modules.loading: Loading module crm_iap_mine (50/50)
+2026-11-30 16:28:58,554 39549 INFO wo15_test odoo.registry: module crm_iap_mine: creating or updating database tables
+2026-11-30 16:28:58,575 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.division.csv
+2026-11-30 16:28:58,577 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.industry.csv
+2026-11-30 16:28:58,584 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.role.csv
+2026-11-30 16:28:58,586 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/crm.iap.lead.seniority.csv
+2026-11-30 16:28:58,588 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/mail_template_data.xml
+2026-11-30 16:28:58,589 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/data/ir_sequence_data.xml
+2026-11-30 16:28:58,589 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_industry_views.xml
+2026-11-30 16:28:58,598 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/views/crm_iap_lead_mining_request_views.xml
+2026-11-30 16:28:58,606 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/views/res_config_settings_views.xml
+2026-11-30 16:28:58,619 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/views/mail_templates.xml
+2026-11-30 16:28:58,623 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/views/crm_menus.xml
+2026-11-30 16:28:58,625 39549 INFO wo15_test odoo.modules.loading: loading crm_iap_mine/security/ir.access.csv
+2026-11-30 16:28:58,651 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,653 39549 INFO wo15_test odoo.modules.loading: Module crm_iap_mine loaded in 0.11s, 380 queries (+380 other)
+2026-11-30 16:28:58,653 39549 INFO wo15_test odoo.modules.loading: 50 modules loaded in 5.85s, 24285 queries (+24285 extra)
+2026-11-30 16:28:58,727 39549 INFO wo15_test odoo.registry: Registry changed, signaling through the database
+2026-11-30 16:28:58,799 39549 INFO wo15_test odoo.modules.loading: Modules loaded.
+2026-11-30 16:28:58,802 39549 INFO wo15_test odoo.registry: Registry loaded in 6.450s
+2026-11-30 16:28:58,803 39549 INFO wo15_test odoo.service.server: Starting post tests
+2026-11-30 16:28:58,810 39549 INFO wo15_test odoo.registry: Reloading the model registry after database signaling.
+2026-11-30 16:28:58,815 39549 INFO wo15_test odoo.modules.loading: loading 1 modules...
+2026-11-30 16:28:58,817 39549 INFO wo15_test odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra)
+2026-11-30 16:28:58,817 39549 INFO wo15_test odoo.modules.loading: loading 50 modules...
+2026-11-30 16:28:58,824 39549 INFO wo15_test odoo.modules.loading: 50 modules loaded in 0.01s, 0 queries (+0 extra)
+2026-11-30 16:28:58,852 39549 INFO wo15_test odoo.modules.loading: Modules loaded.
+2026-11-30 16:28:58,855 39549 INFO wo15_test odoo.registry: Registry loaded in 0.045s
+2026-11-30 16:28:58,855 39549 INFO wo15_test odoo.addons.base.models.ir_qweb: Pregenerating assets bundles
+2026-11-30 16:28:59,293 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/d50182e/api_doc.assets.min.js (id:792)
+2026-11-30 16:28:59,293 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [130] (matching /web/assets/_______/api_doc.assets.min.js) because it was replaced with /web/assets/d50182e/api_doc.assets.min.js
+2026-11-30 16:28:59,888 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/8419e5a/mail.assets_public.min.js (id:793)
+2026-11-30 16:28:59,888 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [131] (matching /web/assets/_______/mail.assets_public.min.js) because it was replaced with /web/assets/8419e5a/mail.assets_public.min.js
+2026-11-30 16:29:00,010 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/2bb9ded/web.assets_frontend_lazy.min.js (id:794)
+2026-11-30 16:29:00,011 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [132] (matching /web/assets/_______/web.assets_frontend_lazy.min.js) because it was replaced with /web/assets/2bb9ded/web.assets_frontend_lazy.min.js
+2026-11-30 16:29:00,767 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/7355a13/web.assets_unit_tests_setup.min.js (id:795)
+2026-11-30 16:29:00,767 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [134] (matching /web/assets/_______/web.assets_unit_tests_setup.min.js) because it was replaced with /web/assets/7355a13/web.assets_unit_tests_setup.min.js
+2026-11-30 16:29:00,912 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/1d172a1/web.assets_web.min.js (id:796)
+2026-11-30 16:29:00,912 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [135] (matching /web/assets/_______/web.assets_web.min.js) because it was replaced with /web/assets/1d172a1/web.assets_web.min.js
+2026-11-30 16:29:00,943 39549 INFO wo15_test odoo.addons.base.models.ir_qweb: JS Assets bundles generated in 1.9129679203033447 seconds
+2026-11-30 16:29:00,943 39549 INFO wo15_test odoo.addons.base.models.ir_qweb: Binary Assets bundles generated in 0.0002529621124267578 seconds
+2026-11-30 16:29:01,355 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/69dcd15/web.report_assets_common.min.css (id:797)
+2026-11-30 16:29:01,355 39549 INFO wo15_test odoo.addons.base.models.assetsbundle: Deleting attachments [308] (matching /web/assets/_______/web.report_assets_common.min.css) because it was replaced with /web/assets/69dcd15/web.report_assets_common.min.css
+2026-11-30 16:29:01,356 39549 INFO wo15_test odoo.addons.base.models.ir_qweb: CSS Assets bundles generated in 0.41339111328125 seconds
+2026-11-30 16:29:01,411 39549 INFO wo15_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 1 who belonged to [21, 10, 9, 18, 5, 15] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-30 16:29:01,482 39549 INFO wo15_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 2 who belonged to [21, 18, 5] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-30 16:29:01,533 39549 INFO wo15_test odoo.addons.base.models.res_users: Group change: user 1 with IP n/a changed groups of user 81 who belonged to [10, 3, 17, 18, 1] with changes [(<Command.LINK: 4>, 6, 0)]
+2026-11-30 16:29:01,579 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestNotifySecurityUpdate.test_security_update_email ...
+2026-11-30 16:29:01,628 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestNotifySecurityUpdate.test_security_update_login ...
+2026-11-30 16:29:01,641 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestNotifySecurityUpdate.test_security_update_offline_keyring ...
+2026-11-30 16:29:01,645 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 1fd09609… enrolled for 'employee' (#82) by #82 from n/a
+2026-11-30 16:29:01,653 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 1fd09609… revoked for 'employee' (#82) by #82 from n/a
+2026-11-30 16:29:01,658 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestNotifySecurityUpdate.test_security_update_password ...
+2026-11-30 16:29:01,671 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestNotifySecurityUpdate.test_security_update_recipient_lang ...
+2026-11-30 16:29:01,749 39549 INFO wo15_test odoo.addons.base.models.ir_attachment: filestore gc 20 checked, 4 removed
+2026-11-30 16:29:01,762 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users: Starting TestUserTours.test_user_modify_own_profile ...
+2026-11-30 16:29:02,229 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Chrome pid: 39560
+2026-11-30 16:29:02,229 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Chrome headless temporary user profile dir: <tmp>
+2026-11-30 16:29:02,229 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Issuing json command http://127.0.0.1:64491/json/version
+2026-11-30 16:29:02,232 39549 INFO wo15_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:64491', path='/json/version', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-30 16:29:02,351 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Browser version: Chrome/156.0.8078.80
+2026-11-30 16:29:02,351 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Issuing json command http://127.0.0.1:64491/json
+2026-11-30 16:29:02,352 39549 INFO wo15_test odoo.tests.common.requests: request SplitResult(scheme='http', netloc='127.0.0.1:64491', path='/json', query='', fragment='') with timeout 3 increased to 10s during tests
+2026-11-30 16:29:02,361 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Websocket url found: ws://127.0.0.1:64491/devtools/page/9DA103D4D58F3B7C50C7A48D606DB9F9
+2026-11-30 16:29:02,366 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Enable chrome headless console log notification
+2026-11-30 16:29:02,372 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Chrome headless enable page notifications
+2026-11-30 16:29:02,409 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:employee from n/a
+2026-11-30 16:29:02,412 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Setting session cookie in browser
+2026-11-30 16:29:02,413 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Open "http://127.0.0.1:8069/odoo" in browser
+2026-11-30 16:29:02,413 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Navigating to: "http://127.0.0.1:8069/odoo"
+2026-11-30 16:29:02,416 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:02,494 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /odoo HTTP/1.1" 200 6290 96 0.015 0.066 rw
+2026-11-30 16:29:02,495 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Navigation result: {'frameId': '9DA103D4D58F3B7C50C7A48D606DB9F9', 'loaderId': '64294EC7FA29E347BBFFE8C55C818F42', 'isDownload': False}
+2026-11-30 16:29:02,495 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Evaluate ready code "odoo.isTourReady('mail/static/tests/tours/user_modify_own_profile_tour.js')"
+2026-11-30 16:29:02,518 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/webclient/load_menus HTTP/1.1" 200 239 10 0.003 0.012 ro
+2026-11-30 16:29:02,521 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/manifest.webmanifest HTTP/1.1" 200 645 4 0.001 0.016 ro
+2026-11-30 16:29:02,524 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/e5b8cca/web.assets_web.min.css HTTP/1.1" 200 1071849 2 0.0 0.022 ro
+2026-11-30 16:29:02,531 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/1424ded/web.assets_tests.min.js HTTP/1.1" 200 232091 2 0.001 0.004 ro
+2026-11-30 16:29:02,541 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/523caf7/web.assets_web_print.min.css HTTP/1.1" 200 1078333 2 0.0 0.008 ro
+2026-11-30 16:29:02,544 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/1d172a1/web.assets_web.min.js HTTP/1.1" 200 6771367 2 0.0 0.128 ro
+2026-11-30 16:29:02,653 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: Owl is running in 'dev' mode.
+2026-11-30 16:29:02,656 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/static/img/odoo-icon-192x192.png HTTP/1.1" 200 8623 0 0 0.001 -
+2026-11-30 16:29:02,656 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/static/img/favicon.ico HTTP/1.1" 200 1150 0 0 0.001 -
+2026-11-30 16:29:02,681 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/webclient/translations?hash=&lang=en_US HTTP/1.1" 200 1958 1 0.0 0.003 ro
+2026-11-30 16:29:02,685 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /bus/websocket_worker_bundle?v=saas-19.5-1 HTTP/1.1" 200 24884 2 0.0 0.001 rw
+2026-11-30 16:29:02,685 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Evaluate test code "odoo.startTour('mail/static/tests/tours/user_modify_own_profile_tour.js', {"stepDelay": 0, "debug": false})"
+2026-11-30 16:29:02,687 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [1/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step Open user account menu (trigger: .o_user_menu)
+2026-11-30 16:29:02,699 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/service-worker.js HTTP/1.1" 200 21085 0 0 0.001 ro
+2026-11-30 16:29:02,703 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /mail/static/lib/idb-keyval/idb-keyval.js HTTP/1.1" 200 2848 0 0 0.001 -
+2026-11-30 16:29:02,713 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /odoo HTTP/1.1" 200 6330 22 0.002 0.006 rw
+2026-11-30 16:29:02,717 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /odoo/offline HTTP/1.1" 200 14292 5 0.001 0.011 ro
+2026-11-30 16:29:02,722 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/image/res.partner/135/avatar_128?unique=1796056141000 HTTP/1.1" 200 305 3 0.0 0.002 ro
+2026-11-30 16:29:02,732 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/876e1be/web.material_symbols_outlined.min.woff2 HTTP/1.1" 200 38732 2 0.0 0.003 ro
+2026-11-30 16:29:02,745 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [2/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step Open preferences / profile screen (trigger: [data-menu=preferences])
+2026-11-30 16:29:02,754 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /mail/store HTTP/1.1" 200 2892 41 0.008 0.016 ro
+2026-11-30 16:29:02,777 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [3/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step Update the notification type (trigger: .modal div[name="notification_type"] input[data-value="inbox"])
+2026-11-30 16:29:02,782 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /web/dataset/call_kw/res.users/action_get#res.users.action_get HTTP/1.1" 200 862 10 0.002 0.003 rw
+2026-11-30 16:29:02,803 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /web/dataset/call_kw/res.users/get_views#res.users.get_views HTTP/1.1" 200 54201 28 0.004 0.012 ro
+2026-11-30 16:29:02,817 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /web/dataset/call_kw/res.users/web_read#res.users.web_read HTTP/1.1" 200 839 16 0.002 0.005 ro
+2026-11-30 16:29:02,848 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/bundle/web.assets_emoji?lang=en_US HTTP/1.1" 200 74 0 0 0.001 ro
+2026-11-30 16:29:02,859 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/image/res.users/83/avatar_128?unique=0561ce87549ec626d11ea89a73f1ce53e4e3ce75 HTTP/1.1" 200 305 4 0.001 0.003 ro
+2026-11-30 16:29:02,860 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /web/assets/b2b39e3/web.assets_emoji.min.js HTTP/1.1" 200 458331 2 0.0 0.004 ro
+2026-11-30 16:29:02,877 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [4/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step body .o_form_dirty:count(1)
+2026-11-30 16:29:02,907 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [5/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step Save the form (trigger: button[name="preference_save"])
+2026-11-30 16:29:02,909 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: [6/6] Tour mail/static/tests/tours/user_modify_own_profile_tour.js → Step Wait until the modal is closed (trigger: body:not(.modal-open):not(:has(.o_form_dirty)))
+2026-11-30 16:29:02,928 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /web/dataset/call_kw/res.users/web_save#res.users.web_save HTTP/1.1" 200 839 39 0.006 0.013 rw
+2026-11-30 16:29:02,934 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "POST /web/dataset/call_button/res.users/preference_save#res.users.preference_save HTTP/1.1" 200 44 3 0.0 0.002 rw
+2026-11-30 16:29:02,973 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: tour succeeded
+2026-11-30 16:29:02,974 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: 
+
+╔════════════════════════════════════════════════════════════════════════╗
+║ TOUR mail/static/tests/tours/user_modify_own_profile_tour.js SUCCEEDED ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+2026-11-30 16:29:02,994 39549 INFO wo15_test odoo.addons.bus.websocket: Disconnecting 1 websockets
+2026-11-30 16:29:02,995 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile.browser: heap 18488656 (allocated 19841024)
+2026-11-30 16:29:02,995 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/FGm8HAAP - [30/Nov/2026 16:29:02] "GET /websocket?version=saas-19.5-1 HTTP/1.1" 101 0 1 0.0 0.266 rw
+2026-11-30 16:29:03,101 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Closing chrome headless with pid 39560
+2026-11-30 16:29:03,102 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Closing websocket connection
+2026-11-30 16:29:03,102 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Terminating chrome headless with pid 39560
+2026-11-30 16:29:03,156 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Chrome Log in: <tmp>
+2026-11-30 16:29:03,156 39549 INFO wo15_test odoo.addons.mail.tests.test_res_users.TestUserTours.test_user_modify_own_profile: Removing chrome user profile "<tmp>"
+2026-11-30 16:29:03,180 39549 INFO wo15_test odoo.addons.base.models.ir_attachment: filestore gc 1 checked, 1 removed
+2026-11-30 16:29:03,241 39549 INFO wo15_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_rep> to <rep@example.com>
+2026-11-30 16:29:03,274 39549 INFO wo15_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_other> to <other@example.com>
+2026-11-30 16:29:03,301 39549 INFO wo15_test odoo.addons.auth_signup.models.res_users: Signup email sent for user <offline_portal> to <o.o@example.com>
+2026-11-30 16:29:03,302 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_bearer_api_key_rejected ...
+2026-11-30 16:29:03,304 39549 INFO wo15_test odoo.addons.base.models.res_users: User API Key generated: scope: <None> for 'offline_rep' (#84) from n/a
+2026-11-30 16:29:03,306 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,314 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_database_secret_rotation ...
+2026-11-30 16:29:03,314 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_enroll_and_recover ...
+2026-11-30 16:29:03,316 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,317 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,324 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 1356d8af… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,334 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/Z_FWhzIA - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 29 0.003 0.014 rw
+2026-11-30 16:29:03,337 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 1356d8af… recovered for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,337 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/Z_FWhzIA - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/recover HTTP/1.1" 200 193 3 0.0 0.001 rw
+2026-11-30 16:29:03,338 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_enrollment_limit ...
+2026-11-30 16:29:03,339 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,341 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,347 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key abdc71b9… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,354 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 29 0.003 0.01 rw
+2026-11-30 16:29:03,356 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 039ab23a… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,359 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,361 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 06a32f77… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,364 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,366 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key fcb2b597… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,369 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,371 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 749a8f66… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,374 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,376 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 652d22f5… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,379 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,380 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key f05813e5… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,383 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,385 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key b2dda8b2… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,388 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,390 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 9451f96f… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,393 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,395 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 5824695a… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,398 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,400 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 4198b0be… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,403 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,405 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 85a69346… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,408 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,409 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 6fcbf305… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,412 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,414 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 2c8c6a03… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,417 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,418 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 055aaee4… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,421 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,423 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key b786e8ba… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,426 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,428 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 3b238225… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,430 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,432 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 9ac3449e… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,436 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.004 rw
+2026-11-30 16:29:03,438 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 651aae8d… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,440 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,442 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 9e08e0e3… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,445 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,446 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 70 2 0.0 0.001 rw
+2026-11-30 16:29:03,451 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key abdc71b9… revoked for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,458 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key d4842d31… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,460 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/bLMzgtIn - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 11 0.001 0.003 rw
+2026-11-30 16:29:03,461 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_fresh_credential_required ...
+2026-11-30 16:29:03,462 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,464 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,476 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 30ca4710… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,485 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from 127.0.0.1
+2026-11-30 16:29:03,499 39549 INFO wo15_test odoo.addons.base.models.res_device: User 84 inserts device log: kpmIR1uC0cu91zpr_h-RgolpJLycrdF2i2mXPgM7C_ - 127.0.0.1 - python-requests/2.31.0
+2026-11-30 16:29:03,500 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 30ca4710… recovered for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,501 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_identity_parameters_rejected ...
+2026-11-30 16:29:03,503 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,504 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,511 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 69dcec20… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,525 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_other_users_and_databases ...
+2026-11-30 16:29:03,527 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,529 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,535 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key bca8a256… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,542 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/icNGuzp4 - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 29 0.003 0.01 rw
+2026-11-30 16:29:03,543 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_other from n/a
+2026-11-30 16:29:03,546 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/60Zu6r__ - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/recover HTTP/1.1" 200 59 2 0.0 0.001 rw
+2026-11-30 16:29:03,548 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/60Zu6r__ - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/status HTTP/1.1" 200 86 1 0.0 0.001 ro
+2026-11-30 16:29:03,548 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_rejected_callers ...
+2026-11-30 16:29:03,549 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,556 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_portal from n/a
+2026-11-30 16:29:03,563 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_revoke_all ...
+2026-11-30 16:29:03,564 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 7392aed2… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,570 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 83a24e50… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,572 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 89456f69… enrolled for 'offline_other' (#85) by #85 from n/a
+2026-11-30 16:29:03,576 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,577 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,588 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 83a24e50… revoked for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,588 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 7392aed2… revoked for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,592 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/fAA-YmLj - [30/Nov/2026 16:29:03] "POST /web/dataset/call_button/res.users/action_revoke_offline_keyrings#res.users.action_revoke_offline_keyrings HTTP/1.1" 200 90 17 0.002 0.012 rw
+2026-11-30 16:29:03,592 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_revoke_races_recover ...
+2026-11-30 16:29:03,596 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 0199c50c… enrolled for 'admin' (#2) by #2 from n/a
+2026-11-30 16:29:03,602 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 0199c50c… revoked for 'admin' (#2) by #2 from n/a
+2026-11-30 16:29:03,811 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_revoke_requires_identity_and_ownership ...
+2026-11-30 16:29:03,815 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,818 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key b7e6f4c8… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,831 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,843 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/U08qxXEd - [30/Nov/2026 16:29:03] "POST /web/dataset/call_button/res.users.offline.keyring/action_revoke#res.users.offline.keyring.action_revoke HTTP/1.1" 200 234 7 0.001 0.011 rw
+2026-11-30 16:29:03,851 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key b7e6f4c8… revoked for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,856 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/U08qxXEd - [30/Nov/2026 16:29:03] "POST /web/dataset/call_button/res.users.offline.keyring/action_revoke#res.users.offline.keyring.action_revoke HTTP/1.1" 200 90 13 0.002 0.009 rw
+2026-11-30 16:29:03,858 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/U08qxXEd - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/recover HTTP/1.1" 200 59 2 0.0 0.001 rw
+2026-11-30 16:29:03,860 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/U08qxXEd - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/status HTTP/1.1" 200 86 2 0.0 0.001 ro
+2026-11-30 16:29:03,861 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 9496c42a… enrolled for 'offline_other' (#85) by #85 from n/a
+2026-11-30 16:29:03,865 39549 INFO wo15_test odoo.addons.base.models.ir_access: Access Denied for operation: read on record ids: [152], uid: 84, model: res.users.offline.keyring
+2026-11-30 16:29:03,869 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 9496c42a… revoked for 'offline_other' (#85) by #2 from n/a
+2026-11-30 16:29:03,873 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_secret_independent_of_credentials ...
+2026-11-30 16:29:03,875 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,877 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,884 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key b13fe3ea… enrolled for 'offline_rep' (#84) by #84 from 127.0.0.1
+2026-11-30 16:29:03,891 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/oOMzNHXM - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 29 0.004 0.011 rw
+2026-11-30 16:29:03,900 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_secret_never_logged ...
+2026-11-30 16:29:03,902 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,904 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,918 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/kR8pmqDq - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/enroll HTTP/1.1" 200 193 29 0.004 0.011 rw
+2026-11-30 16:29:03,921 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/kR8pmqDq - [30/Nov/2026 16:29:03] "POST /web/offline/keyring/recover HTTP/1.1" 200 193 3 0.0 0.001 rw
+2026-11-30 16:29:03,933 39549 INFO wo15_test odoo.http.server: 127.0.0.1 S/kR8pmqDq - [30/Nov/2026 16:29:03] "POST /web/dataset/call_button/res.users.offline.keyring/action_revoke#res.users.offline.keyring.action_revoke HTTP/1.1" 200 90 17 0.003 0.008 rw
+2026-11-30 16:29:03,933 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_status ...
+2026-11-30 16:29:03,934 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key ec61ddfb… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,941 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 047b237f… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,943 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 047b237f… revoked for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,945 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 749bb7df… enrolled for 'offline_other' (#85) by #85 from n/a
+2026-11-30 16:29:03,949 39549 INFO wo15_test odoo.addons.base.models.res_users: Login successful for login:offline_rep from n/a
+2026-11-30 16:29:03,951 39549 INFO wo15_test odoo.addons.base.models.ir_http: Generating routing map for key None
+2026-11-30 16:29:03,961 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_users_read_only_their_own ...
+2026-11-30 16:29:03,962 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 2af2886d… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,970 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 0f776d47… enrolled for 'offline_other' (#85) by #85 from n/a
+2026-11-30 16:29:03,978 39549 INFO wo15_test odoo.addons.base.models.ir_access: Access Denied for operation: read on record ids: [159], uid: 84, model: res.users.offline.keyring
+2026-11-30 16:29:03,981 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key 2af2886d… revoked for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:03,986 39549 INFO wo15_test odoo.models: Access Denied by ACLs for operation: write, uid: 84, model: res.users, field: offline_keyring_ids
+2026-11-30 16:29:03,988 39549 INFO wo15_test odoo.models: Access Denied by ACLs for operation: write, uid: 84, model: res.users, field: offline_keyring_ids
+2026-11-30 16:29:03,990 39549 INFO wo15_test odoo.models: Access Denied by ACLs for operation: write, uid: 84, model: res.users, field: offline_keyring_ids
+2026-11-30 16:29:03,990 39549 INFO wo15_test odoo.addons.web.tests.test_offline_keyring: Starting TestOfflineKeyring.test_views ...
+2026-11-30 16:29:03,991 39549 INFO wo15_test odoo.addons.web.models.res_users_offline_keyring: Offline recovery key be07ef68… enrolled for 'offline_rep' (#84) by #84 from n/a
+2026-11-30 16:29:04,021 39549 INFO wo15_test odoo.addons.base.models.ir_attachment: filestore gc 2 checked, 2 removed
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.service.server: 22 post-tests in 5.23s, 3143 queries
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.tests.stats: mail: 10 tests 1.83s 1409 queries
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.tests.stats: web: 18 tests 0.84s 1401 queries
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.tests.result: 0 failed, 0 error(s) of 22 tests when loading database 'wo15_test'
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.service.server.ThreadedServer: Initiating shutdown
+2026-11-30 16:29:04,033 39549 INFO wo15_test odoo.service.server.ThreadedServer: Hit CTRL-C again or send a second signal to force the shutdown.
+2026-11-30 16:29:04,034 39549 INFO wo15_test odoo.addons.bus.websocket: Disconnecting 0 websockets
+2026-11-30 16:29:04,152 39549 INFO wo15_test odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 3 connections 

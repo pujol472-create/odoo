@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm.OfflineActivityDialog">
+        <Dialog size="'md'" title="this.title">
+            <div class="o_crm_offline_activity_dialog">
+                <p class="text-muted small">Saved on this device and checked by the server when you are back online. Only choices already loaded on this device are available.</p>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_activity_type">Activity type</label>
+                    <select id="crm_offline_activity_type" class="form-select o_crm_offline_activity_type" t-model.proxy="this.state.activity_type_id">
+                        <t t-foreach="this.props.types" t-as="type" t-key="type.id">
+                            <option t-att-value="type.id" t-out="type.name"/>
+                        </t>
+                    </select>
+                    <div t-if="this.state.errors.activity_type_id" class="text-danger small" t-out="this.state.errors.activity_type_id"/>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_activity_summary">Summary</label>
+                    <input id="crm_offline_activity_summary" class="form-control o_crm_offline_activity_summary" t-model.proxy="this.state.summary"/>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_activity_date">Due date</label>
+                    <input id="crm_offline_activity_date" type="date" class="form-control o_crm_offline_activity_date" t-model.proxy="this.state.date_deadline"/>
+                    <div t-if="this.state.errors.date_deadline" class="text-danger small o_crm_offline_activity_date_error" t-out="this.state.errors.date_deadline"/>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_activity_user">Assigned to</label>
+                    <select id="crm_offline_activity_user" class="form-select o_crm_offline_activity_user" t-model.proxy="this.state.user_id">
+                        <t t-foreach="this.props.users" t-as="user" t-key="user.id">
+                            <option t-att-value="user.id" t-out="this.userLabel(user)"/>
+                        </t>
+                    </select>
+                </div>
+                <div class="mb-2">
+                    <label class="form-label" for="crm_offline_activity_note">Note</label>
+                    <textarea id="crm_offline_activity_note" class="form-control o_crm_offline_activity_note" rows="3" t-model.proxy="this.state.note"/>
+                </div>
+                <div t-if="this.state.errors.save" class="alert alert-danger o_crm_offline_activity_save_error" t-out="this.state.errors.save"/>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-primary o_crm_offline_activity_save" data-available-offline="" t-att-disabled="this.state.saving" t-on-click="() => this.onSave()">Save</button>
+                <button class="btn btn-secondary" data-available-offline="" t-on-click="() => this.props.close()">Discard</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

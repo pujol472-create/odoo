@@ -1,0 +1,11 @@
+WO-10 regression, 2026-12-03, Odoo 20.0, headless Chrome 156, DB wo5_test
+(run in chunks: memory pressure on the Mac kills headless Chrome in long single runs)
+
+@web   6605 passed / 4 failed, the same 4 pre-existing UI failures as WO-3/6/7/8/9:
+       code_editor undo, sortable per-axis scrolling, barcode crop overlay, daterange width
+       chunks: core 591+420+833, webclient 470, search/model/fields 420, views 3226+269,
+               interactions/l10n/libs/modules/polyfills/public 271, env/reactivity/t_custom_click 26,
+               mock_server/helpers 79
+@crm   100 passed (offline suites: review 11, mail 12, leads 10, reads 12, sync 16, store 12)
+@mail  1643 passed / 6 failed (discuss 588/5, rest 1055/1): the same 6 pre-existing failures
+       (5 WebRTC call tests, html_mail_field inline icon), as in WO-9.

@@ -1,0 +1,23 @@
+WO-15 regression run, 2026-11-30, Odoo 20.0, DB wo15_test (crm, mail, web)
+tags: /web,-/web:WebSuite,-/web:TestMenus*,res_users (158 tests)
+odoo.addons.web.tests.test_reports: FAIL: TestReports.test_report_error_cleanup
+odoo.addons.web.tests.test_reports: ERROR: TestReports.test_report_icon_is_a_glyph
+odoo.addons.web.tests.test_reports: ERROR: TestReports.test_report_session_cookie
+odoo.addons.web.tests.test_router: FAIL: Subtest TestWebRouter.test_router_get_action_triples_exist (path='users/1/res.partner/2')
+odoo.addons.mail.tests.test_res_users: ERROR: TestUserTours.test_user_modify_own_profile
+odoo.addons.web.tests.test_js: FAIL: MobileWebSuite.test_unit_mobile
+odoo.tests.result: 3 failed, 3 error(s) of 158 tests when loading database 'wo15_test'
+
+MobileWebSuite failing hoot tests:
+[HOOT] Test "@web/core/code_editor/initial value cannot be undone" failed:
+[HOOT] Test "@web/core/utils/sortable/Sorting in groups with distinct per-axis scrolling" failed:
+
+Baseline (unmodified 20.0 code, DB wo3_test), same Python tests:
+odoo.addons.web.tests.test_reports: FAIL: TestReports.test_report_error_cleanup
+odoo.addons.web.tests.test_reports: ERROR: TestReports.test_report_icon_is_a_glyph
+odoo.addons.web.tests.test_reports: ERROR: TestReports.test_report_session_cookie
+odoo.addons.web.tests.test_router: FAIL: Subtest TestWebRouter.test_router_get_action_triples_exist (path='users/1/res.partner/2')
+odoo.addons.mail.tests.test_res_users: FAIL: TestUserTours.test_user_modify_own_profile
+odoo.tests.result: 3 failed, 2 error(s) of 8 tests when loading database 'wo3_test'
+
+test_user_modify_own_profile: the WO-15 run's failure was a missing filestore (DB copied with createdb -T); it passes after copying the filestore (tests-wo15-final.log).

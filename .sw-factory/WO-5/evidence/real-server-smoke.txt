@@ -1,0 +1,6 @@
+1. sign-in + enroll (WO-15): {'key_id': 'ddba11ef626c4174bae1849dc38ffd8f', 'secret': 'd05808…', 'db': 'wo5_test', 'uid': 2}
+2. replay lead edit (WO-5): {'applied_fields': ['expected_revenue', 'priority'], 'conflicts': {}, 'outcome': 'applied', 'record_ids': [5518], 'server_values': {'expected_revenue': 5000.0, 'priority': '3'}}
+3. lost response, resend: {'outcome': 'applied', 'record_ids': [5518], 'replayed': True, 'server_values': {'expected_revenue': 5000.0, 'priority': '3'}}
+4. note: {'outcome': 'applied', 'record_ids': [10853]}
+5. after revocation: {'outcome': 'denied', 'reason': 'revoked_enrollment', 'record_ids': []}
+6. lead now: [{'id': 5518, 'expected_revenue': 5000.0, 'priority': '3'}]

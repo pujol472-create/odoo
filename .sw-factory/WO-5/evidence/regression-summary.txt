@@ -1,0 +1,6 @@
+WO-5 regression, 2026-11-30, Odoo 20.0, DB wo5_test (crm, mail, web, base_automation + WO-15/WO-4)
+tags: /crm,/mail:TestNotifySecurityUpdate,/web:TestOfflineKeyring
+odoo.tests.result: 0 failed, 0 error(s) of 196 tests when loading database 'wo5_test'
+
+Final WO-4/WO-5 suites:
+odoo.tests.result: 0 failed, 0 error(s) of 35 tests when loading database 'wo5_test'
