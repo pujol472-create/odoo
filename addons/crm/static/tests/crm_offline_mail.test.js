@@ -16,6 +16,7 @@ import { crmOfflineLeads } from "@crm/offline/crm_offline_leads";
 import { crmOfflineReads } from "@crm/offline/crm_offline_reads";
 import { CrmOfflineSnapshots } from "@crm/offline/crm_offline_snapshots";
 import { CrmOfflineStore } from "@crm/offline/crm_offline_store";
+import { emojiLoader } from "@web/core/emoji_picker/emoji_loader";
 import { LocalSaveError } from "@web/core/offline/protected_store";
 import {
     contains,
@@ -26,6 +27,7 @@ import {
     mockOffline,
     models,
     onRpc,
+    patchWithCleanup,
     serverState,
 } from "@web/../tests/web_test_helpers";
 
@@ -187,6 +189,24 @@ test("an internal note offline is stored and shown at once as pending", async ()
     expect(message.isNote).toBe(true);
     expect(thread.messages.includes(message)).toBe(true);
     expect(crmOfflineLeads.isPending(1)).toBe(true);
+});
+
+test("a note offline is stored even when the emoji data can't be loaded", async () => {
+    const { store, thread } = await setup();
+    // offline after a restart, the emoji bundle can't be fetched: Odoo's loader
+    // would wait for it forever
+    patchWithCleanup(emojiLoader, {
+        get loaded() {
+            return false;
+        },
+        loadEmojiBundle: () => Promise.reject(new Error("offline")),
+        load: () => new Promise(() => {}),
+    });
+    const message = await thread.post(markup("<p>Met Bob :)</p>"), { isNote: true });
+    const [command] = await store.listCommands();
+    expect(command.operation).toBe("note_post");
+    expect(command.payload.body).toInclude("Met Bob :)");
+    expect(message.isPending).toBe(true);
 });
 
 test("messages to followers and attachments need a connection", async () => {

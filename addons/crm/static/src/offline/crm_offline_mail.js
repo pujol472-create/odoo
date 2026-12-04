@@ -11,6 +11,8 @@ import { Activity as ActivityView } from "@mail/core/web/activity";
 import "@mail/core/web/activity_model_patch";
 import { ActivityMarkAsDone } from "@mail/core/web/activity_markasdone_popover";
 import "@mail/core/web/store_service_patch";
+import { browser } from "@web/core/browser/browser";
+import { emojiLoader } from "@web/core/emoji_picker/emoji_loader";
 import { serializeDateTime } from "@web/core/l10n/dates";
 import { _t } from "@web/core/l10n/translation";
 import { ConnectionLostError } from "@web/core/network/rpc";
@@ -19,7 +21,7 @@ import { registry } from "@web/core/registry";
 import { patch } from "@web/core/utils/patch";
 import { CrmOfflineActivityDialog } from "./crm_offline_activity_dialog";
 import { crmOfflineLeads } from "./crm_offline_leads";
-import { crmOfflineReads } from "./crm_offline_reads";
+import { crmOfflineReads, plainStoreData } from "./crm_offline_reads";
 
 const { DateTime } = luxon;
 
@@ -161,7 +163,7 @@ export const crmOfflineMail = {
         if (postData.attachments?.length) {
             throw new CrmOfflineNotSavedError(_t("Attachments need a connection."));
         }
-        const params = await thread.store.getMessagePostParams({ body, postData, thread });
+        const params = await this._notePostParams(thread, body, postData);
         const html = String(params.post_data?.body ?? body ?? "");
         const command = await this._add({
             operation: "note_post",
@@ -169,6 +171,36 @@ export const crmOfflineMail = {
             payload: { body: html, partner_ids: params.post_data?.partner_ids || [] },
         });
         return this._projectNote(thread, command);
+    },
+
+    /**
+     * The note's post parameters, as Odoo computes them. Odoo turns emoji
+     * shortcodes into emojis with data it loads on first use, and waits for
+     * it forever when it can't be loaded (offline after a restart, or before
+     * any message was posted in this tab): then keep the text as typed.
+     */
+    async _notePostParams(thread, body, postData) {
+        if (!emojiLoader.loaded) {
+            const timeout = new Promise((resolve) => browser.setTimeout(resolve, 3000));
+            await Promise.race([
+                emojiLoader.loadEmojiBundle().then(
+                    () => emojiLoader.load(),
+                    () => null
+                ),
+                timeout,
+            ]);
+        }
+        if (emojiLoader.loaded) {
+            return thread.store.getMessagePostParams({ body, postData, thread });
+        }
+        const mentions = thread.store.getMentionsFromText(body, {
+            mentionedPartners: postData.mentionedPartners,
+            mentionedRoles: postData.mentionedRoles,
+            thread,
+        });
+        return {
+            post_data: { body, partner_ids: mentions?.partners.map((partner) => partner.id) ?? [] },
+        };
     },
 
     _projectNote(thread, command, text = command.payload.body) {
@@ -376,7 +408,9 @@ export const crmOfflineMail = {
         for (const activity of thread.activities) {
             if (activity.id > 0 && !this.localRef(activity)) {
                 activityIds.push(activity.id);
-                for (const [model, records] of Object.entries(activity.toData({ depth: true }))) {
+                for (const [model, records] of Object.entries(
+                    plainStoreData(activity.toData({ depth: true }))
+                )) {
                     data[model] = [...(data[model] || []), ...[].concat(records)];
                 }
             }
