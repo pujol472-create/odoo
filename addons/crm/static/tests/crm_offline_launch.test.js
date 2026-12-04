@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, getFixture, test } from "@odoo/hoot";
-import { animationFrame } from "@odoo/hoot-dom";
+import { animationFrame, waitUntil } from "@odoo/hoot-dom";
 import { defineMailModels } from "@mail/../tests/mail_test_helpers";
 import {
     CrmOfflineBootCache,
@@ -216,6 +216,25 @@ test("logout clears the visible copies; the same user restores access, unsynced 
     expect(await plugin.snapshots.readBootSession()).not.toEqual({ uid: user.userId }); // cleared
 });
 
+test("a logout in another tab locks the offline data in this one too", async () => {
+    const plugin = await startLaunch();
+    await plugin.setUp(PIN);
+    const store = plugin.store;
+    await store.addCommand(EDIT);
+    // another tab of the same user logs out: the local unlock is removed and
+    // every tab is told
+    const otherTab = await openKeyring(plugin.owner, crmOfflineLaunch.options.keyring);
+    await otherTab.logout();
+    await waitUntil(() => crmOfflineLaunch.state() === "recover");
+    expect(store.locked).toBe(true);
+    expect(plugin.store).toBe(null);
+    expect(getService(CrmOfflineSyncPlugin).status().state).toBe("detached");
+    expect(crmOfflineReads.snapshots).toBe(null);
+    // the same user restores access later; the pending change is kept
+    await plugin.recover("731942");
+    expect((await plugin.store.listCommands()).map((c) => c.payload)).toEqual([EDIT.payload]);
+});
+
 test("too many devices, or recovery revoked: said plainly, nothing half set up", async () => {
     const plugin = await startLaunch();
     onRpc("/web/offline/keyring/enroll", () => ({ error: "limit", limit: 20 }));
@@ -311,6 +330,33 @@ test("preparation seals the session and records what the CRM needs to start", as
             })
         )
     ).toBe(undefined); // only what the CRM needs
+
+    // the stages of the lead form's status bar, read through Odoo's disk cache
+    const stages = [{ id: 1, display_name: "New" }];
+    onRpc("crm.stage", "search_read", () => stages);
+    onRpc("res.partner", "search_read", () => []);
+    const stageParams = { model: "crm.stage", method: "search_read", args: [], kwargs: {} };
+    const stageUrl = "/web/dataset/call_kw/crm.stage/search_read";
+    await rpc(stageUrl, stageParams, { cache: { type: "disk" } });
+    await rpc(
+        "/web/dataset/call_kw/res.partner/search_read",
+        { ...stageParams, model: "res.partner" },
+        { cache: { type: "disk" } }
+    );
+    await animationFrame();
+    await animationFrame();
+    expect(
+        await plugin.snapshots.readBootResponse("search_read", key(stageUrl, stageParams))
+    ).toEqual(stages);
+    expect(
+        await plugin.snapshots.readBootResponse(
+            "search_read",
+            key("/web/dataset/call_kw/res.partner/search_read", {
+                ...stageParams,
+                model: "res.partner",
+            })
+        )
+    ).toBe(undefined);
 });
 
 test("offline after a restart, boot requests are answered from the owner's copy", async () => {

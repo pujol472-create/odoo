@@ -5,7 +5,7 @@ import { GlobalBusPlugin } from "@web/core/global_bus_plugin";
 import { _t } from "@web/core/l10n/translation";
 import { ConnectionLostError, rpc } from "@web/core/network/rpc";
 import { NotificationPlugin } from "@web/core/notifications/notification_plugin";
-import { KeyringError, openKeyring } from "@web/core/offline/offline_keyring";
+import { KeyringError, listenForLock, openKeyring } from "@web/core/offline/offline_keyring";
 import { OfflinePlugin } from "@web/core/offline/offline_plugin";
 import {
     checkUnlockSecret,
@@ -33,6 +33,8 @@ const BOOT_TABLES = {
     has_group: () => true,
     // the pipeline's sales team switcher
     get_team_switcher_data: (params) => params?.model === "crm.team",
+    // the stages of the lead form's status bar
+    search_read: (params) => params?.model === "crm.stage",
 };
 
 /** The worker that keeps the launch data (see service_worker.js). */
@@ -330,6 +332,9 @@ export class CrmOfflineLaunch extends Plugin {
         });
         store.unlock(dataKey);
         this.store = store;
+        // a logout in another tab locks this tab's copy too
+        this._stopLockListener?.();
+        this._stopLockListener = listenForLock(this.owner, () => this._lockedElsewhere(store));
         this.sync.attach(store);
         this.snapshots = this.sync.snapshots;
         coldBootCache?.setSnapshots(this.snapshots);
@@ -450,6 +455,7 @@ export class CrmOfflineLaunch extends Plugin {
         if (!this.keyring) {
             return;
         }
+        this._stopLockListener?.();
         await this.keyring.logout();
         const store =
             this.store ||
@@ -461,8 +467,24 @@ export class CrmOfflineLaunch extends Plugin {
         crmOfflineLaunch.state.set("recover");
     }
 
+    /**
+     * The owner logged out in another tab: that tab removed the local unlock
+     * and this tab's store dropped its key. Stop showing and syncing the
+     * offline data here too; signing in again restores it.
+     */
+    _lockedElsewhere(store) {
+        if (this.store !== store) {
+            return;
+        }
+        this._stopLockListener?.();
+        this.sync.detach();
+        this.store = this.snapshots = null;
+        crmOfflineLaunch.state.set("recover");
+    }
+
     /** Delete this owner's keyring and offline data on this browser. */
     async forget() {
+        this._stopLockListener?.();
         const store =
             this.store ||
             new CrmOfflineStore({ owner: this.owner, ...crmOfflineLaunch.options.store });
